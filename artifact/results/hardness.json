@@ -1,0 +1,94 @@
+{
+  "source_problem": "RXC3, Gonzalez (1985), Appendix A",
+  "source_doi": "10.1016/0304-3975(85)90224-5",
+  "scope": "All distinct simple 3-uniform, 3-regular families on six labelled elements; every subset of the six triple leaves placed before the hub.",
+  "six_element_families": 330,
+  "distinct_priority_effects_checked": 21120,
+  "vertices_per_graph": 72,
+  "channels": 6,
+  "feature_alphabet": [
+    0,
+    1,
+    2
+  ],
+  "orientation": "undirected, evaluate every nonisolated receiver, no loops",
+  "tie_graph": "star (three occurrences of each hub-leaf pair)",
+  "reference_peak": 4,
+  "optimal_peak": 3,
+  "histogram_minimum_changed_rows": {
+    "6": 300,
+    "9": 30
+  },
+  "examples": {
+    "yes": {
+      "triples": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          0,
+          1,
+          4
+        ],
+        [
+          2,
+          3,
+          5
+        ],
+        [
+          2,
+          4,
+          5
+        ],
+        [
+          3,
+          4,
+          5
+        ]
+      ],
+      "minimum_changed_rows": 6
+    },
+    "no": {
+      "triples": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          0,
+          4,
+          5
+        ],
+        [
+          1,
+          4,
+          5
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          5
+        ]
+      ],
+      "minimum_changed_rows": 9
+    }
+  }
+}

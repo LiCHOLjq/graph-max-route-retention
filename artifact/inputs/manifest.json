@@ -1,0 +1,108 @@
+{
+  "data_provenance": {
+    "cora_citeseer": "LINQS linked-citation benchmark distributions. Texts are represented by original word-presence indicators.",
+    "cornell": "Cornell WebKB hyperlink data as distributed with Geom-GCN (Pei et al., ICLR 2020).",
+    "original_webkb": "https://www.cs.cmu.edu/afs/cs.cmu.edu/project/theo-20/www/data/",
+    "geom_gcn": "https://openreview.net/forum?id=S1e2agrFvS"
+  },
+  "transformation": "Index feature-bearing nodes in sorted source-ID order. Omit edges with missing endpoint features and self-loops, symmetrize and deduplicate. Keep isolated and all-zero-feature nodes. Preserve source feature values. Labels are coded separately in lexicographic order.",
+  "graphs": {
+    "cora": {
+      "sources": {
+        "cora.tgz": {
+          "url": "https://linqs-data.soe.ucsc.edu/public/lbc/cora.tgz",
+          "sha256": "0d4ed463d1627bb7f3e8420effe8f5545fd492ae8f88dab44ce86cee7b26d7e8"
+        }
+      },
+      "nodes": 2708,
+      "features": 1433,
+      "raw_edge_rows": 5429,
+      "missing_endpoint_rows": 0,
+      "self_loop_rows": 0,
+      "duplicate_or_reverse_rows": 151,
+      "undirected_edges": 5278,
+      "isolated_nodes": 0,
+      "numeric_source_id_order": true,
+      "max_degree": 168,
+      "feature_nonzeros": 49216,
+      "feature_values": [
+        0.0,
+        1.0
+      ],
+      "label_code_to_source_value": [
+        "Case_Based",
+        "Genetic_Algorithms",
+        "Neural_Networks",
+        "Probabilistic_Methods",
+        "Reinforcement_Learning",
+        "Rule_Learning",
+        "Theory"
+      ]
+    },
+    "citeseer": {
+      "sources": {
+        "citeseer.tgz": {
+          "url": "https://linqs-data.soe.ucsc.edu/public/lbc/citeseer.tgz",
+          "sha256": "b02ee7b5d83130f8fd45b59017a76fdae3e998629a1904c2c5e07343a9664685"
+        }
+      },
+      "nodes": 3312,
+      "features": 3703,
+      "raw_edge_rows": 4732,
+      "missing_endpoint_rows": 17,
+      "self_loop_rows": 124,
+      "duplicate_or_reverse_rows": 55,
+      "undirected_edges": 4536,
+      "isolated_nodes": 48,
+      "numeric_source_id_order": false,
+      "max_degree": 99,
+      "feature_nonzeros": 105165,
+      "feature_values": [
+        0.0,
+        1.0
+      ],
+      "label_code_to_source_value": [
+        "AI",
+        "Agents",
+        "DB",
+        "HCI",
+        "IR",
+        "ML"
+      ]
+    },
+    "cornell": {
+      "sources": {
+        "cornell_out1_graph_edges.txt": {
+          "url": "https://raw.githubusercontent.com/bingzhewei/geom-gcn/1124af17444d7fd09686504ec46caa3f39f4f632/new_data/cornell/out1_graph_edges.txt",
+          "sha256": "12dc60defc4f8a1f18499e3695bfd62ef0421f9b722297276e7f02dec7ae3dca"
+        },
+        "cornell_out1_node_feature_label.txt": {
+          "url": "https://raw.githubusercontent.com/bingzhewei/geom-gcn/1124af17444d7fd09686504ec46caa3f39f4f632/new_data/cornell/out1_node_feature_label.txt",
+          "sha256": "38561ad44e29199a826ccef7f94f469b94a912076f83fbc453a69b8ac2b4b858"
+        }
+      },
+      "nodes": 183,
+      "features": 1703,
+      "raw_edge_rows": 298,
+      "missing_endpoint_rows": 0,
+      "self_loop_rows": 3,
+      "duplicate_or_reverse_rows": 18,
+      "undirected_edges": 277,
+      "isolated_nodes": 0,
+      "numeric_source_id_order": true,
+      "max_degree": 94,
+      "feature_nonzeros": 17240,
+      "feature_values": [
+        0.0,
+        1.0
+      ],
+      "label_code_to_source_value": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4"
+      ]
+    }
+  }
+}

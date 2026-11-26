@@ -1,0 +1,34 @@
+{
+  "graph": "cora",
+  "mode": "bit1",
+  "cap": 127,
+  "budget_seconds": 160.0,
+  "solver_elapsed_seconds": 160.04737510799896,
+  "prior_interval": [
+    90,
+    131
+  ],
+  "interval": [
+    106,
+    131
+  ],
+  "achieved_peak": 127,
+  "numerical_solver": {
+    "upper": 1744,
+    "lower": 106,
+    "core_n": 2239,
+    "safe_n": 469,
+    "core_groups": 6589,
+    "variables": 20317,
+    "cuts": 9474,
+    "rounds": 72,
+    "status": "time_limit",
+    "elapsed_s": 160.0421090510008
+  },
+  "baseline_order_sha256": "64d93a992bca79b0e1de2451e3bed369def1f415f4808199596e67dc3647a9f0",
+  "scipy": "1.18.1",
+  "numpy": "2.5.5",
+  "affinity": [
+    9
+  ]
+}

@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.venv/
+/artifact/inputs/*
+!/artifact/inputs/manifest.json
+!/artifact/inputs/sources.json
+/figures/

@@ -1,0 +1,130 @@
+[
+  {
+    "name": "citeseer",
+    "mode": "bit1",
+    "k_star": 29,
+    "cap": 29,
+    "id_peak": 70,
+    "cells": 19584,
+    "edits": {
+      "lex": 151,
+      "damage": 179,
+      "relief": 138,
+      "relocate": 115,
+      "degree": 4144,
+      "minimax": 4051
+    },
+    "peaks": {
+      "lex": 29,
+      "damage": 29,
+      "relief": 29,
+      "relocate": 29,
+      "degree": 29,
+      "minimax": 29
+    },
+    "overload_lb": 78,
+    "independent_lb": 78,
+    "common_lp": 97.0,
+    "lower": 97,
+    "feasible_edits": 115,
+    "feasible_method": "relocate",
+    "heuristic_s": 0.20453610899949126,
+    "bounds_s": 0.11812520800049242
+  },
+  {
+    "name": "citeseer",
+    "mode": "bit1",
+    "k_star": 29,
+    "cap": 49,
+    "id_peak": 70,
+    "cells": 19584,
+    "edits": {
+      "lex": 57,
+      "damage": 75,
+      "relief": 36,
+      "relocate": 34,
+      "degree": 4144,
+      "minimax": 4051
+    },
+    "peaks": {
+      "lex": 48,
+      "damage": 49,
+      "relief": 49,
+      "relocate": 49,
+      "degree": 29,
+      "minimax": 29
+    },
+    "overload_lb": 34,
+    "independent_lb": 34,
+    "common_lp": 34.0,
+    "lower": 34,
+    "feasible_edits": 34,
+    "feasible_method": "relocate",
+    "heuristic_s": 0.20578242300052807,
+    "bounds_s": 0.11958268499984115
+  },
+  {
+    "name": "citeseer",
+    "mode": "bit2",
+    "k_star": 29,
+    "cap": 29,
+    "id_peak": 56,
+    "cells": 19584,
+    "edits": {
+      "lex": 88,
+      "damage": 111,
+      "relief": 67,
+      "relocate": 60,
+      "degree": 2782,
+      "minimax": 2773
+    },
+    "peaks": {
+      "lex": 29,
+      "damage": 29,
+      "relief": 29,
+      "relocate": 29,
+      "degree": 29,
+      "minimax": 29
+    },
+    "overload_lb": 44,
+    "independent_lb": 44,
+    "common_lp": 53.0,
+    "lower": 53,
+    "feasible_edits": 60,
+    "feasible_method": "relocate",
+    "heuristic_s": 0.18421477399988362,
+    "bounds_s": 0.08800166699984402
+  },
+  {
+    "name": "citeseer",
+    "mode": "raw16",
+    "k_star": 21,
+    "cap": 21,
+    "id_peak": 28,
+    "cells": 52224,
+    "edits": {
+      "lex": 112,
+      "damage": 155,
+      "relief": 110,
+      "relocate": 110,
+      "degree": 16081,
+      "minimax": 14629
+    },
+    "peaks": {
+      "lex": 21,
+      "damage": 21,
+      "relief": 21,
+      "relocate": 21,
+      "degree": 22,
+      "minimax": 21
+    },
+    "overload_lb": 106,
+    "independent_lb": 106,
+    "common_lp": 106.0,
+    "lower": 106,
+    "feasible_edits": 110,
+    "feasible_method": "relief",
+    "heuristic_s": 0.36132480099968234,
+    "bounds_s": 0.6090073180002946
+  }
+]

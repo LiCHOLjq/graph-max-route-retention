@@ -1,0 +1,161 @@
+{
+  "status": "pass",
+  "cases": [
+    {
+      "graph": "cora",
+      "mode": "bit1",
+      "cap": 86,
+      "prior": [
+        242,
+        390
+      ],
+      "lower": 300,
+      "upper": 359,
+      "closed": false,
+      "selected_order": "repair_order_bit1_86.npz",
+      "cells": 18956,
+      "checks": [
+        {
+          "source": "longer_milp",
+          "order": "order_bit1_86.npz",
+          "achieved_peak": 86,
+          "edits": 390,
+          "reported_lower": 295,
+          "sha256": "efee8c0f669e3f72b1946c89fceb1cedef35c62176c0731c9609588d4f53be14",
+          "winners_sha256": "80f9400dd25a653b45a1c1a51a79611d37ef1aeb518d5010cafc4ea8cadc558d"
+        },
+        {
+          "source": "local_search",
+          "order": "repair_order_bit1_86.npz",
+          "achieved_peak": 86,
+          "edits": 359,
+          "reported_lower": 0,
+          "sha256": "e011bc5945baf885836652ace1da5e094e9d1f07ccd416c643a3dd6234fe7d09",
+          "winners_sha256": "cb2afbe46529b96f927873fe8816de183e3a31175f6edbec7a54f77e16011e7b"
+        },
+        {
+          "source": "pair_milp",
+          "order": "pair_order_bit1_86.npz",
+          "achieved_peak": 86,
+          "edits": 359,
+          "reported_lower": 300,
+          "sha256": "e011bc5945baf885836652ace1da5e094e9d1f07ccd416c643a3dd6234fe7d09",
+          "winners_sha256": "cb2afbe46529b96f927873fe8816de183e3a31175f6edbec7a54f77e16011e7b"
+        }
+      ]
+    },
+    {
+      "graph": "cora",
+      "mode": "bit1",
+      "cap": 127,
+      "prior": [
+        90,
+        131
+      ],
+      "lower": 110,
+      "upper": 129,
+      "closed": false,
+      "selected_order": "repair_order_bit1_127.npz",
+      "cells": 18956,
+      "checks": [
+        {
+          "source": "longer_milp",
+          "order": "order_bit1_127.npz",
+          "achieved_peak": 127,
+          "edits": 131,
+          "reported_lower": 106,
+          "sha256": "64d93a992bca79b0e1de2451e3bed369def1f415f4808199596e67dc3647a9f0",
+          "winners_sha256": "402bac34bc008b2801fce9fb10684fb253a5c2880db7a199057c9ce5378e0ba4"
+        },
+        {
+          "source": "local_search",
+          "order": "repair_order_bit1_127.npz",
+          "achieved_peak": 127,
+          "edits": 129,
+          "reported_lower": 0,
+          "sha256": "1472751633e2912b60d155c35cc57b77884545188b44df960cde6f0fb7037ab6",
+          "winners_sha256": "b5127713df47380eccccb303f8fa513415192a3e463808af63726a9aa2b8cd35"
+        },
+        {
+          "source": "pair_milp",
+          "order": "pair_order_bit1_127.npz",
+          "achieved_peak": 127,
+          "edits": 129,
+          "reported_lower": 110,
+          "sha256": "1472751633e2912b60d155c35cc57b77884545188b44df960cde6f0fb7037ab6",
+          "winners_sha256": "b5127713df47380eccccb303f8fa513415192a3e463808af63726a9aa2b8cd35"
+        }
+      ]
+    },
+    {
+      "graph": "cora",
+      "mode": "bit2",
+      "cap": 86,
+      "prior": [
+        186,
+        263
+      ],
+      "lower": 188,
+      "upper": 188,
+      "closed": true,
+      "selected_order": "order_bit2_86.npz",
+      "cells": 18956,
+      "checks": [
+        {
+          "source": "longer_milp",
+          "order": "order_bit2_86.npz",
+          "achieved_peak": 86,
+          "edits": 188,
+          "reported_lower": 188,
+          "sha256": "92058e0b43688c3de7f3f7fdf113d0baf4193d051a5f2d42cb11b70a0baecd9d",
+          "winners_sha256": "dca4881ac512d86f9644ba2fce31eb288afd1b0db8c5c7017e5fcf611e69353c"
+        },
+        {
+          "source": "local_search",
+          "order": "repair_order_bit2_86.npz",
+          "achieved_peak": 86,
+          "edits": 254,
+          "reported_lower": 0,
+          "sha256": "a01aabcc2e1494cc861138d42f7bbbe7f54e8fbe97f2040b8d4308adb4012d25",
+          "winners_sha256": "bc51c35ba5e43f3215c319b73265bf399f526afac95ee67560a77f72eba39d17"
+        }
+      ]
+    },
+    {
+      "graph": "cora",
+      "mode": "raw16",
+      "cap": 53,
+      "prior": [
+        2014,
+        2036
+      ],
+      "lower": 2014,
+      "upper": 2014,
+      "closed": true,
+      "selected_order": "order_raw16_53.npz",
+      "cells": 43328,
+      "checks": [
+        {
+          "source": "longer_milp",
+          "order": "order_raw16_53.npz",
+          "achieved_peak": 53,
+          "edits": 2014,
+          "reported_lower": 2014,
+          "sha256": "25e0c2eee7b86920e7f0c401d480edbc4800370f6275c62d9f8f528749e66ff8",
+          "winners_sha256": "41dc9781b06f37b544fee28186cfde55718370b3c042b73422a695a06757afbf"
+        },
+        {
+          "source": "local_search",
+          "order": "repair_order_raw16_53.npz",
+          "achieved_peak": 53,
+          "edits": 2034,
+          "reported_lower": 0,
+          "sha256": "0068fecfe852703e1081f6c181db22f82e3df72a39c7d9500155aeb475e97d79",
+          "winners_sha256": "4cb0948125db5316480a47ceeaec46e9960bbd447069ce4782842673ee8cec31"
+        }
+      ]
+    }
+  ],
+  "verified_orders": 10,
+  "lower_bound_evidence": "Numerical MIP dual plus preexisting bounds; witness replay verifies upper bounds."
+}

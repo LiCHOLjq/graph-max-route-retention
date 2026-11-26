@@ -1,0 +1,37 @@
+{
+  "environment": {
+    "cpu": [
+      14
+    ],
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "python": "3.12.3",
+    "input_sha256": "0d4ed463d1627bb7f3e8420effe8f5545fd492ae8f88dab44ce86cee7b26d7e8",
+    "protocol_sha256": "34de60324d245f5a8c42ae42ff64560b4496e624ec27e4b0126d79d96ee586d6",
+    "code_sha256": "5639bd981ff4cb0c27392e8ff40031bd064b0ecf7d58ce9bd44706aff90f4dbc",
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1"
+  },
+  "finite_difference_max_abs": 8.67854399455581e-12,
+  "measures": {
+    "runs": 6,
+    "snapshots": 75,
+    "persistent": 1133671,
+    "previously_tied": 1267932,
+    "cells": 12998400,
+    "zero_ties": 1283871,
+    "positive_ties": 26687,
+    "changed_positive": 4299,
+    "changed": 1051391,
+    "medians": {
+      "id_peak": 168.0,
+      "degree_peak": 168.0,
+      "id_nonzero_peak": 84.0,
+      "degree_nonzero_peak": 84.0,
+      "act_rel": 0.39255493305137107,
+      "pre_relu_rel": 0.01590661472497499,
+      "projection_rel": 2.5628674701185397e-08
+    },
+    "maximum_projection_rel": 4.898328580924431e-08
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "status": "pass",
+  "replayed_runs": 6,
+  "direct_test_predictions_per_run": 1355,
+  "epochs_checked": 75,
+  "finite_difference_max_abs": 8.67854399455581e-12,
+  "parameters_sha256": "0107a9726a4a9d428caa8c3d327860b1cbbae6a5165e5fe6b22e9e96450f55be",
+  "raw_sha256": "d0a2e7585cb96ab1b781f4a262e838bc68aa73f57d4e2714f42b2ce2214337b8"
+}

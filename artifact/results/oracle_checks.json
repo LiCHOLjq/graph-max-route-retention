@@ -1,0 +1,60 @@
+{
+  "check_counts": {
+    "all_simple_n3_c1": 128,
+    "all_simple_n2_c2": 64,
+    "random_multihypergraphs": 50,
+    "random_realizable_graph_features": 36,
+    "random_precedence": 40,
+    "forced_winner_star": 1,
+    "realizable_opposing_channels": 4,
+    "identical_neighborhoods": 1,
+    "greedy_routing_gap": 1
+  },
+  "total_cases": 325,
+  "permutations_scored": 87039,
+  "free_enumeration_cases": 321,
+  "realized_shared_separate_gaps": [
+    {
+      "channels": 2,
+      "ordinary_sources": 4,
+      "sources": 8,
+      "rows": 4,
+      "shared_peak": 2,
+      "separate_order_peak": 1,
+      "free_peak": 1
+    },
+    {
+      "channels": 2,
+      "ordinary_sources": 8,
+      "sources": 16,
+      "rows": 8,
+      "shared_peak": 4,
+      "separate_order_peak": 1,
+      "free_peak": 1
+    },
+    {
+      "channels": 3,
+      "ordinary_sources": 9,
+      "sources": 27,
+      "rows": 18,
+      "shared_peak": 6,
+      "separate_order_peak": 1,
+      "free_peak": 1
+    },
+    {
+      "channels": 4,
+      "ordinary_sources": 16,
+      "sources": 64,
+      "rows": 48,
+      "shared_peak": 12,
+      "separate_order_peak": 1,
+      "free_peak": 1
+    }
+  ],
+  "repeated_neighborhood_peak": [
+    12,
+    3
+  ],
+  "scipy": "1.18.1",
+  "solver_sha256": "ea661e50720fdfe5b010cefe029b3d6b77b175b81dbaba8a3cf4e0ea1dcc9379"
+}

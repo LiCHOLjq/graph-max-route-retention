@@ -1,0 +1,10 @@
+{
+  "seed": 93281,
+  "random_instances": 48,
+  "cap_checks": 336,
+  "infeasible_cap_checks": 172,
+  "cover_histogram": {
+    "6": 300,
+    "9": 30
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "lower": 300,
+  "upper": 359,
+  "hot_sources": 1,
+  "tracked_pairs": 1853,
+  "pair_inequalities": 9460,
+  "rounds": 46,
+  "cycle_cuts": 7551,
+  "variables": 20500,
+  "seconds": 120.55381112400028,
+  "graph": "cora",
+  "mode": "bit1",
+  "cap": 86,
+  "budget_seconds": 120.0,
+  "achieved_peak": 86,
+  "affinity": [
+    8
+  ]
+}

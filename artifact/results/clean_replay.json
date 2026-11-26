@@ -1,0 +1,217 @@
+{
+  "status": "pass",
+  "cases": 16,
+  "closed": 12,
+  "same_reference_and_caps": true,
+  "primary_closed_cases_reproduced": 12,
+  "comparisons": [
+    {
+      "graph": "cora",
+      "mode": "bit1",
+      "cap": 86,
+      "first": [
+        240,
+        390
+      ],
+      "clean": [
+        242,
+        390
+      ]
+    },
+    {
+      "graph": "cora",
+      "mode": "bit1",
+      "cap": 127,
+      "first": [
+        90,
+        131
+      ],
+      "clean": [
+        90,
+        131
+      ]
+    },
+    {
+      "graph": "cora",
+      "mode": "bit2",
+      "cap": 86,
+      "first": [
+        186,
+        263
+      ],
+      "clean": [
+        186,
+        263
+      ]
+    },
+    {
+      "graph": "cora",
+      "mode": "raw16",
+      "cap": 53,
+      "first": [
+        2014,
+        2036
+      ],
+      "clean": [
+        2014,
+        2036
+      ]
+    },
+    {
+      "graph": "citeseer",
+      "mode": "bit1",
+      "cap": 29,
+      "first": [
+        109,
+        109
+      ],
+      "clean": [
+        109,
+        109
+      ]
+    },
+    {
+      "graph": "citeseer",
+      "mode": "bit1",
+      "cap": 49,
+      "first": [
+        34,
+        34
+      ],
+      "clean": [
+        34,
+        34
+      ]
+    },
+    {
+      "graph": "citeseer",
+      "mode": "bit2",
+      "cap": 29,
+      "first": [
+        59,
+        59
+      ],
+      "clean": [
+        59,
+        59
+      ]
+    },
+    {
+      "graph": "citeseer",
+      "mode": "raw16",
+      "cap": 21,
+      "first": [
+        107,
+        107
+      ],
+      "clean": [
+        107,
+        107
+      ]
+    },
+    {
+      "graph": "cornell",
+      "mode": "bit1",
+      "cap": 57,
+      "first": [
+        99,
+        99
+      ],
+      "clean": [
+        99,
+        99
+      ]
+    },
+    {
+      "graph": "cornell",
+      "mode": "bit1",
+      "cap": 68,
+      "first": [
+        43,
+        43
+      ],
+      "clean": [
+        43,
+        43
+      ]
+    },
+    {
+      "graph": "cornell",
+      "mode": "bit2",
+      "cap": 66,
+      "first": [
+        58,
+        58
+      ],
+      "clean": [
+        58,
+        58
+      ]
+    },
+    {
+      "graph": "cornell",
+      "mode": "raw16",
+      "cap": 43,
+      "first": [
+        398,
+        398
+      ],
+      "clean": [
+        398,
+        398
+      ]
+    },
+    {
+      "graph": "texas",
+      "mode": "bit1",
+      "cap": 62,
+      "first": [
+        99,
+        99
+      ],
+      "clean": [
+        99,
+        99
+      ]
+    },
+    {
+      "graph": "texas",
+      "mode": "bit1",
+      "cap": 75,
+      "first": [
+        36,
+        36
+      ],
+      "clean": [
+        36,
+        36
+      ]
+    },
+    {
+      "graph": "texas",
+      "mode": "bit2",
+      "cap": 71,
+      "first": [
+        65,
+        65
+      ],
+      "clean": [
+        65,
+        65
+      ]
+    },
+    {
+      "graph": "texas",
+      "mode": "raw16",
+      "cap": 96,
+      "first": [
+        63,
+        63
+      ],
+      "clean": [
+        63,
+        63
+      ]
+    }
+  ]
+}

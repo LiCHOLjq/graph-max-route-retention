@@ -1,0 +1,17 @@
+{
+  "graph": "cora",
+  "mode": "bit2",
+  "cap": 86,
+  "seed": 20263797,
+  "initial_edits": 263,
+  "achieved_peak": 86,
+  "edits": 254,
+  "attempts": 36868096,
+  "accepted": 2519457,
+  "improvements": 8,
+  "budget_seconds": 90.0,
+  "elapsed_seconds": 90.00583490700046,
+  "affinity": [
+    10
+  ]
+}

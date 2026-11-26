@@ -1,0 +1,15 @@
+{
+  "input_sha256": "0d4ed463d1627bb7f3e8420effe8f5545fd492ae8f88dab44ce86cee7b26d7e8",
+  "vertices": 2708,
+  "word_indicators": 1433,
+  "zero_rows": 0,
+  "distinct_word_vectors": 2692,
+  "repeated_vectors": 11,
+  "vertices_with_repeated_vectors": 27,
+  "size_distribution_of_repeated_classes": {
+    "2": 7,
+    "3": 3,
+    "4": 1
+  },
+  "same_supports_and_equality_classes_after_fp32_normalization": true
+}

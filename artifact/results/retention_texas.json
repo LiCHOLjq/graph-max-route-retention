@@ -1,0 +1,130 @@
+[
+  {
+    "name": "texas",
+    "mode": "bit1",
+    "k_star": 62,
+    "cap": 62,
+    "id_peak": 89,
+    "cells": 915,
+    "edits": {
+      "lex": 152,
+      "damage": 186,
+      "relief": 130,
+      "relocate": 116,
+      "degree": 295,
+      "minimax": 276
+    },
+    "peaks": {
+      "lex": 62,
+      "damage": 62,
+      "relief": 62,
+      "relocate": 62,
+      "degree": 62,
+      "minimax": 62
+    },
+    "overload_lb": 69,
+    "independent_lb": 69,
+    "common_lp": 85.5,
+    "lower": 86,
+    "feasible_edits": 116,
+    "feasible_method": "relocate",
+    "heuristic_s": 0.009850161000031221,
+    "bounds_s": 0.03420192399971711
+  },
+  {
+    "name": "texas",
+    "mode": "bit1",
+    "k_star": 62,
+    "cap": 75,
+    "id_peak": 89,
+    "cells": 915,
+    "edits": {
+      "lex": 88,
+      "damage": 121,
+      "relief": 49,
+      "relocate": 44,
+      "degree": 295,
+      "minimax": 276
+    },
+    "peaks": {
+      "lex": 71,
+      "damage": 74,
+      "relief": 74,
+      "relocate": 75,
+      "degree": 62,
+      "minimax": 62
+    },
+    "overload_lb": 26,
+    "independent_lb": 26,
+    "common_lp": 27.0,
+    "lower": 27,
+    "feasible_edits": 44,
+    "feasible_method": "relocate",
+    "heuristic_s": 0.019929500999751326,
+    "bounds_s": 0.02652813800068543
+  },
+  {
+    "name": "texas",
+    "mode": "bit2",
+    "k_star": 71,
+    "cap": 71,
+    "id_peak": 92,
+    "cells": 915,
+    "edits": {
+      "lex": 121,
+      "damage": 147,
+      "relief": 115,
+      "relocate": 77,
+      "degree": 220,
+      "minimax": 210
+    },
+    "peaks": {
+      "lex": 71,
+      "damage": 71,
+      "relief": 71,
+      "relocate": 71,
+      "degree": 71,
+      "minimax": 71
+    },
+    "overload_lb": 56,
+    "independent_lb": 56,
+    "common_lp": 57.0,
+    "lower": 57,
+    "feasible_edits": 77,
+    "feasible_method": "relocate",
+    "heuristic_s": 0.027611808000074234,
+    "bounds_s": 0.024662474999786355
+  },
+  {
+    "name": "texas",
+    "mode": "raw16",
+    "k_star": 96,
+    "cap": 96,
+    "id_peak": 102,
+    "cells": 2928,
+    "edits": {
+      "lex": 288,
+      "damage": 197,
+      "relief": 63,
+      "relocate": 63,
+      "degree": 1072,
+      "minimax": 1038
+    },
+    "peaks": {
+      "lex": 96,
+      "damage": 96,
+      "relief": 96,
+      "relocate": 96,
+      "degree": 96,
+      "minimax": 96
+    },
+    "overload_lb": 6,
+    "independent_lb": 6,
+    "common_lp": 6.0,
+    "lower": 6,
+    "feasible_edits": 63,
+    "feasible_method": "relief",
+    "heuristic_s": 0.02800114100045903,
+    "bounds_s": 0.02313086799949815
+  }
+]

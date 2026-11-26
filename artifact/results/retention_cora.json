@@ -1,0 +1,130 @@
+[
+  {
+    "name": "cora",
+    "mode": "bit1",
+    "k_star": 86,
+    "cap": 86,
+    "id_peak": 168,
+    "cells": 18956,
+    "edits": {
+      "lex": 473,
+      "damage": 2240,
+      "relief": 605,
+      "relocate": 390,
+      "degree": 9027,
+      "minimax": 8984
+    },
+    "peaks": {
+      "lex": 86,
+      "damage": 86,
+      "relief": 86,
+      "relocate": 86,
+      "degree": 86,
+      "minimax": 86
+    },
+    "overload_lb": 164,
+    "independent_lb": 164,
+    "common_lp": 187.0,
+    "lower": 187,
+    "feasible_edits": 390,
+    "feasible_method": "relocate",
+    "heuristic_s": 0.3037531800000579,
+    "bounds_s": 0.35372208899934776
+  },
+  {
+    "name": "cora",
+    "mode": "bit1",
+    "k_star": 86,
+    "cap": 127,
+    "id_peak": 168,
+    "cells": 18956,
+    "edits": {
+      "lex": 358,
+      "damage": 1744,
+      "relief": 156,
+      "relocate": 131,
+      "degree": 9027,
+      "minimax": 8984
+    },
+    "peaks": {
+      "lex": 121,
+      "damage": 127,
+      "relief": 127,
+      "relocate": 127,
+      "degree": 86,
+      "minimax": 86
+    },
+    "overload_lb": 82,
+    "independent_lb": 82,
+    "common_lp": 82.0,
+    "lower": 82,
+    "feasible_edits": 131,
+    "feasible_method": "relocate",
+    "heuristic_s": 0.4312681709998287,
+    "bounds_s": 0.16392705199996271
+  },
+  {
+    "name": "cora",
+    "mode": "bit2",
+    "k_star": 86,
+    "cap": 86,
+    "id_peak": 168,
+    "cells": 18956,
+    "edits": {
+      "lex": 316,
+      "damage": 883,
+      "relief": 377,
+      "relocate": 263,
+      "degree": 5972,
+      "minimax": 5918
+    },
+    "peaks": {
+      "lex": 86,
+      "damage": 86,
+      "relief": 86,
+      "relocate": 86,
+      "degree": 86,
+      "minimax": 86
+    },
+    "overload_lb": 145,
+    "independent_lb": 145,
+    "common_lp": 153.0,
+    "lower": 153,
+    "feasible_edits": 263,
+    "feasible_method": "relocate",
+    "heuristic_s": 0.23222000300029322,
+    "bounds_s": 0.11119387100006861
+  },
+  {
+    "name": "cora",
+    "mode": "raw16",
+    "k_star": 53,
+    "cap": 53,
+    "id_peak": 168,
+    "cells": 43328,
+    "edits": {
+      "lex": 2419,
+      "damage": 8145,
+      "relief": 2038,
+      "relocate": 2036,
+      "degree": 28915,
+      "minimax": 27108
+    },
+    "peaks": {
+      "lex": 53,
+      "damage": 53,
+      "relief": 53,
+      "relocate": 53,
+      "degree": 53,
+      "minimax": 53
+    },
+    "overload_lb": 1949,
+    "independent_lb": 1949,
+    "common_lp": 1964.0,
+    "lower": 1964,
+    "feasible_edits": 2036,
+    "feasible_method": "relocate",
+    "heuristic_s": 0.4354752910003299,
+    "bounds_s": 0.7232128870000452
+  }
+]
