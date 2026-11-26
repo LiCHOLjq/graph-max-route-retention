@@ -51,3 +51,22 @@ For a fresh run of the original experiment, execute `bash reproduce.sh`. It crea
 In a working copy, `python component_study.py --limit 17` verifies small components against exhaustive orders and replays all real component results. `python sensitivity.py cora` repeats the ID-permutation comparison; it also accepts `citeseer`, `cornell`, or `texas`. For the matched training run, pin `python trained_pool_control.py` to an available single CPU with `taskset`, keeping all three thread variables above at one. The script writes fitted arrays and measurements. Follow it with `python trained_pool_control.py --audit` and `python trained_pool_diagnostic.py` under the same affinity. `python plot_experimental_panels.py` and `python trained_pool_figure.py` regenerate result figures.
 
 Archived protocols in `artifact/` document the exploratory design and subsequent held-out and training checks. The hardware record retains compiler, CPU placement, thread counts, and timing definitions. The SHA-256 manifest covers the distributed files before new data or local reports are added.
+
+## TKDE revision after the v004 author-side review
+
+The additional single-channel construction realizes binary features and peak six on a simple undirected graph. Its independently enumerated cover size agrees with exact routing on all 74 input graphs. The compulsory-load audit reconstructs 18 frozen tensors and 75 learned snapshots. On all learned snapshots, ID already meets the lower bound, hence the minimum edit objective is zero.
+
+From the artifact directory, run these deterministic checks. Choose a new output path to preserve the archived observations.
+
+    python single_channel_check.py --out results/single_channel_recheck.json
+    python audit_forced_loads.py --out results/forced_loads_recheck.json
+
+The new Linux timing campaign compares degree, smallest feasible ID, relocation and best feasible orders at the same cap. With eight available physical cores, run
+
+    taskset -c 16-23 python reproduce_retention_costs.py --out results/new_costs
+
+Replace CPU numbers for the local machine. This command regenerates the orders, verifies them directly on the input graph and feature tensors, and checks all timed scatter outputs against a serial reference. It uses 101 randomized paired blocks. Cora repair uses the archived number of proposals instead of a wall-clock stop, so its reported 75.94 seconds applies to one generation on the measured server. Citation-graph frozen score generation and compilation precede these timers.
+
+The eight-thread median paired difference for the best Cora order versus degree was +15.995 microseconds, while preserving 8,668 additional reference winners. CiteSeer's 109-edit order versus 115-edit relocation had median paired difference -0.204 microseconds, with interquartile interval [-1.763, 1.885]. These measurements quantify route fidelity and execution cost at fixed peak. Raw measurements and checksums are in artifact/results/retention_costs. Absolute times should be compared within each randomized campaign.
+
+The forced-load reanalysis is a deterministic local Windows replay, with its Python/NumPy/SciPy versions and source hashes recorded in the JSON. Server timings used the original Linux environment. The original artifact-v1.0 tag remains a reference for the initial experiments.

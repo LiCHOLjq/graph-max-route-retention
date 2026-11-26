@@ -1,0 +1,40 @@
+{
+  "physical_cores": [
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23
+  ],
+  "observed_cpus": {
+    "1": [
+      16
+    ],
+    "8": [
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+    ]
+  },
+  "compiler_flags": [
+    "-O3",
+    "-std=c++17",
+    "-fopenmp",
+    "-fPIC",
+    "-shared"
+  ],
+  "compiler": "g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0",
+  "python": "3.12.3",
+  "numpy": "2.5.5",
+  "warmup_blocks": 2,
+  "measured_blocks": 101,
+  "kernel_sha256": "38a748f8d8c6e436f3f4269dd7b1c553b4858ff3b72c209743c965322c09d25c"
+}
