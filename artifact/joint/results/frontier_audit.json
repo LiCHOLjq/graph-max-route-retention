@@ -1,0 +1,1518 @@
+{
+  "small": {
+    "reported_budget_rows": 310,
+    "witnesses": 143,
+    "small_feature_graph_cases": 120,
+    "small_exact_sha256": "5d41d814efeb88b28b4a8192b49fb0bc2ef2f30baba7b0cfb0720894d228aed2",
+    "comparison": "Exact equality of complete direct frontiers, feasible budget minima and tagged lexicographic solutions versus independent factorial-order enumeration."
+  },
+  "panel_replays": {
+    "verified_witnesses": 223,
+    "verified_panels": 64,
+    "uncertified_panels": 0,
+    "raw_inputs_sha256": "0ea57a5d218c108db24d8e039b9b37f015585f6ddb2ef64570439139f51d050c",
+    "allpriority_sha256": "9ba381039af51ef63fe2e9dd48e4ea2b99eb9b2854156e39948bdaeb0c51f53a",
+    "scope": "Witness feasibility/coordinates/slot occupancy replay; large-panel completeness comes from the all-priority search.",
+    "cases": [
+      {
+        "graph": "1138_bus",
+        "root": 120,
+        "verified_triples": [
+          [
+            2,
+            3,
+            2
+          ],
+          [
+            2,
+            4,
+            0
+          ]
+        ]
+      },
+      {
+        "graph": "1138_bus",
+        "root": 94,
+        "verified_triples": [
+          [
+            2,
+            4,
+            10
+          ],
+          [
+            2,
+            5,
+            5
+          ],
+          [
+            2,
+            6,
+            2
+          ],
+          [
+            2,
+            8,
+            0
+          ]
+        ]
+      },
+      {
+        "graph": "1138_bus",
+        "root": 716,
+        "verified_triples": [
+          [
+            2,
+            3,
+            15
+          ],
+          [
+            2,
+            4,
+            8
+          ],
+          [
+            2,
+            5,
+            3
+          ],
+          [
+            2,
+            6,
+            0
+          ]
+        ]
+      },
+      {
+        "graph": "1138_bus",
+        "root": 914,
+        "verified_triples": [
+          [
+            2,
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "graph": "1138_bus",
+        "root": 147,
+        "verified_triples": [
+          [
+            2,
+            3,
+            4
+          ],
+          [
+            2,
+            4,
+            0
+          ]
+        ]
+      },
+      {
+        "graph": "1138_bus",
+        "root": 195,
+        "verified_triples": [
+          [
+            2,
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "graph": "1138_bus",
+        "root": 1016,
+        "verified_triples": [
+          [
+            2,
+            3,
+            9
+          ],
+          [
+            2,
+            4,
+            6
+          ],
+          [
+            2,
+            5,
+            2
+          ],
+          [
+            2,
+            6,
+            0
+          ]
+        ]
+      },
+      {
+        "graph": "1138_bus",
+        "root": 444,
+        "verified_triples": [
+          [
+            1,
+            4,
+            5
+          ],
+          [
+            2,
+            3,
+            3
+          ],
+          [
+            2,
+            4,
+            0
+          ]
+        ]
+      },
+      {
+        "graph": "1138_bus",
+        "root": 384,
+        "verified_triples": [
+          [
+            2,
+            4,
+            13
+          ],
+          [
+            2,
+            5,
+            5
+          ],
+          [
+            2,
+            7,
+            0
+          ]
+        ]
+      },
+      {
+        "graph": "1138_bus",
+        "root": 821,
+        "verified_triples": [
+          [
+            2,
+            3,
+            7
+          ],
+          [
+            2,
+            4,
+            1
+          ],
+          [
+            2,
+            5,
+            0
+          ]
+        ]
+      },
+      {
+        "graph": "1138_bus",
+        "root": 23,
+        "verified_triples": [
+          [
+            2,
+            3,
+            12
+          ],
+          [
+            2,
+            4,
+            0
+          ]
+        ]
+      },
+      {
+        "graph": "1138_bus",
+        "root": 601,
+        "verified_triples": [
+          [
+            1,
+            4,
+            0
+          ],
+          [
+            2,
+            3,
+            16
+          ]
+        ]
+      },
+      {
+        "graph": "1138_bus",
+        "root": 323,
+        "verified_triples": [
+          [
+            1,
+            4,
+            24
+          ],
+          [
+            1,
+            5,
+            18
+          ],
+          [
+            1,
+            6,
+            13
+          ],
+          [
+            1,
+            7,
+            9
+          ],
+          [
+            1,
+            8,
+            7
+          ],
+          [
+            1,
+            9,
+            2
+          ],
+          [
+            2,
+            4,
+            18
+          ],
+          [
+            2,
+            5,
+            12
+          ],
+          [
+            2,
+            6,
+            9
+          ],
+          [
+            2,
+            7,
+            7
+          ],
+          [
+            2,
+            8,
+            3
+          ],
+          [
+            2,
+            9,
+            0
+          ]
+        ]
+      },
+      {
+        "graph": "1138_bus",
+        "root": 313,
+        "verified_triples": [
+          [
+            2,
+            3,
+            22
+          ],
+          [
+            2,
+            4,
+            12
+          ],
+          [
+            2,
+            5,
+            5
+          ],
+          [
+            2,
+            6,
+            3
+          ],
+          [
+            2,
+            7,
+            1
+          ],
+          [
+            2,
+            8,
+            0
+          ]
+        ]
+      },
+      {
+        "graph": "1138_bus",
+        "root": 927,
+        "verified_triples": [
+          [
+            2,
+            3,
+            4
+          ],
+          [
+            2,
+            4,
+            0
+          ]
+        ]
+      },
+      {
+        "graph": "1138_bus",
+        "root": 437,
+        "verified_triples": [
+          [
+            2,
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "graph": "BCSSTK14",
+        "root": 1591,
+        "verified_triples": [
+          [
+            4,
+            4,
+            8
+          ],
+          [
+            4,
+            6,
+            4
+          ],
+          [
+            4,
+            7,
+            0
+          ]
+        ]
+      },
+      {
+        "graph": "BCSSTK14",
+        "root": 1406,
+        "verified_triples": [
+          [
+            3,
+            4,
+            3
+          ],
+          [
+            3,
+            5,
+            0
+          ]
+        ]
+      },
+      {
+        "graph": "BCSSTK14",
+        "root": 542,
+        "verified_triples": [
+          [
+            2,
+            5,
+            3
+          ],
+          [
+            2,
+            6,
+            0
+          ]
+        ]
+      },
+      {
+        "graph": "BCSSTK14",
+        "root": 1799,
+        "verified_triples": [
+          [
+            3,
+            4,
+            6
+          ],
+          [
+            3,
+            6,
+            0
+          ]
+        ]
+      },
+      {
+        "graph": "BCSSTK14",
+        "root": 1338,
+        "verified_triples": [
+          [
+            2,
+            4,
+            2
+          ],
+          [
+            2,
+            5,
+            0
+          ]
+        ]
+      },
+      {
+        "graph": "BCSSTK14",
+        "root": 945,
+        "verified_triples": [
+          [
+            5,
+            4,
+            4
+          ],
+          [
+            5,
+            5,
+            0
+          ]
+        ]
+      },
+      {
+        "graph": "BCSSTK14",
+        "root": 1396,
+        "verified_triples": [
+          [
+            3,
+            3,
+            27
+          ],
+          [
+            3,
+            4,
+            10
+          ],
+          [
+            3,
+            5,
+            3
+          ],
+          [
+            3,
+            6,
+            0
+          ]
+        ]
+      },
+      {
+        "graph": "BCSSTK14",
+        "root": 949,
+        "verified_triples": [
+          [
+            3,
+            4,
+            19
+          ],
+          [
+            3,
+            5,
+            1
+          ],
+          [
+            3,
+            6,
+            0
+          ]
+        ]
+      },
+      {
+        "graph": "BCSSTK14",
+        "root": 88,
+        "verified_triples": [
+          [
+            3,
+            4,
+            3
+          ],
+          [
+            3,
+            5,
+            0
+          ]
+        ]
+      },
+      {
+        "graph": "BCSSTK14",
+        "root": 214,
+        "verified_triples": [
+          [
+            3,
+            5,
+            0
+          ]
+        ]
+      },
+      {
+        "graph": "BCSSTK14",
+        "root": 782,
+        "verified_triples": [
+          [
+            3,
+            3,
+            28
+          ],
+          [
+            3,
+            4,
+            0
+          ]
+        ]
+      },
+      {
+        "graph": "BCSSTK14",
+        "root": 1072,
+        "verified_triples": [
+          [
+            2,
+            4,
+            3
+          ],
+          [
+            2,
+            5,
+            0
+          ],
+          [
+            3,
+            4,
+            2
+          ]
+        ]
+      },
+      {
+        "graph": "BCSSTK14",
+        "root": 1629,
+        "verified_triples": [
+          [
+            3,
+            4,
+            15
+          ],
+          [
+            3,
+            5,
+            8
+          ],
+          [
+            3,
+            6,
+            2
+          ],
+          [
+            4,
+            4,
+            13
+          ],
+          [
+            4,
+            5,
+            6
+          ],
+          [
+            4,
+            6,
+            0
+          ]
+        ]
+      },
+      {
+        "graph": "BCSSTK14",
+        "root": 1594,
+        "verified_triples": [
+          [
+            3,
+            5,
+            0
+          ]
+        ]
+      },
+      {
+        "graph": "BCSSTK14",
+        "root": 1618,
+        "verified_triples": [
+          [
+            3,
+            3,
+            6
+          ],
+          [
+            3,
+            4,
+            4
+          ],
+          [
+            3,
+            5,
+            0
+          ]
+        ]
+      },
+      {
+        "graph": "BCSSTK14",
+        "root": 1279,
+        "verified_triples": [
+          [
+            5,
+            4,
+            17
+          ],
+          [
+            5,
+            5,
+            5
+          ],
+          [
+            5,
+            6,
+            0
+          ]
+        ]
+      },
+      {
+        "graph": "CA-GrQc",
+        "root": 16888,
+        "verified_triples": [
+          [
+            3,
+            5,
+            4
+          ],
+          [
+            3,
+            6,
+            0
+          ]
+        ]
+      },
+      {
+        "graph": "CA-GrQc",
+        "root": 3063,
+        "verified_triples": [
+          [
+            4,
+            4,
+            8
+          ],
+          [
+            4,
+            5,
+            4
+          ],
+          [
+            4,
+            6,
+            0
+          ]
+        ]
+      },
+      {
+        "graph": "CA-GrQc",
+        "root": 6291,
+        "verified_triples": [
+          [
+            2,
+            3,
+            12
+          ],
+          [
+            2,
+            4,
+            7
+          ],
+          [
+            2,
+            5,
+            2
+          ],
+          [
+            2,
+            6,
+            0
+          ]
+        ]
+      },
+      {
+        "graph": "CA-GrQc",
+        "root": 16506,
+        "verified_triples": [
+          [
+            2,
+            3,
+            5
+          ],
+          [
+            2,
+            4,
+            1
+          ],
+          [
+            2,
+            5,
+            0
+          ]
+        ]
+      },
+      {
+        "graph": "CA-GrQc",
+        "root": 7506,
+        "verified_triples": [
+          [
+            1,
+            3,
+            18
+          ],
+          [
+            1,
+            4,
+            12
+          ],
+          [
+            1,
+            5,
+            8
+          ],
+          [
+            2,
+            3,
+            10
+          ],
+          [
+            2,
+            4,
+            4
+          ],
+          [
+            2,
+            5,
+            0
+          ]
+        ]
+      },
+      {
+        "graph": "CA-GrQc",
+        "root": 7625,
+        "verified_triples": [
+          [
+            2,
+            4,
+            6
+          ],
+          [
+            2,
+            5,
+            4
+          ],
+          [
+            2,
+            6,
+            1
+          ],
+          [
+            2,
+            7,
+            0
+          ]
+        ]
+      },
+      {
+        "graph": "CA-GrQc",
+        "root": 25844,
+        "verified_triples": [
+          [
+            1,
+            4,
+            2
+          ],
+          [
+            1,
+            5,
+            0
+          ]
+        ]
+      },
+      {
+        "graph": "CA-GrQc",
+        "root": 3409,
+        "verified_triples": [
+          [
+            1,
+            4,
+            6
+          ],
+          [
+            2,
+            4,
+            0
+          ]
+        ]
+      },
+      {
+        "graph": "CA-GrQc",
+        "root": 9025,
+        "verified_triples": [
+          [
+            8,
+            9,
+            24
+          ],
+          [
+            8,
+            10,
+            18
+          ],
+          [
+            8,
+            12,
+            0
+          ]
+        ]
+      },
+      {
+        "graph": "CA-GrQc",
+        "root": 14176,
+        "verified_triples": [
+          [
+            1,
+            4,
+            19
+          ],
+          [
+            1,
+            5,
+            9
+          ],
+          [
+            1,
+            6,
+            8
+          ],
+          [
+            2,
+            4,
+            8
+          ],
+          [
+            2,
+            5,
+            1
+          ],
+          [
+            2,
+            6,
+            0
+          ]
+        ]
+      },
+      {
+        "graph": "CA-GrQc",
+        "root": 12733,
+        "verified_triples": [
+          [
+            3,
+            4,
+            9
+          ],
+          [
+            3,
+            5,
+            2
+          ],
+          [
+            3,
+            6,
+            0
+          ]
+        ]
+      },
+      {
+        "graph": "CA-GrQc",
+        "root": 1350,
+        "verified_triples": [
+          [
+            1,
+            3,
+            8
+          ],
+          [
+            1,
+            4,
+            3
+          ],
+          [
+            1,
+            5,
+            0
+          ]
+        ]
+      },
+      {
+        "graph": "CA-GrQc",
+        "root": 3561,
+        "verified_triples": [
+          [
+            1,
+            3,
+            11
+          ],
+          [
+            1,
+            4,
+            2
+          ],
+          [
+            1,
+            5,
+            0
+          ]
+        ]
+      },
+      {
+        "graph": "CA-GrQc",
+        "root": 3431,
+        "verified_triples": [
+          [
+            4,
+            5,
+            13
+          ],
+          [
+            4,
+            6,
+            5
+          ],
+          [
+            4,
+            8,
+            0
+          ]
+        ]
+      },
+      {
+        "graph": "CA-GrQc",
+        "root": 20243,
+        "verified_triples": [
+          [
+            1,
+            3,
+            10
+          ],
+          [
+            1,
+            4,
+            4
+          ],
+          [
+            2,
+            3,
+            5
+          ],
+          [
+            2,
+            4,
+            0
+          ]
+        ]
+      },
+      {
+        "graph": "CA-GrQc",
+        "root": 9018,
+        "verified_triples": [
+          [
+            4,
+            5,
+            16
+          ],
+          [
+            4,
+            6,
+            12
+          ],
+          [
+            4,
+            7,
+            11
+          ],
+          [
+            4,
+            9,
+            1
+          ],
+          [
+            4,
+            10,
+            0
+          ]
+        ]
+      },
+      {
+        "graph": "Facebook",
+        "root": 1391,
+        "verified_triples": [
+          [
+            5,
+            6,
+            6
+          ],
+          [
+            5,
+            8,
+            4
+          ],
+          [
+            5,
+            10,
+            2
+          ],
+          [
+            5,
+            12,
+            0
+          ]
+        ]
+      },
+      {
+        "graph": "Facebook",
+        "root": 610,
+        "verified_triples": [
+          [
+            3,
+            4,
+            14
+          ],
+          [
+            3,
+            5,
+            7
+          ],
+          [
+            3,
+            6,
+            0
+          ]
+        ]
+      },
+      {
+        "graph": "Facebook",
+        "root": 445,
+        "verified_triples": [
+          [
+            2,
+            3,
+            18
+          ],
+          [
+            2,
+            4,
+            9
+          ],
+          [
+            2,
+            5,
+            6
+          ],
+          [
+            2,
+            6,
+            5
+          ],
+          [
+            2,
+            8,
+            0
+          ]
+        ]
+      },
+      {
+        "graph": "Facebook",
+        "root": 363,
+        "verified_triples": [
+          [
+            3,
+            4,
+            17
+          ],
+          [
+            3,
+            5,
+            11
+          ],
+          [
+            3,
+            6,
+            9
+          ],
+          [
+            3,
+            7,
+            7
+          ],
+          [
+            3,
+            8,
+            2
+          ],
+          [
+            3,
+            9,
+            0
+          ]
+        ]
+      },
+      {
+        "graph": "Facebook",
+        "root": 1968,
+        "verified_triples": [
+          [
+            4,
+            4,
+            1
+          ],
+          [
+            4,
+            5,
+            0
+          ]
+        ]
+      },
+      {
+        "graph": "Facebook",
+        "root": 1318,
+        "verified_triples": [
+          [
+            2,
+            3,
+            19
+          ],
+          [
+            2,
+            4,
+            12
+          ],
+          [
+            2,
+            6,
+            7
+          ],
+          [
+            2,
+            7,
+            0
+          ]
+        ]
+      },
+      {
+        "graph": "Facebook",
+        "root": 669,
+        "verified_triples": [
+          [
+            4,
+            4,
+            7
+          ],
+          [
+            4,
+            5,
+            5
+          ],
+          [
+            4,
+            6,
+            4
+          ],
+          [
+            4,
+            8,
+            1
+          ],
+          [
+            4,
+            9,
+            0
+          ]
+        ]
+      },
+      {
+        "graph": "Facebook",
+        "root": 3622,
+        "verified_triples": [
+          [
+            3,
+            10,
+            14
+          ],
+          [
+            3,
+            11,
+            11
+          ],
+          [
+            3,
+            12,
+            9
+          ],
+          [
+            3,
+            13,
+            8
+          ],
+          [
+            3,
+            15,
+            6
+          ],
+          [
+            3,
+            16,
+            3
+          ],
+          [
+            3,
+            18,
+            0
+          ]
+        ]
+      },
+      {
+        "graph": "Facebook",
+        "root": 2209,
+        "verified_triples": [
+          [
+            7,
+            5,
+            44
+          ],
+          [
+            7,
+            6,
+            40
+          ],
+          [
+            7,
+            7,
+            25
+          ],
+          [
+            7,
+            8,
+            24
+          ],
+          [
+            7,
+            10,
+            14
+          ],
+          [
+            7,
+            11,
+            0
+          ]
+        ]
+      },
+      {
+        "graph": "Facebook",
+        "root": 2926,
+        "verified_triples": [
+          [
+            3,
+            4,
+            1
+          ],
+          [
+            3,
+            5,
+            0
+          ]
+        ]
+      },
+      {
+        "graph": "Facebook",
+        "root": 3812,
+        "verified_triples": [
+          [
+            2,
+            3,
+            14
+          ],
+          [
+            2,
+            4,
+            2
+          ],
+          [
+            2,
+            5,
+            0
+          ]
+        ]
+      },
+      {
+        "graph": "Facebook",
+        "root": 1007,
+        "verified_triples": [
+          [
+            5,
+            4,
+            8
+          ],
+          [
+            5,
+            5,
+            3
+          ],
+          [
+            5,
+            6,
+            1
+          ],
+          [
+            5,
+            7,
+            0
+          ]
+        ]
+      },
+      {
+        "graph": "Facebook",
+        "root": 3997,
+        "verified_triples": [
+          [
+            3,
+            7,
+            15
+          ],
+          [
+            3,
+            8,
+            13
+          ],
+          [
+            3,
+            9,
+            11
+          ],
+          [
+            3,
+            10,
+            9
+          ],
+          [
+            3,
+            11,
+            8
+          ],
+          [
+            3,
+            12,
+            6
+          ],
+          [
+            3,
+            15,
+            4
+          ],
+          [
+            3,
+            16,
+            3
+          ],
+          [
+            3,
+            18,
+            0
+          ]
+        ]
+      },
+      {
+        "graph": "Facebook",
+        "root": 2756,
+        "verified_triples": [
+          [
+            7,
+            5,
+            21
+          ],
+          [
+            7,
+            6,
+            13
+          ],
+          [
+            7,
+            7,
+            9
+          ],
+          [
+            7,
+            8,
+            0
+          ]
+        ]
+      },
+      {
+        "graph": "Facebook",
+        "root": 449,
+        "verified_triples": [
+          [
+            2,
+            3,
+            14
+          ],
+          [
+            2,
+            4,
+            3
+          ],
+          [
+            2,
+            5,
+            1
+          ],
+          [
+            2,
+            6,
+            0
+          ]
+        ]
+      },
+      {
+        "graph": "Facebook",
+        "root": 2954,
+        "verified_triples": [
+          [
+            5,
+            5,
+            24
+          ],
+          [
+            5,
+            6,
+            19
+          ],
+          [
+            5,
+            7,
+            15
+          ],
+          [
+            5,
+            8,
+            10
+          ],
+          [
+            5,
+            9,
+            0
+          ],
+          [
+            6,
+            7,
+            14
+          ]
+        ]
+      }
+    ]
+  }
+}

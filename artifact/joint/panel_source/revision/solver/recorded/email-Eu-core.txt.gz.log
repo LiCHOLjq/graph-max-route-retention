@@ -1,0 +1,88 @@
+rerun.py:67: RuntimeWarning: Unrecognized options detected: {'threads'}. These will be passed to HiGHS verbatim.
+  result = original_milp(*args, options=effective_options, **kwargs)
+Running HiGHS 1.12.0 (git hash: 4f96ee8): Copyright (c) 2025 HiGHS under MIT licence terms
+MIP has 15652 rows; 986 cols; 31304 nonzeros; 986 integer variables (986 binary)
+Coefficient ranges:
+  Matrix  [1e+00, 1e+00]
+  Cost    [1e+00, 1e+00]
+  Bound   [1e+00, 1e+00]
+  RHS     [1e+00, 1e+00]
+Presolving model
+15652 rows, 837 cols, 31304 nonzeros  0s
+15652 rows, 837 cols, 31304 nonzeros  0s
+Presolve reductions: rows 15652(-0); columns 837(-149); nonzeros 31304(-0) 
+Objective function is integral with scale 1
+
+Solving MIP model with:
+   15652 rows
+   837 cols (837 binary, 0 integer, 0 implied int., 0 continuous, 0 domain fixed)
+   31304 nonzeros
+
+Src: B => Branching; C => Central rounding; F => Feasibility pump; H => Heuristic;
+     I => Shifting; J => Feasibility jump; L => Sub-MIP; P => Empty MIP; R => Randomized rounding;
+     S => Solve LP; T => Evaluate node; U => Unbounded; X => User solution; Y => HiGHS solution;
+     Z => ZI Round; l => Trivial lower; p => Trivial point; u => Trivial upper; z => Trivial zero
+
+        Nodes      |    B&B Tree     |            Objective Bounds              |  Dynamic Constraints |       Work      
+Src  Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
+
+ u       0       0         0   0.00%   -inf            837                Large        0      0      0         0     0.0s
+ J       0       0         0   0.00%   -inf            836                Large        0      0      0         0     0.1s
+ R       0       0         0   0.00%   496             835               40.60%        0      0      0      1047     0.1s
+ S       0       0         0   0.00%   496             833               40.46%       93     22      0      1277     0.4s
+ S       0       0         0   0.00%   496             832               40.38%      100     29      0      1309     0.6s
+ S       0       0         0   0.00%   496             818               39.36%      118     44      0      1412     0.7s
+ C       0       0         0   0.00%   496             817               39.29%      118     44      0      1701     0.7s
+ S       0       0         0   0.00%   496             813               38.99%      150     55      0      1701     0.8s
+ S       0       0         0   0.00%   496             808               38.61%      162     60      0      1879     0.8s
+ S       0       0         0   0.00%   496.75          795               37.52%      179     70      0      1987     0.9s
+ S       0       0         0   0.00%   517.875         792               34.61%      228     83      0      2402     1.0s
+ S       0       0         0   0.00%   521.55          785               33.56%      242     86      0      2477     1.1s
+ S       0       0         0   0.00%   522.75          782               33.15%      250     88      0      2556     1.1s
+ S       0       0         0   0.00%   525             778               32.52%      254    107      0      2616     1.2s
+ S       0       0         0   0.00%   533.4375        774               31.08%      273    117      0      2839     1.2s
+ S       0       0         0   0.00%   536.0984848     772               30.56%      328    119      0      2987     1.3s
+ S       0       0         0   0.00%   537.797619      770               30.16%      339    123      0      3099     1.3s
+ S       0       0         0   0.00%   537.9642857     764               29.59%      342    126      0      3139     1.3s
+ S       0       0         0   0.00%   555.4195469     763               27.21%      979    201      0      7086     3.0s
+ S       0       0         0   0.00%   555.4195469     759               26.82%      979    201      0      7086     3.0s
+
+        Nodes      |    B&B Tree     |            Objective Bounds              |  Dynamic Constraints |       Work      
+Src  Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
+
+ S       0       0         0   0.00%   555.4195469     758               26.73%      979    201      0      7086     3.1s
+ S       0       0         0   0.00%   555.4195469     757               26.63%      979    201      0      7086     3.1s
+ S       0       0         0   0.00%   555.4195469     756               26.53%      979    201      0      7086     3.1s
+ S       0       0         0   0.00%   555.4195469     755               26.43%      979    201      0      7086     3.1s
+ S       0       0         0   0.00%   555.4195469     751               26.04%      979    201      0      7086     3.1s
+ S       0       0         0   0.00%   555.4195469     724               23.28%      979    201      0      7086     3.1s
+ S       0       0         0   0.00%   555.4195469     721               22.97%      979    201      0      7086     3.2s
+ L       0       0         0   0.00%   555.4195469     566                1.87%      979    201      0      7086     3.2s
+
+Symmetry detection completed in 0.0s
+Found 2 full orbitope(s) acting on 4 columns
+
+ L       0       0         0   0.00%   555.4195469     564                1.52%      968    142      0      7958     6.6s
+         2       2         1   0.00%   555.5549755     564                1.50%      980    142     24     71123    20.0s
+         2       2         1   0.00%   555.5549755     564                1.50%      980    142     24     71123    20.0s
+
+Solving report
+  Status            Time limit reached
+  Primal bound      564
+  Dual bound        556
+  Gap               1.42%
+  P-D integral      1.25167334039
+  Solution status   feasible
+                    564 (objective)
+                    0 (bound viol.)
+                    0 (int. viol.)
+                    0 (row viol.)
+  Timing            20.01
+  Max sub-MIP depth 2
+  Nodes             2
+  Repair LPs        0
+  LP iterations     71123
+                    49944 (strong br.)
+                    6039 (separation)
+                    13705 (heuristics)
+Checked email-Eu-core.txt.gz: 418 disjoint edges, raw dual 556.0, integer lower 556, feasible upper 564; replayed 986 rows.

@@ -1,0 +1,3527 @@
+{
+  "environment": {
+    "compiler": "g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0",
+    "flags": [
+      "-O3",
+      "-std=c++17",
+      "-DNDEBUG",
+      "-shared",
+      "-fPIC"
+    ],
+    "cpp_sha256": "1db7d604798daa5f3c2e1e5d5c940f80e88ce0b44a559166343d2370b5c02f2c",
+    "binary_sha256": "87e27862b30a8fd7fef26920a0b13b26c93f5908b6cc5aed0d2e1bd98cbf0a17",
+    "platform": "Linux-6.17.0-1033-oem-x86_64-with-glibc2.39",
+    "machine": "x86_64",
+    "processor": "x86_64",
+    "python": "3.12.3",
+    "numpy": "2.5.5",
+    "affinity": [
+      2
+    ],
+    "maxrss_kib_whole_python_process": 49176
+  },
+  "units": "nanoseconds",
+  "method": "Single-threaded C++17, one warm-up per kernel and seven rotated blocks. Row priority is compiled into the identical CSR ordering. Sync uses a separate output buffer; in-place reads are precompiled to physical slots that are reused after final reads. Source IDs for updated rows in tagged mode use the final output winner tape. No answer is preloaded. Tape initialization occurs implicitly during reduction. The timers include forward max, copy-to-slot/writeback, and backward scatter. Outside timing: plan build, allocation, input reset, gradient zeroing, oracle, and per-run verification. Memory is native per-policy live buffer capacity including slot pool; Python allocator, verifier, coallocated benchmark modes, allocator padding and graph generation are excluded from these counts. maxrss_kib, if present, describes the whole Python process alone.",
+  "cases": [
+    {
+      "name": "cora/bit1",
+      "graph": "cora",
+      "feature_mode": "bit1",
+      "execution": "id",
+      "priority": "id",
+      "n": 2708,
+      "channels": 7,
+      "csr_entries": 13264,
+      "upstream": "r+1",
+      "expected_sha256": {
+        "values": "661a2142e558b031e4820cb0c5c54d168a0d4ff7ce2f8a194c1a6268567d8831",
+        "winners": "e94e30486fece5cb7a1b2fbef87dd0316aacfaaa0fa2ddc2c2a565a124066699",
+        "gradient": "e0199adfb6f5bcb78ebc30b377b8f9a05f04f60a71db0b0b30aad3ddbaa0b067"
+      },
+      "modes": {
+        "sync": {
+          "peak_slots": 0,
+          "saved_rows": 0,
+          "updated_reads": 0,
+          "updated_tag_reads": 0,
+          "buffers_bytes": {
+            "value_rows": 75824,
+            "snapshot_rows": 0,
+            "distinct_output_values": 75824,
+            "winner_tape": 75824,
+            "scratch_value_row": 0,
+            "common_csr_row_ptr": 10836,
+            "common_csr_columns": 53056,
+            "execution_order": 10832,
+            "read_plan": 0,
+            "save_plan": 0,
+            "priority_rank": 0,
+            "backward_input_gradient": 75824,
+            "backward_output_gradient": 75824,
+            "forward_value_tape_snapshot_scratch": 227472,
+            "schedule_excluding_csr": 10832
+          },
+          "blocks": [
+            {
+              "block": 1,
+              "run_position": 1,
+              "forward_ns": 282710,
+              "backward_ns": 18870,
+              "total_ns": 301580
+            },
+            {
+              "block": 2,
+              "run_position": 4,
+              "forward_ns": 286613,
+              "backward_ns": 19864,
+              "total_ns": 306477
+            },
+            {
+              "block": 3,
+              "run_position": 3,
+              "forward_ns": 288904,
+              "backward_ns": 19046,
+              "total_ns": 307950
+            },
+            {
+              "block": 4,
+              "run_position": 2,
+              "forward_ns": 282639,
+              "backward_ns": 18853,
+              "total_ns": 301492
+            },
+            {
+              "block": 5,
+              "run_position": 4,
+              "forward_ns": 272496,
+              "backward_ns": 19845,
+              "total_ns": 292341
+            },
+            {
+              "block": 6,
+              "run_position": 3,
+              "forward_ns": 283100,
+              "backward_ns": 20183,
+              "total_ns": 303283
+            },
+            {
+              "block": 7,
+              "run_position": 2,
+              "forward_ns": 285896,
+              "backward_ns": 18891,
+              "total_ns": 304787
+            }
+          ],
+          "median_forward_ns": 283100,
+          "median_backward_ns": 19046,
+          "median_total_ns": 303283,
+          "verification": {
+            "warmup_and_blocks": 8,
+            "exact_values": true,
+            "exact_winners": true,
+            "exact_input_gradient": true
+          }
+        },
+        "original_only": {
+          "peak_slots": 1043,
+          "saved_rows": 1478,
+          "updated_reads": 0,
+          "updated_tag_reads": 0,
+          "buffers_bytes": {
+            "value_rows": 75824,
+            "snapshot_rows": 29204,
+            "distinct_output_values": 0,
+            "winner_tape": 75824,
+            "scratch_value_row": 28,
+            "common_csr_row_ptr": 10836,
+            "common_csr_columns": 53056,
+            "execution_order": 10832,
+            "read_plan": 53056,
+            "save_plan": 10832,
+            "priority_rank": 0,
+            "backward_input_gradient": 75824,
+            "backward_output_gradient": 75824,
+            "forward_value_tape_snapshot_scratch": 180880,
+            "schedule_excluding_csr": 74720
+          },
+          "blocks": [
+            {
+              "block": 1,
+              "run_position": 2,
+              "forward_ns": 324296,
+              "backward_ns": 19159,
+              "total_ns": 343455
+            },
+            {
+              "block": 2,
+              "run_position": 1,
+              "forward_ns": 309284,
+              "backward_ns": 18812,
+              "total_ns": 328096
+            },
+            {
+              "block": 3,
+              "run_position": 4,
+              "forward_ns": 304939,
+              "backward_ns": 18842,
+              "total_ns": 323781
+            },
+            {
+              "block": 4,
+              "run_position": 3,
+              "forward_ns": 309125,
+              "backward_ns": 19055,
+              "total_ns": 328180
+            },
+            {
+              "block": 5,
+              "run_position": 3,
+              "forward_ns": 300822,
+              "backward_ns": 18922,
+              "total_ns": 319744
+            },
+            {
+              "block": 6,
+              "run_position": 2,
+              "forward_ns": 296079,
+              "backward_ns": 19864,
+              "total_ns": 315943
+            },
+            {
+              "block": 7,
+              "run_position": 1,
+              "forward_ns": 307276,
+              "backward_ns": 19889,
+              "total_ns": 327165
+            }
+          ],
+          "median_forward_ns": 307276,
+          "median_backward_ns": 19055,
+          "median_total_ns": 327165,
+          "verification": {
+            "warmup_and_blocks": 8,
+            "exact_values": true,
+            "exact_winners": true,
+            "exact_input_gradient": true
+          }
+        },
+        "physical": {
+          "peak_slots": 1043,
+          "saved_rows": 1478,
+          "updated_reads": 0,
+          "updated_tag_reads": 0,
+          "buffers_bytes": {
+            "value_rows": 75824,
+            "snapshot_rows": 29204,
+            "distinct_output_values": 0,
+            "winner_tape": 75824,
+            "scratch_value_row": 28,
+            "common_csr_row_ptr": 10836,
+            "common_csr_columns": 53056,
+            "execution_order": 10832,
+            "read_plan": 53056,
+            "save_plan": 10832,
+            "priority_rank": 0,
+            "backward_input_gradient": 75824,
+            "backward_output_gradient": 75824,
+            "forward_value_tape_snapshot_scratch": 180880,
+            "schedule_excluding_csr": 74720
+          },
+          "blocks": [
+            {
+              "block": 1,
+              "run_position": 3,
+              "forward_ns": 304684,
+              "backward_ns": 18894,
+              "total_ns": 323578
+            },
+            {
+              "block": 2,
+              "run_position": 2,
+              "forward_ns": 312038,
+              "backward_ns": 19097,
+              "total_ns": 331135
+            },
+            {
+              "block": 3,
+              "run_position": 1,
+              "forward_ns": 324296,
+              "backward_ns": 19172,
+              "total_ns": 343468
+            },
+            {
+              "block": 4,
+              "run_position": 4,
+              "forward_ns": 303997,
+              "backward_ns": 18858,
+              "total_ns": 322855
+            },
+            {
+              "block": 5,
+              "run_position": 2,
+              "forward_ns": 322247,
+              "backward_ns": 19069,
+              "total_ns": 341316
+            },
+            {
+              "block": 6,
+              "run_position": 1,
+              "forward_ns": 302616,
+              "backward_ns": 19096,
+              "total_ns": 321712
+            },
+            {
+              "block": 7,
+              "run_position": 4,
+              "forward_ns": 323552,
+              "backward_ns": 19233,
+              "total_ns": 342785
+            }
+          ],
+          "median_forward_ns": 312038,
+          "median_backward_ns": 19096,
+          "median_total_ns": 331135,
+          "verification": {
+            "warmup_and_blocks": 8,
+            "exact_values": true,
+            "exact_winners": true,
+            "exact_input_gradient": true
+          }
+        },
+        "tagged": {
+          "peak_slots": 875,
+          "saved_rows": 1192,
+          "updated_reads": 349,
+          "updated_tag_reads": 2443,
+          "buffers_bytes": {
+            "value_rows": 75824,
+            "snapshot_rows": 24500,
+            "distinct_output_values": 0,
+            "winner_tape": 75824,
+            "scratch_value_row": 28,
+            "common_csr_row_ptr": 10836,
+            "common_csr_columns": 53056,
+            "execution_order": 10832,
+            "read_plan": 53056,
+            "save_plan": 10832,
+            "priority_rank": 10832,
+            "backward_input_gradient": 75824,
+            "backward_output_gradient": 75824,
+            "forward_value_tape_snapshot_scratch": 176176,
+            "schedule_excluding_csr": 85552
+          },
+          "blocks": [
+            {
+              "block": 1,
+              "run_position": 4,
+              "forward_ns": 817140,
+              "backward_ns": 19210,
+              "total_ns": 836350
+            },
+            {
+              "block": 2,
+              "run_position": 3,
+              "forward_ns": 812231,
+              "backward_ns": 19125,
+              "total_ns": 831356
+            },
+            {
+              "block": 3,
+              "run_position": 2,
+              "forward_ns": 793759,
+              "backward_ns": 18936,
+              "total_ns": 812695
+            },
+            {
+              "block": 4,
+              "run_position": 1,
+              "forward_ns": 807509,
+              "backward_ns": 19053,
+              "total_ns": 826562
+            },
+            {
+              "block": 5,
+              "run_position": 1,
+              "forward_ns": 833839,
+              "backward_ns": 19547,
+              "total_ns": 853386
+            },
+            {
+              "block": 6,
+              "run_position": 4,
+              "forward_ns": 809010,
+              "backward_ns": 19052,
+              "total_ns": 828062
+            },
+            {
+              "block": 7,
+              "run_position": 3,
+              "forward_ns": 829531,
+              "backward_ns": 19084,
+              "total_ns": 848615
+            }
+          ],
+          "median_forward_ns": 812231,
+          "median_backward_ns": 19084,
+          "median_total_ns": 831356,
+          "verification": {
+            "warmup_and_blocks": 8,
+            "exact_values": true,
+            "exact_winners": true,
+            "exact_input_gradient": true
+          }
+        }
+      }
+    },
+    {
+      "name": "cora/bit1",
+      "graph": "cora",
+      "feature_mode": "bit1",
+      "execution": "rcm",
+      "priority": "minimax",
+      "n": 2708,
+      "channels": 7,
+      "csr_entries": 13264,
+      "upstream": "r+1",
+      "expected_sha256": {
+        "values": "661a2142e558b031e4820cb0c5c54d168a0d4ff7ce2f8a194c1a6268567d8831",
+        "winners": "95ff242a9b61905e3629f8c161312023cef714751001ed1f2529c6b4ff5a4eb0",
+        "gradient": "9c9416ff23690b465921d31f3508768a977bcf7250fe62f0c3e9f2a029b147b0"
+      },
+      "modes": {
+        "sync": {
+          "peak_slots": 0,
+          "saved_rows": 0,
+          "updated_reads": 0,
+          "updated_tag_reads": 0,
+          "buffers_bytes": {
+            "value_rows": 75824,
+            "snapshot_rows": 0,
+            "distinct_output_values": 75824,
+            "winner_tape": 75824,
+            "scratch_value_row": 0,
+            "common_csr_row_ptr": 10836,
+            "common_csr_columns": 53056,
+            "execution_order": 10832,
+            "read_plan": 0,
+            "save_plan": 0,
+            "priority_rank": 0,
+            "backward_input_gradient": 75824,
+            "backward_output_gradient": 75824,
+            "forward_value_tape_snapshot_scratch": 227472,
+            "schedule_excluding_csr": 10832
+          },
+          "blocks": [
+            {
+              "block": 1,
+              "run_position": 1,
+              "forward_ns": 323203,
+              "backward_ns": 18063,
+              "total_ns": 341266
+            },
+            {
+              "block": 2,
+              "run_position": 4,
+              "forward_ns": 304460,
+              "backward_ns": 19121,
+              "total_ns": 323581
+            },
+            {
+              "block": 3,
+              "run_position": 3,
+              "forward_ns": 289753,
+              "backward_ns": 19097,
+              "total_ns": 308850
+            },
+            {
+              "block": 4,
+              "run_position": 2,
+              "forward_ns": 327590,
+              "backward_ns": 18106,
+              "total_ns": 345696
+            },
+            {
+              "block": 5,
+              "run_position": 4,
+              "forward_ns": 313020,
+              "backward_ns": 18090,
+              "total_ns": 331110
+            },
+            {
+              "block": 6,
+              "run_position": 3,
+              "forward_ns": 289973,
+              "backward_ns": 19143,
+              "total_ns": 309116
+            },
+            {
+              "block": 7,
+              "run_position": 2,
+              "forward_ns": 325489,
+              "backward_ns": 18131,
+              "total_ns": 343620
+            }
+          ],
+          "median_forward_ns": 313020,
+          "median_backward_ns": 18131,
+          "median_total_ns": 331110,
+          "verification": {
+            "warmup_and_blocks": 8,
+            "exact_values": true,
+            "exact_winners": true,
+            "exact_input_gradient": true
+          }
+        },
+        "original_only": {
+          "peak_slots": 783,
+          "saved_rows": 2630,
+          "updated_reads": 0,
+          "updated_tag_reads": 0,
+          "buffers_bytes": {
+            "value_rows": 75824,
+            "snapshot_rows": 21924,
+            "distinct_output_values": 0,
+            "winner_tape": 75824,
+            "scratch_value_row": 28,
+            "common_csr_row_ptr": 10836,
+            "common_csr_columns": 53056,
+            "execution_order": 10832,
+            "read_plan": 53056,
+            "save_plan": 10832,
+            "priority_rank": 0,
+            "backward_input_gradient": 75824,
+            "backward_output_gradient": 75824,
+            "forward_value_tape_snapshot_scratch": 173600,
+            "schedule_excluding_csr": 74720
+          },
+          "blocks": [
+            {
+              "block": 1,
+              "run_position": 2,
+              "forward_ns": 342314,
+              "backward_ns": 18090,
+              "total_ns": 360404
+            },
+            {
+              "block": 2,
+              "run_position": 1,
+              "forward_ns": 337998,
+              "backward_ns": 19105,
+              "total_ns": 357103
+            },
+            {
+              "block": 3,
+              "run_position": 4,
+              "forward_ns": 337189,
+              "backward_ns": 19101,
+              "total_ns": 356290
+            },
+            {
+              "block": 4,
+              "run_position": 3,
+              "forward_ns": 339325,
+              "backward_ns": 19093,
+              "total_ns": 358418
+            },
+            {
+              "block": 5,
+              "run_position": 3,
+              "forward_ns": 324178,
+              "backward_ns": 19125,
+              "total_ns": 343303
+            },
+            {
+              "block": 6,
+              "run_position": 2,
+              "forward_ns": 330480,
+              "backward_ns": 18238,
+              "total_ns": 348718
+            },
+            {
+              "block": 7,
+              "run_position": 1,
+              "forward_ns": 336974,
+              "backward_ns": 18060,
+              "total_ns": 355034
+            }
+          ],
+          "median_forward_ns": 337189,
+          "median_backward_ns": 19093,
+          "median_total_ns": 356290,
+          "verification": {
+            "warmup_and_blocks": 8,
+            "exact_values": true,
+            "exact_winners": true,
+            "exact_input_gradient": true
+          }
+        },
+        "physical": {
+          "peak_slots": 778,
+          "saved_rows": 2551,
+          "updated_reads": 103,
+          "updated_tag_reads": 0,
+          "buffers_bytes": {
+            "value_rows": 75824,
+            "snapshot_rows": 21784,
+            "distinct_output_values": 0,
+            "winner_tape": 75824,
+            "scratch_value_row": 28,
+            "common_csr_row_ptr": 10836,
+            "common_csr_columns": 53056,
+            "execution_order": 10832,
+            "read_plan": 53056,
+            "save_plan": 10832,
+            "priority_rank": 0,
+            "backward_input_gradient": 75824,
+            "backward_output_gradient": 75824,
+            "forward_value_tape_snapshot_scratch": 173460,
+            "schedule_excluding_csr": 74720
+          },
+          "blocks": [
+            {
+              "block": 1,
+              "run_position": 3,
+              "forward_ns": 322003,
+              "backward_ns": 18056,
+              "total_ns": 340059
+            },
+            {
+              "block": 2,
+              "run_position": 2,
+              "forward_ns": 326000,
+              "backward_ns": 22353,
+              "total_ns": 348353
+            },
+            {
+              "block": 3,
+              "run_position": 1,
+              "forward_ns": 361827,
+              "backward_ns": 18140,
+              "total_ns": 379967
+            },
+            {
+              "block": 4,
+              "run_position": 4,
+              "forward_ns": 338939,
+              "backward_ns": 18309,
+              "total_ns": 357248
+            },
+            {
+              "block": 5,
+              "run_position": 2,
+              "forward_ns": 337566,
+              "backward_ns": 18092,
+              "total_ns": 355658
+            },
+            {
+              "block": 6,
+              "run_position": 1,
+              "forward_ns": 325643,
+              "backward_ns": 19921,
+              "total_ns": 345564
+            },
+            {
+              "block": 7,
+              "run_position": 4,
+              "forward_ns": 340704,
+              "backward_ns": 19184,
+              "total_ns": 359888
+            }
+          ],
+          "median_forward_ns": 337566,
+          "median_backward_ns": 18309,
+          "median_total_ns": 355658,
+          "verification": {
+            "warmup_and_blocks": 8,
+            "exact_values": true,
+            "exact_winners": true,
+            "exact_input_gradient": true
+          }
+        },
+        "tagged": {
+          "peak_slots": 623,
+          "saved_rows": 1948,
+          "updated_reads": 967,
+          "updated_tag_reads": 6769,
+          "buffers_bytes": {
+            "value_rows": 75824,
+            "snapshot_rows": 17444,
+            "distinct_output_values": 0,
+            "winner_tape": 75824,
+            "scratch_value_row": 28,
+            "common_csr_row_ptr": 10836,
+            "common_csr_columns": 53056,
+            "execution_order": 10832,
+            "read_plan": 53056,
+            "save_plan": 10832,
+            "priority_rank": 10832,
+            "backward_input_gradient": 75824,
+            "backward_output_gradient": 75824,
+            "forward_value_tape_snapshot_scratch": 169120,
+            "schedule_excluding_csr": 85552
+          },
+          "blocks": [
+            {
+              "block": 1,
+              "run_position": 4,
+              "forward_ns": 815727,
+              "backward_ns": 18091,
+              "total_ns": 833818
+            },
+            {
+              "block": 2,
+              "run_position": 3,
+              "forward_ns": 829799,
+              "backward_ns": 22354,
+              "total_ns": 852153
+            },
+            {
+              "block": 3,
+              "run_position": 2,
+              "forward_ns": 822661,
+              "backward_ns": 18183,
+              "total_ns": 840844
+            },
+            {
+              "block": 4,
+              "run_position": 1,
+              "forward_ns": 811132,
+              "backward_ns": 18291,
+              "total_ns": 829423
+            },
+            {
+              "block": 5,
+              "run_position": 1,
+              "forward_ns": 805791,
+              "backward_ns": 19124,
+              "total_ns": 824915
+            },
+            {
+              "block": 6,
+              "run_position": 4,
+              "forward_ns": 826412,
+              "backward_ns": 18069,
+              "total_ns": 844481
+            },
+            {
+              "block": 7,
+              "run_position": 3,
+              "forward_ns": 815086,
+              "backward_ns": 18666,
+              "total_ns": 833752
+            }
+          ],
+          "median_forward_ns": 815727,
+          "median_backward_ns": 18291,
+          "median_total_ns": 833818,
+          "verification": {
+            "warmup_and_blocks": 8,
+            "exact_values": true,
+            "exact_winners": true,
+            "exact_input_gradient": true
+          }
+        }
+      }
+    },
+    {
+      "name": "cora/trained64",
+      "graph": "cora",
+      "feature_mode": "trained64",
+      "execution": "id",
+      "priority": "id",
+      "n": 2708,
+      "channels": 64,
+      "csr_entries": 13264,
+      "upstream": "frozen loss cast float32",
+      "expected_sha256": {
+        "values": "e10f4b66aa5c7eea5296580c446dc14242797c3181b8307c0ebe9c221549a14b",
+        "winners": "e493887bf4e97fa9369667315213e4871ca8f8a4785b6e92a52cbf52f8eeda91",
+        "gradient": "3611419e88a3fb764db069a8d787bfbb2f62a237c7364432b72dd3fa84fcd179"
+      },
+      "modes": {
+        "sync": {
+          "peak_slots": 0,
+          "saved_rows": 0,
+          "updated_reads": 0,
+          "updated_tag_reads": 0,
+          "buffers_bytes": {
+            "value_rows": 693248,
+            "snapshot_rows": 0,
+            "distinct_output_values": 693248,
+            "winner_tape": 693248,
+            "scratch_value_row": 0,
+            "common_csr_row_ptr": 10836,
+            "common_csr_columns": 53056,
+            "execution_order": 10832,
+            "read_plan": 0,
+            "save_plan": 0,
+            "priority_rank": 0,
+            "backward_input_gradient": 693248,
+            "backward_output_gradient": 693248,
+            "forward_value_tape_snapshot_scratch": 2079744,
+            "schedule_excluding_csr": 10832
+          },
+          "blocks": [
+            {
+              "block": 1,
+              "run_position": 1,
+              "forward_ns": 3335202,
+              "backward_ns": 267060,
+              "total_ns": 3602262
+            },
+            {
+              "block": 2,
+              "run_position": 4,
+              "forward_ns": 3317596,
+              "backward_ns": 269207,
+              "total_ns": 3586803
+            },
+            {
+              "block": 3,
+              "run_position": 3,
+              "forward_ns": 3328623,
+              "backward_ns": 282173,
+              "total_ns": 3610796
+            },
+            {
+              "block": 4,
+              "run_position": 2,
+              "forward_ns": 3362880,
+              "backward_ns": 268128,
+              "total_ns": 3631008
+            },
+            {
+              "block": 5,
+              "run_position": 4,
+              "forward_ns": 3321454,
+              "backward_ns": 270113,
+              "total_ns": 3591567
+            },
+            {
+              "block": 6,
+              "run_position": 3,
+              "forward_ns": 3315310,
+              "backward_ns": 282145,
+              "total_ns": 3597455
+            },
+            {
+              "block": 7,
+              "run_position": 2,
+              "forward_ns": 3318717,
+              "backward_ns": 268826,
+              "total_ns": 3587543
+            }
+          ],
+          "median_forward_ns": 3321454,
+          "median_backward_ns": 269207,
+          "median_total_ns": 3597455,
+          "verification": {
+            "warmup_and_blocks": 8,
+            "exact_values": true,
+            "exact_winners": true,
+            "exact_input_gradient": true
+          }
+        },
+        "original_only": {
+          "peak_slots": 1043,
+          "saved_rows": 1478,
+          "updated_reads": 0,
+          "updated_tag_reads": 0,
+          "buffers_bytes": {
+            "value_rows": 693248,
+            "snapshot_rows": 267008,
+            "distinct_output_values": 0,
+            "winner_tape": 693248,
+            "scratch_value_row": 256,
+            "common_csr_row_ptr": 10836,
+            "common_csr_columns": 53056,
+            "execution_order": 10832,
+            "read_plan": 53056,
+            "save_plan": 10832,
+            "priority_rank": 0,
+            "backward_input_gradient": 693248,
+            "backward_output_gradient": 693248,
+            "forward_value_tape_snapshot_scratch": 1653760,
+            "schedule_excluding_csr": 74720
+          },
+          "blocks": [
+            {
+              "block": 1,
+              "run_position": 2,
+              "forward_ns": 3601649,
+              "backward_ns": 261151,
+              "total_ns": 3862800
+            },
+            {
+              "block": 2,
+              "run_position": 1,
+              "forward_ns": 3572533,
+              "backward_ns": 261741,
+              "total_ns": 3834274
+            },
+            {
+              "block": 3,
+              "run_position": 4,
+              "forward_ns": 3567558,
+              "backward_ns": 263222,
+              "total_ns": 3830780
+            },
+            {
+              "block": 4,
+              "run_position": 3,
+              "forward_ns": 3575492,
+              "backward_ns": 263770,
+              "total_ns": 3839262
+            },
+            {
+              "block": 5,
+              "run_position": 3,
+              "forward_ns": 3611955,
+              "backward_ns": 258729,
+              "total_ns": 3870684
+            },
+            {
+              "block": 6,
+              "run_position": 2,
+              "forward_ns": 3562621,
+              "backward_ns": 260887,
+              "total_ns": 3823508
+            },
+            {
+              "block": 7,
+              "run_position": 1,
+              "forward_ns": 3623791,
+              "backward_ns": 261757,
+              "total_ns": 3885548
+            }
+          ],
+          "median_forward_ns": 3575492,
+          "median_backward_ns": 261741,
+          "median_total_ns": 3839262,
+          "verification": {
+            "warmup_and_blocks": 8,
+            "exact_values": true,
+            "exact_winners": true,
+            "exact_input_gradient": true
+          }
+        },
+        "physical": {
+          "peak_slots": 1043,
+          "saved_rows": 1478,
+          "updated_reads": 0,
+          "updated_tag_reads": 0,
+          "buffers_bytes": {
+            "value_rows": 693248,
+            "snapshot_rows": 267008,
+            "distinct_output_values": 0,
+            "winner_tape": 693248,
+            "scratch_value_row": 256,
+            "common_csr_row_ptr": 10836,
+            "common_csr_columns": 53056,
+            "execution_order": 10832,
+            "read_plan": 53056,
+            "save_plan": 10832,
+            "priority_rank": 0,
+            "backward_input_gradient": 693248,
+            "backward_output_gradient": 693248,
+            "forward_value_tape_snapshot_scratch": 1653760,
+            "schedule_excluding_csr": 74720
+          },
+          "blocks": [
+            {
+              "block": 1,
+              "run_position": 3,
+              "forward_ns": 3560741,
+              "backward_ns": 263580,
+              "total_ns": 3824321
+            },
+            {
+              "block": 2,
+              "run_position": 2,
+              "forward_ns": 3557259,
+              "backward_ns": 273124,
+              "total_ns": 3830383
+            },
+            {
+              "block": 3,
+              "run_position": 1,
+              "forward_ns": 3578327,
+              "backward_ns": 263371,
+              "total_ns": 3841698
+            },
+            {
+              "block": 4,
+              "run_position": 4,
+              "forward_ns": 3555746,
+              "backward_ns": 272532,
+              "total_ns": 3828278
+            },
+            {
+              "block": 5,
+              "run_position": 2,
+              "forward_ns": 3589808,
+              "backward_ns": 273200,
+              "total_ns": 3863008
+            },
+            {
+              "block": 6,
+              "run_position": 1,
+              "forward_ns": 3636930,
+              "backward_ns": 263006,
+              "total_ns": 3899936
+            },
+            {
+              "block": 7,
+              "run_position": 4,
+              "forward_ns": 3588464,
+              "backward_ns": 262238,
+              "total_ns": 3850702
+            }
+          ],
+          "median_forward_ns": 3578327,
+          "median_backward_ns": 263580,
+          "median_total_ns": 3841698,
+          "verification": {
+            "warmup_and_blocks": 8,
+            "exact_values": true,
+            "exact_winners": true,
+            "exact_input_gradient": true
+          }
+        },
+        "tagged": {
+          "peak_slots": 875,
+          "saved_rows": 1192,
+          "updated_reads": 349,
+          "updated_tag_reads": 22336,
+          "buffers_bytes": {
+            "value_rows": 693248,
+            "snapshot_rows": 224000,
+            "distinct_output_values": 0,
+            "winner_tape": 693248,
+            "scratch_value_row": 256,
+            "common_csr_row_ptr": 10836,
+            "common_csr_columns": 53056,
+            "execution_order": 10832,
+            "read_plan": 53056,
+            "save_plan": 10832,
+            "priority_rank": 10832,
+            "backward_input_gradient": 693248,
+            "backward_output_gradient": 693248,
+            "forward_value_tape_snapshot_scratch": 1610752,
+            "schedule_excluding_csr": 85552
+          },
+          "blocks": [
+            {
+              "block": 1,
+              "run_position": 4,
+              "forward_ns": 4556478,
+              "backward_ns": 260755,
+              "total_ns": 4817233
+            },
+            {
+              "block": 2,
+              "run_position": 3,
+              "forward_ns": 4563101,
+              "backward_ns": 261019,
+              "total_ns": 4824120
+            },
+            {
+              "block": 3,
+              "run_position": 2,
+              "forward_ns": 4622552,
+              "backward_ns": 259207,
+              "total_ns": 4881759
+            },
+            {
+              "block": 4,
+              "run_position": 1,
+              "forward_ns": 4540748,
+              "backward_ns": 274034,
+              "total_ns": 4814782
+            },
+            {
+              "block": 5,
+              "run_position": 1,
+              "forward_ns": 4542762,
+              "backward_ns": 260042,
+              "total_ns": 4802804
+            },
+            {
+              "block": 6,
+              "run_position": 4,
+              "forward_ns": 4661275,
+              "backward_ns": 264630,
+              "total_ns": 4925905
+            },
+            {
+              "block": 7,
+              "run_position": 3,
+              "forward_ns": 4546412,
+              "backward_ns": 274761,
+              "total_ns": 4821173
+            }
+          ],
+          "median_forward_ns": 4556478,
+          "median_backward_ns": 261019,
+          "median_total_ns": 4821173,
+          "verification": {
+            "warmup_and_blocks": 8,
+            "exact_values": true,
+            "exact_winners": true,
+            "exact_input_gradient": true
+          }
+        }
+      }
+    },
+    {
+      "name": "cora/trained64",
+      "graph": "cora",
+      "feature_mode": "trained64",
+      "execution": "rcm",
+      "priority": "minimax",
+      "n": 2708,
+      "channels": 64,
+      "csr_entries": 13264,
+      "upstream": "frozen loss cast float32",
+      "expected_sha256": {
+        "values": "e10f4b66aa5c7eea5296580c446dc14242797c3181b8307c0ebe9c221549a14b",
+        "winners": "09485b14e0e4e2410642b32b6748f2f04a5d41636330bc341bf1683c89ec1edf",
+        "gradient": "5ee17b7e400212c2a12d6a8566710605679edad2046033dc16ac5ac37ee6da68"
+      },
+      "modes": {
+        "sync": {
+          "peak_slots": 0,
+          "saved_rows": 0,
+          "updated_reads": 0,
+          "updated_tag_reads": 0,
+          "buffers_bytes": {
+            "value_rows": 693248,
+            "snapshot_rows": 0,
+            "distinct_output_values": 693248,
+            "winner_tape": 693248,
+            "scratch_value_row": 0,
+            "common_csr_row_ptr": 10836,
+            "common_csr_columns": 53056,
+            "execution_order": 10832,
+            "read_plan": 0,
+            "save_plan": 0,
+            "priority_rank": 0,
+            "backward_input_gradient": 693248,
+            "backward_output_gradient": 693248,
+            "forward_value_tape_snapshot_scratch": 2079744,
+            "schedule_excluding_csr": 10832
+          },
+          "blocks": [
+            {
+              "block": 1,
+              "run_position": 1,
+              "forward_ns": 3689980,
+              "backward_ns": 280343,
+              "total_ns": 3970323
+            },
+            {
+              "block": 2,
+              "run_position": 4,
+              "forward_ns": 3698214,
+              "backward_ns": 265750,
+              "total_ns": 3963964
+            },
+            {
+              "block": 3,
+              "run_position": 3,
+              "forward_ns": 3705650,
+              "backward_ns": 267383,
+              "total_ns": 3973033
+            },
+            {
+              "block": 4,
+              "run_position": 2,
+              "forward_ns": 3709678,
+              "backward_ns": 268998,
+              "total_ns": 3978676
+            },
+            {
+              "block": 5,
+              "run_position": 4,
+              "forward_ns": 3710964,
+              "backward_ns": 267191,
+              "total_ns": 3978155
+            },
+            {
+              "block": 6,
+              "run_position": 3,
+              "forward_ns": 3712087,
+              "backward_ns": 269561,
+              "total_ns": 3981648
+            },
+            {
+              "block": 7,
+              "run_position": 2,
+              "forward_ns": 3711657,
+              "backward_ns": 264859,
+              "total_ns": 3976516
+            }
+          ],
+          "median_forward_ns": 3709678,
+          "median_backward_ns": 267383,
+          "median_total_ns": 3976516,
+          "verification": {
+            "warmup_and_blocks": 8,
+            "exact_values": true,
+            "exact_winners": true,
+            "exact_input_gradient": true
+          }
+        },
+        "original_only": {
+          "peak_slots": 783,
+          "saved_rows": 2630,
+          "updated_reads": 0,
+          "updated_tag_reads": 0,
+          "buffers_bytes": {
+            "value_rows": 693248,
+            "snapshot_rows": 200448,
+            "distinct_output_values": 0,
+            "winner_tape": 693248,
+            "scratch_value_row": 256,
+            "common_csr_row_ptr": 10836,
+            "common_csr_columns": 53056,
+            "execution_order": 10832,
+            "read_plan": 53056,
+            "save_plan": 10832,
+            "priority_rank": 0,
+            "backward_input_gradient": 693248,
+            "backward_output_gradient": 693248,
+            "forward_value_tape_snapshot_scratch": 1587200,
+            "schedule_excluding_csr": 74720
+          },
+          "blocks": [
+            {
+              "block": 1,
+              "run_position": 2,
+              "forward_ns": 4056020,
+              "backward_ns": 277637,
+              "total_ns": 4333657
+            },
+            {
+              "block": 2,
+              "run_position": 1,
+              "forward_ns": 3859846,
+              "backward_ns": 271081,
+              "total_ns": 4130927
+            },
+            {
+              "block": 3,
+              "run_position": 4,
+              "forward_ns": 3881901,
+              "backward_ns": 260808,
+              "total_ns": 4142709
+            },
+            {
+              "block": 4,
+              "run_position": 3,
+              "forward_ns": 3877319,
+              "backward_ns": 261393,
+              "total_ns": 4138712
+            },
+            {
+              "block": 5,
+              "run_position": 3,
+              "forward_ns": 4047742,
+              "backward_ns": 260810,
+              "total_ns": 4308552
+            },
+            {
+              "block": 6,
+              "run_position": 2,
+              "forward_ns": 3872772,
+              "backward_ns": 263325,
+              "total_ns": 4136097
+            },
+            {
+              "block": 7,
+              "run_position": 1,
+              "forward_ns": 3894763,
+              "backward_ns": 276391,
+              "total_ns": 4171154
+            }
+          ],
+          "median_forward_ns": 3881901,
+          "median_backward_ns": 263325,
+          "median_total_ns": 4142709,
+          "verification": {
+            "warmup_and_blocks": 8,
+            "exact_values": true,
+            "exact_winners": true,
+            "exact_input_gradient": true
+          }
+        },
+        "physical": {
+          "peak_slots": 782,
+          "saved_rows": 2565,
+          "updated_reads": 76,
+          "updated_tag_reads": 0,
+          "buffers_bytes": {
+            "value_rows": 693248,
+            "snapshot_rows": 200192,
+            "distinct_output_values": 0,
+            "winner_tape": 693248,
+            "scratch_value_row": 256,
+            "common_csr_row_ptr": 10836,
+            "common_csr_columns": 53056,
+            "execution_order": 10832,
+            "read_plan": 53056,
+            "save_plan": 10832,
+            "priority_rank": 0,
+            "backward_input_gradient": 693248,
+            "backward_output_gradient": 693248,
+            "forward_value_tape_snapshot_scratch": 1586944,
+            "schedule_excluding_csr": 74720
+          },
+          "blocks": [
+            {
+              "block": 1,
+              "run_position": 3,
+              "forward_ns": 3930486,
+              "backward_ns": 262317,
+              "total_ns": 4192803
+            },
+            {
+              "block": 2,
+              "run_position": 2,
+              "forward_ns": 4412711,
+              "backward_ns": 264979,
+              "total_ns": 4677690
+            },
+            {
+              "block": 3,
+              "run_position": 1,
+              "forward_ns": 3878796,
+              "backward_ns": 261773,
+              "total_ns": 4140569
+            },
+            {
+              "block": 4,
+              "run_position": 4,
+              "forward_ns": 3856922,
+              "backward_ns": 273644,
+              "total_ns": 4130566
+            },
+            {
+              "block": 5,
+              "run_position": 2,
+              "forward_ns": 4048301,
+              "backward_ns": 260705,
+              "total_ns": 4309006
+            },
+            {
+              "block": 6,
+              "run_position": 1,
+              "forward_ns": 3974228,
+              "backward_ns": 273254,
+              "total_ns": 4247482
+            },
+            {
+              "block": 7,
+              "run_position": 4,
+              "forward_ns": 3872736,
+              "backward_ns": 275356,
+              "total_ns": 4148092
+            }
+          ],
+          "median_forward_ns": 3930486,
+          "median_backward_ns": 264979,
+          "median_total_ns": 4192803,
+          "verification": {
+            "warmup_and_blocks": 8,
+            "exact_values": true,
+            "exact_winners": true,
+            "exact_input_gradient": true
+          }
+        },
+        "tagged": {
+          "peak_slots": 623,
+          "saved_rows": 1948,
+          "updated_reads": 967,
+          "updated_tag_reads": 61888,
+          "buffers_bytes": {
+            "value_rows": 693248,
+            "snapshot_rows": 159488,
+            "distinct_output_values": 0,
+            "winner_tape": 693248,
+            "scratch_value_row": 256,
+            "common_csr_row_ptr": 10836,
+            "common_csr_columns": 53056,
+            "execution_order": 10832,
+            "read_plan": 53056,
+            "save_plan": 10832,
+            "priority_rank": 10832,
+            "backward_input_gradient": 693248,
+            "backward_output_gradient": 693248,
+            "forward_value_tape_snapshot_scratch": 1546240,
+            "schedule_excluding_csr": 85552
+          },
+          "blocks": [
+            {
+              "block": 1,
+              "run_position": 4,
+              "forward_ns": 4656583,
+              "backward_ns": 258651,
+              "total_ns": 4915234
+            },
+            {
+              "block": 2,
+              "run_position": 3,
+              "forward_ns": 4735856,
+              "backward_ns": 271564,
+              "total_ns": 5007420
+            },
+            {
+              "block": 3,
+              "run_position": 2,
+              "forward_ns": 4679815,
+              "backward_ns": 271704,
+              "total_ns": 4951519
+            },
+            {
+              "block": 4,
+              "run_position": 1,
+              "forward_ns": 4644966,
+              "backward_ns": 272285,
+              "total_ns": 4917251
+            },
+            {
+              "block": 5,
+              "run_position": 1,
+              "forward_ns": 4704447,
+              "backward_ns": 257687,
+              "total_ns": 4962134
+            },
+            {
+              "block": 6,
+              "run_position": 4,
+              "forward_ns": 4696942,
+              "backward_ns": 260150,
+              "total_ns": 4957092
+            },
+            {
+              "block": 7,
+              "run_position": 3,
+              "forward_ns": 4699114,
+              "backward_ns": 259782,
+              "total_ns": 4958896
+            }
+          ],
+          "median_forward_ns": 4696942,
+          "median_backward_ns": 260150,
+          "median_total_ns": 4957092,
+          "verification": {
+            "warmup_and_blocks": 8,
+            "exact_values": true,
+            "exact_winners": true,
+            "exact_input_gradient": true
+          }
+        }
+      }
+    },
+    {
+      "name": "citeseer/bit1",
+      "graph": "citeseer",
+      "feature_mode": "bit1",
+      "execution": "id",
+      "priority": "id",
+      "n": 3312,
+      "channels": 6,
+      "csr_entries": 12384,
+      "upstream": "r+1",
+      "expected_sha256": {
+        "values": "78d50c80adc869b9a1756dc918cf522c90329aee9b4707c293173696a3e17200",
+        "winners": "9977271cff35be490a9f5d6e86ed3f35928dcb32702d1c607ab367072eb9ca70",
+        "gradient": "3ab86ae5c310230d3cd84d44446ea37536209d8c46e52b3f6fd4501b611c1add"
+      },
+      "modes": {
+        "sync": {
+          "peak_slots": 0,
+          "saved_rows": 0,
+          "updated_reads": 0,
+          "updated_tag_reads": 0,
+          "buffers_bytes": {
+            "value_rows": 79488,
+            "snapshot_rows": 0,
+            "distinct_output_values": 79488,
+            "winner_tape": 79488,
+            "scratch_value_row": 0,
+            "common_csr_row_ptr": 13252,
+            "common_csr_columns": 49536,
+            "execution_order": 13248,
+            "read_plan": 0,
+            "save_plan": 0,
+            "priority_rank": 0,
+            "backward_input_gradient": 79488,
+            "backward_output_gradient": 79488,
+            "forward_value_tape_snapshot_scratch": 238464,
+            "schedule_excluding_csr": 13248
+          },
+          "blocks": [
+            {
+              "block": 1,
+              "run_position": 1,
+              "forward_ns": 268366,
+              "backward_ns": 34145,
+              "total_ns": 302511
+            },
+            {
+              "block": 2,
+              "run_position": 4,
+              "forward_ns": 272917,
+              "backward_ns": 23033,
+              "total_ns": 295950
+            },
+            {
+              "block": 3,
+              "run_position": 3,
+              "forward_ns": 265493,
+              "backward_ns": 24152,
+              "total_ns": 289645
+            },
+            {
+              "block": 4,
+              "run_position": 2,
+              "forward_ns": 251851,
+              "backward_ns": 22865,
+              "total_ns": 274716
+            },
+            {
+              "block": 5,
+              "run_position": 4,
+              "forward_ns": 248084,
+              "backward_ns": 23266,
+              "total_ns": 271350
+            },
+            {
+              "block": 6,
+              "run_position": 3,
+              "forward_ns": 247483,
+              "backward_ns": 22841,
+              "total_ns": 270324
+            },
+            {
+              "block": 7,
+              "run_position": 2,
+              "forward_ns": 268347,
+              "backward_ns": 22887,
+              "total_ns": 291234
+            }
+          ],
+          "median_forward_ns": 265493,
+          "median_backward_ns": 23033,
+          "median_total_ns": 289645,
+          "verification": {
+            "warmup_and_blocks": 8,
+            "exact_values": true,
+            "exact_winners": true,
+            "exact_input_gradient": true
+          }
+        },
+        "original_only": {
+          "peak_slots": 1141,
+          "saved_rows": 2163,
+          "updated_reads": 0,
+          "updated_tag_reads": 0,
+          "buffers_bytes": {
+            "value_rows": 79488,
+            "snapshot_rows": 27384,
+            "distinct_output_values": 0,
+            "winner_tape": 79488,
+            "scratch_value_row": 24,
+            "common_csr_row_ptr": 13252,
+            "common_csr_columns": 49536,
+            "execution_order": 13248,
+            "read_plan": 49536,
+            "save_plan": 13248,
+            "priority_rank": 0,
+            "backward_input_gradient": 79488,
+            "backward_output_gradient": 79488,
+            "forward_value_tape_snapshot_scratch": 186384,
+            "schedule_excluding_csr": 76032
+          },
+          "blocks": [
+            {
+              "block": 1,
+              "run_position": 2,
+              "forward_ns": 279681,
+              "backward_ns": 22913,
+              "total_ns": 302594
+            },
+            {
+              "block": 2,
+              "run_position": 1,
+              "forward_ns": 276576,
+              "backward_ns": 22954,
+              "total_ns": 299530
+            },
+            {
+              "block": 3,
+              "run_position": 4,
+              "forward_ns": 294777,
+              "backward_ns": 23120,
+              "total_ns": 317897
+            },
+            {
+              "block": 4,
+              "run_position": 3,
+              "forward_ns": 275490,
+              "backward_ns": 23248,
+              "total_ns": 298738
+            },
+            {
+              "block": 5,
+              "run_position": 3,
+              "forward_ns": 274378,
+              "backward_ns": 22877,
+              "total_ns": 297255
+            },
+            {
+              "block": 6,
+              "run_position": 2,
+              "forward_ns": 272254,
+              "backward_ns": 23283,
+              "total_ns": 295537
+            },
+            {
+              "block": 7,
+              "run_position": 1,
+              "forward_ns": 278087,
+              "backward_ns": 24211,
+              "total_ns": 302298
+            }
+          ],
+          "median_forward_ns": 276576,
+          "median_backward_ns": 23120,
+          "median_total_ns": 299530,
+          "verification": {
+            "warmup_and_blocks": 8,
+            "exact_values": true,
+            "exact_winners": true,
+            "exact_input_gradient": true
+          }
+        },
+        "physical": {
+          "peak_slots": 1141,
+          "saved_rows": 2163,
+          "updated_reads": 0,
+          "updated_tag_reads": 0,
+          "buffers_bytes": {
+            "value_rows": 79488,
+            "snapshot_rows": 27384,
+            "distinct_output_values": 0,
+            "winner_tape": 79488,
+            "scratch_value_row": 24,
+            "common_csr_row_ptr": 13252,
+            "common_csr_columns": 49536,
+            "execution_order": 13248,
+            "read_plan": 49536,
+            "save_plan": 13248,
+            "priority_rank": 0,
+            "backward_input_gradient": 79488,
+            "backward_output_gradient": 79488,
+            "forward_value_tape_snapshot_scratch": 186384,
+            "schedule_excluding_csr": 76032
+          },
+          "blocks": [
+            {
+              "block": 1,
+              "run_position": 3,
+              "forward_ns": 274609,
+              "backward_ns": 22869,
+              "total_ns": 297478
+            },
+            {
+              "block": 2,
+              "run_position": 2,
+              "forward_ns": 279638,
+              "backward_ns": 23234,
+              "total_ns": 302872
+            },
+            {
+              "block": 3,
+              "run_position": 1,
+              "forward_ns": 290618,
+              "backward_ns": 23263,
+              "total_ns": 313881
+            },
+            {
+              "block": 4,
+              "run_position": 4,
+              "forward_ns": 286094,
+              "backward_ns": 23058,
+              "total_ns": 309152
+            },
+            {
+              "block": 5,
+              "run_position": 2,
+              "forward_ns": 292657,
+              "backward_ns": 23337,
+              "total_ns": 315994
+            },
+            {
+              "block": 6,
+              "run_position": 1,
+              "forward_ns": 283197,
+              "backward_ns": 23175,
+              "total_ns": 306372
+            },
+            {
+              "block": 7,
+              "run_position": 4,
+              "forward_ns": 275022,
+              "backward_ns": 22957,
+              "total_ns": 297979
+            }
+          ],
+          "median_forward_ns": 283197,
+          "median_backward_ns": 23175,
+          "median_total_ns": 306372,
+          "verification": {
+            "warmup_and_blocks": 8,
+            "exact_values": true,
+            "exact_winners": true,
+            "exact_input_gradient": true
+          }
+        },
+        "tagged": {
+          "peak_slots": 725,
+          "saved_rows": 1283,
+          "updated_reads": 1039,
+          "updated_tag_reads": 6234,
+          "buffers_bytes": {
+            "value_rows": 79488,
+            "snapshot_rows": 17400,
+            "distinct_output_values": 0,
+            "winner_tape": 79488,
+            "scratch_value_row": 24,
+            "common_csr_row_ptr": 13252,
+            "common_csr_columns": 49536,
+            "execution_order": 13248,
+            "read_plan": 49536,
+            "save_plan": 13248,
+            "priority_rank": 13248,
+            "backward_input_gradient": 79488,
+            "backward_output_gradient": 79488,
+            "forward_value_tape_snapshot_scratch": 176400,
+            "schedule_excluding_csr": 89280
+          },
+          "blocks": [
+            {
+              "block": 1,
+              "run_position": 4,
+              "forward_ns": 650734,
+              "backward_ns": 23266,
+              "total_ns": 674000
+            },
+            {
+              "block": 2,
+              "run_position": 3,
+              "forward_ns": 657912,
+              "backward_ns": 22887,
+              "total_ns": 680799
+            },
+            {
+              "block": 3,
+              "run_position": 2,
+              "forward_ns": 636042,
+              "backward_ns": 22925,
+              "total_ns": 658967
+            },
+            {
+              "block": 4,
+              "run_position": 1,
+              "forward_ns": 607930,
+              "backward_ns": 23246,
+              "total_ns": 631176
+            },
+            {
+              "block": 5,
+              "run_position": 1,
+              "forward_ns": 639117,
+              "backward_ns": 21558,
+              "total_ns": 660675
+            },
+            {
+              "block": 6,
+              "run_position": 4,
+              "forward_ns": 641863,
+              "backward_ns": 23237,
+              "total_ns": 665100
+            },
+            {
+              "block": 7,
+              "run_position": 3,
+              "forward_ns": 625251,
+              "backward_ns": 22849,
+              "total_ns": 648100
+            }
+          ],
+          "median_forward_ns": 639117,
+          "median_backward_ns": 22925,
+          "median_total_ns": 660675,
+          "verification": {
+            "warmup_and_blocks": 8,
+            "exact_values": true,
+            "exact_winners": true,
+            "exact_input_gradient": true
+          }
+        }
+      }
+    },
+    {
+      "name": "citeseer/bit1",
+      "graph": "citeseer",
+      "feature_mode": "bit1",
+      "execution": "rcm",
+      "priority": "minimax",
+      "n": 3312,
+      "channels": 6,
+      "csr_entries": 12384,
+      "upstream": "r+1",
+      "expected_sha256": {
+        "values": "78d50c80adc869b9a1756dc918cf522c90329aee9b4707c293173696a3e17200",
+        "winners": "d5428c981b979b5f6eb977162762bc2af730d3c16908080f1b47065167004a42",
+        "gradient": "c542b5944a7df67133ee4a7bea9cbd2cea65d6477a2f355a6f3f8a45a39e1ff9"
+      },
+      "modes": {
+        "sync": {
+          "peak_slots": 0,
+          "saved_rows": 0,
+          "updated_reads": 0,
+          "updated_tag_reads": 0,
+          "buffers_bytes": {
+            "value_rows": 79488,
+            "snapshot_rows": 0,
+            "distinct_output_values": 79488,
+            "winner_tape": 79488,
+            "scratch_value_row": 0,
+            "common_csr_row_ptr": 13252,
+            "common_csr_columns": 49536,
+            "execution_order": 13248,
+            "read_plan": 0,
+            "save_plan": 0,
+            "priority_rank": 0,
+            "backward_input_gradient": 79488,
+            "backward_output_gradient": 79488,
+            "forward_value_tape_snapshot_scratch": 238464,
+            "schedule_excluding_csr": 13248
+          },
+          "blocks": [
+            {
+              "block": 1,
+              "run_position": 1,
+              "forward_ns": 259975,
+              "backward_ns": 22967,
+              "total_ns": 282942
+            },
+            {
+              "block": 2,
+              "run_position": 4,
+              "forward_ns": 262730,
+              "backward_ns": 22926,
+              "total_ns": 285656
+            },
+            {
+              "block": 3,
+              "run_position": 3,
+              "forward_ns": 255517,
+              "backward_ns": 23337,
+              "total_ns": 278854
+            },
+            {
+              "block": 4,
+              "run_position": 2,
+              "forward_ns": 249905,
+              "backward_ns": 24163,
+              "total_ns": 274068
+            },
+            {
+              "block": 5,
+              "run_position": 4,
+              "forward_ns": 264278,
+              "backward_ns": 22932,
+              "total_ns": 287210
+            },
+            {
+              "block": 6,
+              "run_position": 3,
+              "forward_ns": 251327,
+              "backward_ns": 22881,
+              "total_ns": 274208
+            },
+            {
+              "block": 7,
+              "run_position": 2,
+              "forward_ns": 263013,
+              "backward_ns": 22884,
+              "total_ns": 285897
+            }
+          ],
+          "median_forward_ns": 259975,
+          "median_backward_ns": 22932,
+          "median_total_ns": 282942,
+          "verification": {
+            "warmup_and_blocks": 8,
+            "exact_values": true,
+            "exact_winners": true,
+            "exact_input_gradient": true
+          }
+        },
+        "original_only": {
+          "peak_slots": 362,
+          "saved_rows": 2874,
+          "updated_reads": 0,
+          "updated_tag_reads": 0,
+          "buffers_bytes": {
+            "value_rows": 79488,
+            "snapshot_rows": 8688,
+            "distinct_output_values": 0,
+            "winner_tape": 79488,
+            "scratch_value_row": 24,
+            "common_csr_row_ptr": 13252,
+            "common_csr_columns": 49536,
+            "execution_order": 13248,
+            "read_plan": 49536,
+            "save_plan": 13248,
+            "priority_rank": 0,
+            "backward_input_gradient": 79488,
+            "backward_output_gradient": 79488,
+            "forward_value_tape_snapshot_scratch": 167688,
+            "schedule_excluding_csr": 76032
+          },
+          "blocks": [
+            {
+              "block": 1,
+              "run_position": 2,
+              "forward_ns": 295434,
+              "backward_ns": 24175,
+              "total_ns": 319609
+            },
+            {
+              "block": 2,
+              "run_position": 1,
+              "forward_ns": 296576,
+              "backward_ns": 22887,
+              "total_ns": 319463
+            },
+            {
+              "block": 3,
+              "run_position": 4,
+              "forward_ns": 293927,
+              "backward_ns": 22867,
+              "total_ns": 316794
+            },
+            {
+              "block": 4,
+              "run_position": 3,
+              "forward_ns": 281696,
+              "backward_ns": 23104,
+              "total_ns": 304800
+            },
+            {
+              "block": 5,
+              "run_position": 3,
+              "forward_ns": 297904,
+              "backward_ns": 22854,
+              "total_ns": 320758
+            },
+            {
+              "block": 6,
+              "run_position": 2,
+              "forward_ns": 286215,
+              "backward_ns": 23257,
+              "total_ns": 309472
+            },
+            {
+              "block": 7,
+              "run_position": 1,
+              "forward_ns": 290331,
+              "backward_ns": 22940,
+              "total_ns": 313271
+            }
+          ],
+          "median_forward_ns": 293927,
+          "median_backward_ns": 22940,
+          "median_total_ns": 316794,
+          "verification": {
+            "warmup_and_blocks": 8,
+            "exact_values": true,
+            "exact_winners": true,
+            "exact_input_gradient": true
+          }
+        },
+        "physical": {
+          "peak_slots": 359,
+          "saved_rows": 2555,
+          "updated_reads": 356,
+          "updated_tag_reads": 0,
+          "buffers_bytes": {
+            "value_rows": 79488,
+            "snapshot_rows": 8616,
+            "distinct_output_values": 0,
+            "winner_tape": 79488,
+            "scratch_value_row": 24,
+            "common_csr_row_ptr": 13252,
+            "common_csr_columns": 49536,
+            "execution_order": 13248,
+            "read_plan": 49536,
+            "save_plan": 13248,
+            "priority_rank": 0,
+            "backward_input_gradient": 79488,
+            "backward_output_gradient": 79488,
+            "forward_value_tape_snapshot_scratch": 167616,
+            "schedule_excluding_csr": 76032
+          },
+          "blocks": [
+            {
+              "block": 1,
+              "run_position": 3,
+              "forward_ns": 300351,
+              "backward_ns": 23411,
+              "total_ns": 323762
+            },
+            {
+              "block": 2,
+              "run_position": 2,
+              "forward_ns": 288094,
+              "backward_ns": 23272,
+              "total_ns": 311366
+            },
+            {
+              "block": 3,
+              "run_position": 1,
+              "forward_ns": 395952,
+              "backward_ns": 23300,
+              "total_ns": 419252
+            },
+            {
+              "block": 4,
+              "run_position": 4,
+              "forward_ns": 285949,
+              "backward_ns": 22959,
+              "total_ns": 308908
+            },
+            {
+              "block": 5,
+              "run_position": 2,
+              "forward_ns": 292853,
+              "backward_ns": 23365,
+              "total_ns": 316218
+            },
+            {
+              "block": 6,
+              "run_position": 1,
+              "forward_ns": 291291,
+              "backward_ns": 23305,
+              "total_ns": 314596
+            },
+            {
+              "block": 7,
+              "run_position": 4,
+              "forward_ns": 286066,
+              "backward_ns": 23063,
+              "total_ns": 309129
+            }
+          ],
+          "median_forward_ns": 291291,
+          "median_backward_ns": 23300,
+          "median_total_ns": 314596,
+          "verification": {
+            "warmup_and_blocks": 8,
+            "exact_values": true,
+            "exact_winners": true,
+            "exact_input_gradient": true
+          }
+        },
+        "tagged": {
+          "peak_slots": 255,
+          "saved_rows": 1694,
+          "updated_reads": 1349,
+          "updated_tag_reads": 8094,
+          "buffers_bytes": {
+            "value_rows": 79488,
+            "snapshot_rows": 6120,
+            "distinct_output_values": 0,
+            "winner_tape": 79488,
+            "scratch_value_row": 24,
+            "common_csr_row_ptr": 13252,
+            "common_csr_columns": 49536,
+            "execution_order": 13248,
+            "read_plan": 49536,
+            "save_plan": 13248,
+            "priority_rank": 13248,
+            "backward_input_gradient": 79488,
+            "backward_output_gradient": 79488,
+            "forward_value_tape_snapshot_scratch": 165120,
+            "schedule_excluding_csr": 89280
+          },
+          "blocks": [
+            {
+              "block": 1,
+              "run_position": 4,
+              "forward_ns": 625132,
+              "backward_ns": 28739,
+              "total_ns": 653871
+            },
+            {
+              "block": 2,
+              "run_position": 3,
+              "forward_ns": 634744,
+              "backward_ns": 22975,
+              "total_ns": 657719
+            },
+            {
+              "block": 3,
+              "run_position": 2,
+              "forward_ns": 623677,
+              "backward_ns": 22927,
+              "total_ns": 646604
+            },
+            {
+              "block": 4,
+              "run_position": 1,
+              "forward_ns": 614795,
+              "backward_ns": 22908,
+              "total_ns": 637703
+            },
+            {
+              "block": 5,
+              "run_position": 1,
+              "forward_ns": 626467,
+              "backward_ns": 23285,
+              "total_ns": 649752
+            },
+            {
+              "block": 6,
+              "run_position": 4,
+              "forward_ns": 647615,
+              "backward_ns": 24676,
+              "total_ns": 672291
+            },
+            {
+              "block": 7,
+              "run_position": 3,
+              "forward_ns": 613375,
+              "backward_ns": 22907,
+              "total_ns": 636282
+            }
+          ],
+          "median_forward_ns": 625132,
+          "median_backward_ns": 22975,
+          "median_total_ns": 649752,
+          "verification": {
+            "warmup_and_blocks": 8,
+            "exact_values": true,
+            "exact_winners": true,
+            "exact_input_gradient": true
+          }
+        }
+      }
+    },
+    {
+      "name": "cornell/bit1",
+      "graph": "cornell",
+      "feature_mode": "bit1",
+      "execution": "id",
+      "priority": "id",
+      "n": 183,
+      "channels": 5,
+      "csr_entries": 737,
+      "upstream": "r+1",
+      "expected_sha256": {
+        "values": "d77fbbe7db0320191d1b8fb13b056eaf84721105df4ba4eae100d9b356a398a6",
+        "winners": "f48eb087b5ed6b7a262b605d083617863b2880f1b5a0378a287d57261f52ecba",
+        "gradient": "5b1ad64909983a38ee18e5cdd621c646116bdedc4232376ba6dca28cd76d6fc6"
+      },
+      "modes": {
+        "sync": {
+          "peak_slots": 0,
+          "saved_rows": 0,
+          "updated_reads": 0,
+          "updated_tag_reads": 0,
+          "buffers_bytes": {
+            "value_rows": 3660,
+            "snapshot_rows": 0,
+            "distinct_output_values": 3660,
+            "winner_tape": 3660,
+            "scratch_value_row": 0,
+            "common_csr_row_ptr": 736,
+            "common_csr_columns": 2948,
+            "execution_order": 732,
+            "read_plan": 0,
+            "save_plan": 0,
+            "priority_rank": 0,
+            "backward_input_gradient": 3660,
+            "backward_output_gradient": 3660,
+            "forward_value_tape_snapshot_scratch": 10980,
+            "schedule_excluding_csr": 732
+          },
+          "blocks": [
+            {
+              "block": 1,
+              "run_position": 1,
+              "forward_ns": 11017,
+              "backward_ns": 1055,
+              "total_ns": 12072
+            },
+            {
+              "block": 2,
+              "run_position": 4,
+              "forward_ns": 8461,
+              "backward_ns": 1052,
+              "total_ns": 9513
+            },
+            {
+              "block": 3,
+              "run_position": 3,
+              "forward_ns": 7028,
+              "backward_ns": 1059,
+              "total_ns": 8087
+            },
+            {
+              "block": 4,
+              "run_position": 2,
+              "forward_ns": 6428,
+              "backward_ns": 1052,
+              "total_ns": 7480
+            },
+            {
+              "block": 5,
+              "run_position": 4,
+              "forward_ns": 6280,
+              "backward_ns": 1054,
+              "total_ns": 7334
+            },
+            {
+              "block": 6,
+              "run_position": 3,
+              "forward_ns": 5846,
+              "backward_ns": 1059,
+              "total_ns": 6905
+            },
+            {
+              "block": 7,
+              "run_position": 2,
+              "forward_ns": 6184,
+              "backward_ns": 1066,
+              "total_ns": 7250
+            }
+          ],
+          "median_forward_ns": 6428,
+          "median_backward_ns": 1055,
+          "median_total_ns": 7480,
+          "verification": {
+            "warmup_and_blocks": 8,
+            "exact_values": true,
+            "exact_winners": true,
+            "exact_input_gradient": true
+          }
+        },
+        "original_only": {
+          "peak_slots": 53,
+          "saved_rows": 102,
+          "updated_reads": 0,
+          "updated_tag_reads": 0,
+          "buffers_bytes": {
+            "value_rows": 3660,
+            "snapshot_rows": 1060,
+            "distinct_output_values": 0,
+            "winner_tape": 3660,
+            "scratch_value_row": 20,
+            "common_csr_row_ptr": 736,
+            "common_csr_columns": 2948,
+            "execution_order": 732,
+            "read_plan": 2948,
+            "save_plan": 732,
+            "priority_rank": 0,
+            "backward_input_gradient": 3660,
+            "backward_output_gradient": 3660,
+            "forward_value_tape_snapshot_scratch": 8400,
+            "schedule_excluding_csr": 4412
+          },
+          "blocks": [
+            {
+              "block": 1,
+              "run_position": 2,
+              "forward_ns": 11203,
+              "backward_ns": 1026,
+              "total_ns": 12229
+            },
+            {
+              "block": 2,
+              "run_position": 1,
+              "forward_ns": 8087,
+              "backward_ns": 1057,
+              "total_ns": 9144
+            },
+            {
+              "block": 3,
+              "run_position": 4,
+              "forward_ns": 7126,
+              "backward_ns": 1057,
+              "total_ns": 8183
+            },
+            {
+              "block": 4,
+              "run_position": 3,
+              "forward_ns": 6945,
+              "backward_ns": 1061,
+              "total_ns": 8006
+            },
+            {
+              "block": 5,
+              "run_position": 3,
+              "forward_ns": 6904,
+              "backward_ns": 1058,
+              "total_ns": 7962
+            },
+            {
+              "block": 6,
+              "run_position": 2,
+              "forward_ns": 6686,
+              "backward_ns": 1057,
+              "total_ns": 7743
+            },
+            {
+              "block": 7,
+              "run_position": 1,
+              "forward_ns": 6941,
+              "backward_ns": 1056,
+              "total_ns": 7997
+            }
+          ],
+          "median_forward_ns": 6945,
+          "median_backward_ns": 1057,
+          "median_total_ns": 8006,
+          "verification": {
+            "warmup_and_blocks": 8,
+            "exact_values": true,
+            "exact_winners": true,
+            "exact_input_gradient": true
+          }
+        },
+        "physical": {
+          "peak_slots": 53,
+          "saved_rows": 102,
+          "updated_reads": 0,
+          "updated_tag_reads": 0,
+          "buffers_bytes": {
+            "value_rows": 3660,
+            "snapshot_rows": 1060,
+            "distinct_output_values": 0,
+            "winner_tape": 3660,
+            "scratch_value_row": 20,
+            "common_csr_row_ptr": 736,
+            "common_csr_columns": 2948,
+            "execution_order": 732,
+            "read_plan": 2948,
+            "save_plan": 732,
+            "priority_rank": 0,
+            "backward_input_gradient": 3660,
+            "backward_output_gradient": 3660,
+            "forward_value_tape_snapshot_scratch": 8400,
+            "schedule_excluding_csr": 4412
+          },
+          "blocks": [
+            {
+              "block": 1,
+              "run_position": 3,
+              "forward_ns": 8248,
+              "backward_ns": 1024,
+              "total_ns": 9272
+            },
+            {
+              "block": 2,
+              "run_position": 2,
+              "forward_ns": 7220,
+              "backward_ns": 1047,
+              "total_ns": 8267
+            },
+            {
+              "block": 3,
+              "run_position": 1,
+              "forward_ns": 7322,
+              "backward_ns": 1052,
+              "total_ns": 8374
+            },
+            {
+              "block": 4,
+              "run_position": 4,
+              "forward_ns": 6835,
+              "backward_ns": 1057,
+              "total_ns": 7892
+            },
+            {
+              "block": 5,
+              "run_position": 2,
+              "forward_ns": 7038,
+              "backward_ns": 1053,
+              "total_ns": 8091
+            },
+            {
+              "block": 6,
+              "run_position": 1,
+              "forward_ns": 6847,
+              "backward_ns": 1055,
+              "total_ns": 7902
+            },
+            {
+              "block": 7,
+              "run_position": 4,
+              "forward_ns": 6737,
+              "backward_ns": 1018,
+              "total_ns": 7755
+            }
+          ],
+          "median_forward_ns": 7038,
+          "median_backward_ns": 1052,
+          "median_total_ns": 8091,
+          "verification": {
+            "warmup_and_blocks": 8,
+            "exact_values": true,
+            "exact_winners": true,
+            "exact_input_gradient": true
+          }
+        },
+        "tagged": {
+          "peak_slots": 42,
+          "saved_rows": 65,
+          "updated_reads": 45,
+          "updated_tag_reads": 225,
+          "buffers_bytes": {
+            "value_rows": 3660,
+            "snapshot_rows": 840,
+            "distinct_output_values": 0,
+            "winner_tape": 3660,
+            "scratch_value_row": 20,
+            "common_csr_row_ptr": 736,
+            "common_csr_columns": 2948,
+            "execution_order": 732,
+            "read_plan": 2948,
+            "save_plan": 732,
+            "priority_rank": 732,
+            "backward_input_gradient": 3660,
+            "backward_output_gradient": 3660,
+            "forward_value_tape_snapshot_scratch": 8180,
+            "schedule_excluding_csr": 5144
+          },
+          "blocks": [
+            {
+              "block": 1,
+              "run_position": 4,
+              "forward_ns": 25150,
+              "backward_ns": 1107,
+              "total_ns": 26257
+            },
+            {
+              "block": 2,
+              "run_position": 3,
+              "forward_ns": 17132,
+              "backward_ns": 1051,
+              "total_ns": 18183
+            },
+            {
+              "block": 3,
+              "run_position": 2,
+              "forward_ns": 13288,
+              "backward_ns": 1074,
+              "total_ns": 14362
+            },
+            {
+              "block": 4,
+              "run_position": 1,
+              "forward_ns": 11963,
+              "backward_ns": 1053,
+              "total_ns": 13016
+            },
+            {
+              "block": 5,
+              "run_position": 1,
+              "forward_ns": 11642,
+              "backward_ns": 1057,
+              "total_ns": 12699
+            },
+            {
+              "block": 6,
+              "run_position": 4,
+              "forward_ns": 11924,
+              "backward_ns": 1050,
+              "total_ns": 12974
+            },
+            {
+              "block": 7,
+              "run_position": 3,
+              "forward_ns": 11155,
+              "backward_ns": 1049,
+              "total_ns": 12204
+            }
+          ],
+          "median_forward_ns": 11963,
+          "median_backward_ns": 1053,
+          "median_total_ns": 13016,
+          "verification": {
+            "warmup_and_blocks": 8,
+            "exact_values": true,
+            "exact_winners": true,
+            "exact_input_gradient": true
+          }
+        }
+      }
+    },
+    {
+      "name": "cornell/bit1",
+      "graph": "cornell",
+      "feature_mode": "bit1",
+      "execution": "rcm",
+      "priority": "minimax",
+      "n": 183,
+      "channels": 5,
+      "csr_entries": 737,
+      "upstream": "r+1",
+      "expected_sha256": {
+        "values": "d77fbbe7db0320191d1b8fb13b056eaf84721105df4ba4eae100d9b356a398a6",
+        "winners": "76518db186dd9ac15919c12f0fad4c0583d9720564104c1cecbd744295de945f",
+        "gradient": "4f46a6e925806071423063c6a153917176d9a79290220c730162055c189ecc31"
+      },
+      "modes": {
+        "sync": {
+          "peak_slots": 0,
+          "saved_rows": 0,
+          "updated_reads": 0,
+          "updated_tag_reads": 0,
+          "buffers_bytes": {
+            "value_rows": 3660,
+            "snapshot_rows": 0,
+            "distinct_output_values": 3660,
+            "winner_tape": 3660,
+            "scratch_value_row": 0,
+            "common_csr_row_ptr": 736,
+            "common_csr_columns": 2948,
+            "execution_order": 732,
+            "read_plan": 0,
+            "save_plan": 0,
+            "priority_rank": 0,
+            "backward_input_gradient": 3660,
+            "backward_output_gradient": 3660,
+            "forward_value_tape_snapshot_scratch": 10980,
+            "schedule_excluding_csr": 732
+          },
+          "blocks": [
+            {
+              "block": 1,
+              "run_position": 1,
+              "forward_ns": 12959,
+              "backward_ns": 1301,
+              "total_ns": 14260
+            },
+            {
+              "block": 2,
+              "run_position": 4,
+              "forward_ns": 10013,
+              "backward_ns": 1049,
+              "total_ns": 11062
+            },
+            {
+              "block": 3,
+              "run_position": 3,
+              "forward_ns": 7637,
+              "backward_ns": 1039,
+              "total_ns": 8676
+            },
+            {
+              "block": 4,
+              "run_position": 2,
+              "forward_ns": 6749,
+              "backward_ns": 1050,
+              "total_ns": 7799
+            },
+            {
+              "block": 5,
+              "run_position": 4,
+              "forward_ns": 6451,
+              "backward_ns": 1050,
+              "total_ns": 7501
+            },
+            {
+              "block": 6,
+              "run_position": 3,
+              "forward_ns": 6611,
+              "backward_ns": 1054,
+              "total_ns": 7665
+            },
+            {
+              "block": 7,
+              "run_position": 2,
+              "forward_ns": 6525,
+              "backward_ns": 1051,
+              "total_ns": 7576
+            }
+          ],
+          "median_forward_ns": 6749,
+          "median_backward_ns": 1050,
+          "median_total_ns": 7799,
+          "verification": {
+            "warmup_and_blocks": 8,
+            "exact_values": true,
+            "exact_winners": true,
+            "exact_input_gradient": true
+          }
+        },
+        "original_only": {
+          "peak_slots": 100,
+          "saved_rows": 182,
+          "updated_reads": 0,
+          "updated_tag_reads": 0,
+          "buffers_bytes": {
+            "value_rows": 3660,
+            "snapshot_rows": 2000,
+            "distinct_output_values": 0,
+            "winner_tape": 3660,
+            "scratch_value_row": 20,
+            "common_csr_row_ptr": 736,
+            "common_csr_columns": 2948,
+            "execution_order": 732,
+            "read_plan": 2948,
+            "save_plan": 732,
+            "priority_rank": 0,
+            "backward_input_gradient": 3660,
+            "backward_output_gradient": 3660,
+            "forward_value_tape_snapshot_scratch": 9340,
+            "schedule_excluding_csr": 4412
+          },
+          "blocks": [
+            {
+              "block": 1,
+              "run_position": 2,
+              "forward_ns": 11295,
+              "backward_ns": 1183,
+              "total_ns": 12478
+            },
+            {
+              "block": 2,
+              "run_position": 1,
+              "forward_ns": 8695,
+              "backward_ns": 1178,
+              "total_ns": 9873
+            },
+            {
+              "block": 3,
+              "run_position": 4,
+              "forward_ns": 7788,
+              "backward_ns": 1050,
+              "total_ns": 8838
+            },
+            {
+              "block": 4,
+              "run_position": 3,
+              "forward_ns": 7412,
+              "backward_ns": 1056,
+              "total_ns": 8468
+            },
+            {
+              "block": 5,
+              "run_position": 3,
+              "forward_ns": 7151,
+              "backward_ns": 1050,
+              "total_ns": 8201
+            },
+            {
+              "block": 6,
+              "run_position": 2,
+              "forward_ns": 7204,
+              "backward_ns": 1052,
+              "total_ns": 8256
+            },
+            {
+              "block": 7,
+              "run_position": 1,
+              "forward_ns": 7574,
+              "backward_ns": 1045,
+              "total_ns": 8619
+            }
+          ],
+          "median_forward_ns": 7574,
+          "median_backward_ns": 1052,
+          "median_total_ns": 8619,
+          "verification": {
+            "warmup_and_blocks": 8,
+            "exact_values": true,
+            "exact_winners": true,
+            "exact_input_gradient": true
+          }
+        },
+        "physical": {
+          "peak_slots": 100,
+          "saved_rows": 179,
+          "updated_reads": 4,
+          "updated_tag_reads": 0,
+          "buffers_bytes": {
+            "value_rows": 3660,
+            "snapshot_rows": 2000,
+            "distinct_output_values": 0,
+            "winner_tape": 3660,
+            "scratch_value_row": 20,
+            "common_csr_row_ptr": 736,
+            "common_csr_columns": 2948,
+            "execution_order": 732,
+            "read_plan": 2948,
+            "save_plan": 732,
+            "priority_rank": 0,
+            "backward_input_gradient": 3660,
+            "backward_output_gradient": 3660,
+            "forward_value_tape_snapshot_scratch": 9340,
+            "schedule_excluding_csr": 4412
+          },
+          "blocks": [
+            {
+              "block": 1,
+              "run_position": 3,
+              "forward_ns": 8501,
+              "backward_ns": 1184,
+              "total_ns": 9685
+            },
+            {
+              "block": 2,
+              "run_position": 2,
+              "forward_ns": 7642,
+              "backward_ns": 1186,
+              "total_ns": 8828
+            },
+            {
+              "block": 3,
+              "run_position": 1,
+              "forward_ns": 8028,
+              "backward_ns": 1050,
+              "total_ns": 9078
+            },
+            {
+              "block": 4,
+              "run_position": 4,
+              "forward_ns": 7207,
+              "backward_ns": 1053,
+              "total_ns": 8260
+            },
+            {
+              "block": 5,
+              "run_position": 2,
+              "forward_ns": 7230,
+              "backward_ns": 1054,
+              "total_ns": 8284
+            },
+            {
+              "block": 6,
+              "run_position": 1,
+              "forward_ns": 7197,
+              "backward_ns": 1054,
+              "total_ns": 8251
+            },
+            {
+              "block": 7,
+              "run_position": 4,
+              "forward_ns": 7829,
+              "backward_ns": 1053,
+              "total_ns": 8882
+            }
+          ],
+          "median_forward_ns": 7642,
+          "median_backward_ns": 1054,
+          "median_total_ns": 8828,
+          "verification": {
+            "warmup_and_blocks": 8,
+            "exact_values": true,
+            "exact_winners": true,
+            "exact_input_gradient": true
+          }
+        },
+        "tagged": {
+          "peak_slots": 45,
+          "saved_rows": 91,
+          "updated_reads": 101,
+          "updated_tag_reads": 505,
+          "buffers_bytes": {
+            "value_rows": 3660,
+            "snapshot_rows": 900,
+            "distinct_output_values": 0,
+            "winner_tape": 3660,
+            "scratch_value_row": 20,
+            "common_csr_row_ptr": 736,
+            "common_csr_columns": 2948,
+            "execution_order": 732,
+            "read_plan": 2948,
+            "save_plan": 732,
+            "priority_rank": 732,
+            "backward_input_gradient": 3660,
+            "backward_output_gradient": 3660,
+            "forward_value_tape_snapshot_scratch": 8240,
+            "schedule_excluding_csr": 5144
+          },
+          "blocks": [
+            {
+              "block": 1,
+              "run_position": 4,
+              "forward_ns": 22314,
+              "backward_ns": 1180,
+              "total_ns": 23494
+            },
+            {
+              "block": 2,
+              "run_position": 3,
+              "forward_ns": 15277,
+              "backward_ns": 1184,
+              "total_ns": 16461
+            },
+            {
+              "block": 3,
+              "run_position": 2,
+              "forward_ns": 12982,
+              "backward_ns": 1049,
+              "total_ns": 14031
+            },
+            {
+              "block": 4,
+              "run_position": 1,
+              "forward_ns": 11716,
+              "backward_ns": 1050,
+              "total_ns": 12766
+            },
+            {
+              "block": 5,
+              "run_position": 1,
+              "forward_ns": 10650,
+              "backward_ns": 1051,
+              "total_ns": 11701
+            },
+            {
+              "block": 6,
+              "run_position": 4,
+              "forward_ns": 10759,
+              "backward_ns": 1048,
+              "total_ns": 11807
+            },
+            {
+              "block": 7,
+              "run_position": 3,
+              "forward_ns": 12719,
+              "backward_ns": 1107,
+              "total_ns": 13826
+            }
+          ],
+          "median_forward_ns": 12719,
+          "median_backward_ns": 1051,
+          "median_total_ns": 13826,
+          "verification": {
+            "warmup_and_blocks": 8,
+            "exact_values": true,
+            "exact_winners": true,
+            "exact_input_gradient": true
+          }
+        }
+      }
+    },
+    {
+      "name": "texas/bit1",
+      "graph": "texas",
+      "feature_mode": "bit1",
+      "execution": "id",
+      "priority": "id",
+      "n": 183,
+      "channels": 5,
+      "csr_entries": 741,
+      "upstream": "r+1",
+      "expected_sha256": {
+        "values": "152b3918e762010f8acbd854cd94870cd15ce774b0bd06be8d498baf5222af47",
+        "winners": "89ec3c72e7f2e158f217076629caba7d5669d03efad29ccda614b93d4fa1fbed",
+        "gradient": "a84824886c6c13e53b5b79688f67703f9722e77f8143b96f0cbbee80d61c9609"
+      },
+      "modes": {
+        "sync": {
+          "peak_slots": 0,
+          "saved_rows": 0,
+          "updated_reads": 0,
+          "updated_tag_reads": 0,
+          "buffers_bytes": {
+            "value_rows": 3660,
+            "snapshot_rows": 0,
+            "distinct_output_values": 3660,
+            "winner_tape": 3660,
+            "scratch_value_row": 0,
+            "common_csr_row_ptr": 736,
+            "common_csr_columns": 2964,
+            "execution_order": 732,
+            "read_plan": 0,
+            "save_plan": 0,
+            "priority_rank": 0,
+            "backward_input_gradient": 3660,
+            "backward_output_gradient": 3660,
+            "forward_value_tape_snapshot_scratch": 10980,
+            "schedule_excluding_csr": 732
+          },
+          "blocks": [
+            {
+              "block": 1,
+              "run_position": 1,
+              "forward_ns": 12815,
+              "backward_ns": 1237,
+              "total_ns": 14052
+            },
+            {
+              "block": 2,
+              "run_position": 4,
+              "forward_ns": 9441,
+              "backward_ns": 1186,
+              "total_ns": 10627
+            },
+            {
+              "block": 3,
+              "run_position": 3,
+              "forward_ns": 6977,
+              "backward_ns": 1188,
+              "total_ns": 8165
+            },
+            {
+              "block": 4,
+              "run_position": 2,
+              "forward_ns": 6257,
+              "backward_ns": 1188,
+              "total_ns": 7445
+            },
+            {
+              "block": 5,
+              "run_position": 4,
+              "forward_ns": 6267,
+              "backward_ns": 1189,
+              "total_ns": 7456
+            },
+            {
+              "block": 6,
+              "run_position": 3,
+              "forward_ns": 5822,
+              "backward_ns": 1192,
+              "total_ns": 7014
+            },
+            {
+              "block": 7,
+              "run_position": 2,
+              "forward_ns": 6801,
+              "backward_ns": 1182,
+              "total_ns": 7983
+            }
+          ],
+          "median_forward_ns": 6801,
+          "median_backward_ns": 1188,
+          "median_total_ns": 7983,
+          "verification": {
+            "warmup_and_blocks": 8,
+            "exact_values": true,
+            "exact_winners": true,
+            "exact_input_gradient": true
+          }
+        },
+        "original_only": {
+          "peak_slots": 56,
+          "saved_rows": 102,
+          "updated_reads": 0,
+          "updated_tag_reads": 0,
+          "buffers_bytes": {
+            "value_rows": 3660,
+            "snapshot_rows": 1120,
+            "distinct_output_values": 0,
+            "winner_tape": 3660,
+            "scratch_value_row": 20,
+            "common_csr_row_ptr": 736,
+            "common_csr_columns": 2964,
+            "execution_order": 732,
+            "read_plan": 2964,
+            "save_plan": 732,
+            "priority_rank": 0,
+            "backward_input_gradient": 3660,
+            "backward_output_gradient": 3660,
+            "forward_value_tape_snapshot_scratch": 8460,
+            "schedule_excluding_csr": 4428
+          },
+          "blocks": [
+            {
+              "block": 1,
+              "run_position": 2,
+              "forward_ns": 10356,
+              "backward_ns": 1225,
+              "total_ns": 11581
+            },
+            {
+              "block": 2,
+              "run_position": 1,
+              "forward_ns": 8017,
+              "backward_ns": 1184,
+              "total_ns": 9201
+            },
+            {
+              "block": 3,
+              "run_position": 4,
+              "forward_ns": 7337,
+              "backward_ns": 1181,
+              "total_ns": 8518
+            },
+            {
+              "block": 4,
+              "run_position": 3,
+              "forward_ns": 7053,
+              "backward_ns": 1184,
+              "total_ns": 8237
+            },
+            {
+              "block": 5,
+              "run_position": 3,
+              "forward_ns": 6667,
+              "backward_ns": 1189,
+              "total_ns": 7856
+            },
+            {
+              "block": 6,
+              "run_position": 2,
+              "forward_ns": 6720,
+              "backward_ns": 1186,
+              "total_ns": 7906
+            },
+            {
+              "block": 7,
+              "run_position": 1,
+              "forward_ns": 7681,
+              "backward_ns": 1189,
+              "total_ns": 8870
+            }
+          ],
+          "median_forward_ns": 7337,
+          "median_backward_ns": 1186,
+          "median_total_ns": 8518,
+          "verification": {
+            "warmup_and_blocks": 8,
+            "exact_values": true,
+            "exact_winners": true,
+            "exact_input_gradient": true
+          }
+        },
+        "physical": {
+          "peak_slots": 56,
+          "saved_rows": 102,
+          "updated_reads": 0,
+          "updated_tag_reads": 0,
+          "buffers_bytes": {
+            "value_rows": 3660,
+            "snapshot_rows": 1120,
+            "distinct_output_values": 0,
+            "winner_tape": 3660,
+            "scratch_value_row": 20,
+            "common_csr_row_ptr": 736,
+            "common_csr_columns": 2964,
+            "execution_order": 732,
+            "read_plan": 2964,
+            "save_plan": 732,
+            "priority_rank": 0,
+            "backward_input_gradient": 3660,
+            "backward_output_gradient": 3660,
+            "forward_value_tape_snapshot_scratch": 8460,
+            "schedule_excluding_csr": 4428
+          },
+          "blocks": [
+            {
+              "block": 1,
+              "run_position": 3,
+              "forward_ns": 8209,
+              "backward_ns": 1181,
+              "total_ns": 9390
+            },
+            {
+              "block": 2,
+              "run_position": 2,
+              "forward_ns": 7280,
+              "backward_ns": 1184,
+              "total_ns": 8464
+            },
+            {
+              "block": 3,
+              "run_position": 1,
+              "forward_ns": 7573,
+              "backward_ns": 1191,
+              "total_ns": 8764
+            },
+            {
+              "block": 4,
+              "run_position": 4,
+              "forward_ns": 6824,
+              "backward_ns": 1186,
+              "total_ns": 8010
+            },
+            {
+              "block": 5,
+              "run_position": 2,
+              "forward_ns": 7235,
+              "backward_ns": 1193,
+              "total_ns": 8428
+            },
+            {
+              "block": 6,
+              "run_position": 1,
+              "forward_ns": 6727,
+              "backward_ns": 1184,
+              "total_ns": 7911
+            },
+            {
+              "block": 7,
+              "run_position": 4,
+              "forward_ns": 7520,
+              "backward_ns": 1179,
+              "total_ns": 8699
+            }
+          ],
+          "median_forward_ns": 7280,
+          "median_backward_ns": 1184,
+          "median_total_ns": 8464,
+          "verification": {
+            "warmup_and_blocks": 8,
+            "exact_values": true,
+            "exact_winners": true,
+            "exact_input_gradient": true
+          }
+        },
+        "tagged": {
+          "peak_slots": 42,
+          "saved_rows": 65,
+          "updated_reads": 49,
+          "updated_tag_reads": 245,
+          "buffers_bytes": {
+            "value_rows": 3660,
+            "snapshot_rows": 840,
+            "distinct_output_values": 0,
+            "winner_tape": 3660,
+            "scratch_value_row": 20,
+            "common_csr_row_ptr": 736,
+            "common_csr_columns": 2964,
+            "execution_order": 732,
+            "read_plan": 2964,
+            "save_plan": 732,
+            "priority_rank": 732,
+            "backward_input_gradient": 3660,
+            "backward_output_gradient": 3660,
+            "forward_value_tape_snapshot_scratch": 8180,
+            "schedule_excluding_csr": 5160
+          },
+          "blocks": [
+            {
+              "block": 1,
+              "run_position": 4,
+              "forward_ns": 22891,
+              "backward_ns": 1183,
+              "total_ns": 24074
+            },
+            {
+              "block": 2,
+              "run_position": 3,
+              "forward_ns": 16200,
+              "backward_ns": 1181,
+              "total_ns": 17381
+            },
+            {
+              "block": 3,
+              "run_position": 2,
+              "forward_ns": 13753,
+              "backward_ns": 1186,
+              "total_ns": 14939
+            },
+            {
+              "block": 4,
+              "run_position": 1,
+              "forward_ns": 12588,
+              "backward_ns": 1180,
+              "total_ns": 13768
+            },
+            {
+              "block": 5,
+              "run_position": 1,
+              "forward_ns": 12286,
+              "backward_ns": 1181,
+              "total_ns": 13467
+            },
+            {
+              "block": 6,
+              "run_position": 4,
+              "forward_ns": 13834,
+              "backward_ns": 1178,
+              "total_ns": 15012
+            },
+            {
+              "block": 7,
+              "run_position": 3,
+              "forward_ns": 12810,
+              "backward_ns": 1180,
+              "total_ns": 13990
+            }
+          ],
+          "median_forward_ns": 13753,
+          "median_backward_ns": 1181,
+          "median_total_ns": 14939,
+          "verification": {
+            "warmup_and_blocks": 8,
+            "exact_values": true,
+            "exact_winners": true,
+            "exact_input_gradient": true
+          }
+        }
+      }
+    },
+    {
+      "name": "texas/bit1",
+      "graph": "texas",
+      "feature_mode": "bit1",
+      "execution": "rcm",
+      "priority": "minimax",
+      "n": 183,
+      "channels": 5,
+      "csr_entries": 741,
+      "upstream": "r+1",
+      "expected_sha256": {
+        "values": "152b3918e762010f8acbd854cd94870cd15ce774b0bd06be8d498baf5222af47",
+        "winners": "1328bcc7363fd4dfb415de25fce28e76e82af2aec814875db12d4384699f351a",
+        "gradient": "55d34c2cc616431433c1c4d1788a7b36d445c69552b5db423175737184151751"
+      },
+      "modes": {
+        "sync": {
+          "peak_slots": 0,
+          "saved_rows": 0,
+          "updated_reads": 0,
+          "updated_tag_reads": 0,
+          "buffers_bytes": {
+            "value_rows": 3660,
+            "snapshot_rows": 0,
+            "distinct_output_values": 3660,
+            "winner_tape": 3660,
+            "scratch_value_row": 0,
+            "common_csr_row_ptr": 736,
+            "common_csr_columns": 2964,
+            "execution_order": 732,
+            "read_plan": 0,
+            "save_plan": 0,
+            "priority_rank": 0,
+            "backward_input_gradient": 3660,
+            "backward_output_gradient": 3660,
+            "forward_value_tape_snapshot_scratch": 10980,
+            "schedule_excluding_csr": 732
+          },
+          "blocks": [
+            {
+              "block": 1,
+              "run_position": 1,
+              "forward_ns": 12569,
+              "backward_ns": 1044,
+              "total_ns": 13613
+            },
+            {
+              "block": 2,
+              "run_position": 4,
+              "forward_ns": 9629,
+              "backward_ns": 1058,
+              "total_ns": 10687
+            },
+            {
+              "block": 3,
+              "run_position": 3,
+              "forward_ns": 7394,
+              "backward_ns": 1055,
+              "total_ns": 8449
+            },
+            {
+              "block": 4,
+              "run_position": 2,
+              "forward_ns": 6810,
+              "backward_ns": 1106,
+              "total_ns": 7916
+            },
+            {
+              "block": 5,
+              "run_position": 4,
+              "forward_ns": 6918,
+              "backward_ns": 1054,
+              "total_ns": 7972
+            },
+            {
+              "block": 6,
+              "run_position": 3,
+              "forward_ns": 6940,
+              "backward_ns": 1048,
+              "total_ns": 7988
+            },
+            {
+              "block": 7,
+              "run_position": 2,
+              "forward_ns": 6759,
+              "backward_ns": 1055,
+              "total_ns": 7814
+            }
+          ],
+          "median_forward_ns": 6940,
+          "median_backward_ns": 1055,
+          "median_total_ns": 7988,
+          "verification": {
+            "warmup_and_blocks": 8,
+            "exact_values": true,
+            "exact_winners": true,
+            "exact_input_gradient": true
+          }
+        },
+        "original_only": {
+          "peak_slots": 115,
+          "saved_rows": 182,
+          "updated_reads": 0,
+          "updated_tag_reads": 0,
+          "buffers_bytes": {
+            "value_rows": 3660,
+            "snapshot_rows": 2300,
+            "distinct_output_values": 0,
+            "winner_tape": 3660,
+            "scratch_value_row": 20,
+            "common_csr_row_ptr": 736,
+            "common_csr_columns": 2964,
+            "execution_order": 732,
+            "read_plan": 2964,
+            "save_plan": 732,
+            "priority_rank": 0,
+            "backward_input_gradient": 3660,
+            "backward_output_gradient": 3660,
+            "forward_value_tape_snapshot_scratch": 9640,
+            "schedule_excluding_csr": 4428
+          },
+          "blocks": [
+            {
+              "block": 1,
+              "run_position": 2,
+              "forward_ns": 10877,
+              "backward_ns": 1055,
+              "total_ns": 11932
+            },
+            {
+              "block": 2,
+              "run_position": 1,
+              "forward_ns": 8693,
+              "backward_ns": 1026,
+              "total_ns": 9719
+            },
+            {
+              "block": 3,
+              "run_position": 4,
+              "forward_ns": 7809,
+              "backward_ns": 1052,
+              "total_ns": 8861
+            },
+            {
+              "block": 4,
+              "run_position": 3,
+              "forward_ns": 7448,
+              "backward_ns": 1052,
+              "total_ns": 8500
+            },
+            {
+              "block": 5,
+              "run_position": 3,
+              "forward_ns": 7495,
+              "backward_ns": 1050,
+              "total_ns": 8545
+            },
+            {
+              "block": 6,
+              "run_position": 2,
+              "forward_ns": 7208,
+              "backward_ns": 1054,
+              "total_ns": 8262
+            },
+            {
+              "block": 7,
+              "run_position": 1,
+              "forward_ns": 7843,
+              "backward_ns": 1047,
+              "total_ns": 8890
+            }
+          ],
+          "median_forward_ns": 7809,
+          "median_backward_ns": 1052,
+          "median_total_ns": 8861,
+          "verification": {
+            "warmup_and_blocks": 8,
+            "exact_values": true,
+            "exact_winners": true,
+            "exact_input_gradient": true
+          }
+        },
+        "physical": {
+          "peak_slots": 114,
+          "saved_rows": 174,
+          "updated_reads": 8,
+          "updated_tag_reads": 0,
+          "buffers_bytes": {
+            "value_rows": 3660,
+            "snapshot_rows": 2280,
+            "distinct_output_values": 0,
+            "winner_tape": 3660,
+            "scratch_value_row": 20,
+            "common_csr_row_ptr": 736,
+            "common_csr_columns": 2964,
+            "execution_order": 732,
+            "read_plan": 2964,
+            "save_plan": 732,
+            "priority_rank": 0,
+            "backward_input_gradient": 3660,
+            "backward_output_gradient": 3660,
+            "forward_value_tape_snapshot_scratch": 9620,
+            "schedule_excluding_csr": 4428
+          },
+          "blocks": [
+            {
+              "block": 1,
+              "run_position": 3,
+              "forward_ns": 8702,
+              "backward_ns": 1079,
+              "total_ns": 9781
+            },
+            {
+              "block": 2,
+              "run_position": 2,
+              "forward_ns": 7739,
+              "backward_ns": 1061,
+              "total_ns": 8800
+            },
+            {
+              "block": 3,
+              "run_position": 1,
+              "forward_ns": 7808,
+              "backward_ns": 1061,
+              "total_ns": 8869
+            },
+            {
+              "block": 4,
+              "run_position": 4,
+              "forward_ns": 7260,
+              "backward_ns": 1064,
+              "total_ns": 8324
+            },
+            {
+              "block": 5,
+              "run_position": 2,
+              "forward_ns": 7867,
+              "backward_ns": 1044,
+              "total_ns": 8911
+            },
+            {
+              "block": 6,
+              "run_position": 1,
+              "forward_ns": 7416,
+              "backward_ns": 1052,
+              "total_ns": 8468
+            },
+            {
+              "block": 7,
+              "run_position": 4,
+              "forward_ns": 7486,
+              "backward_ns": 1046,
+              "total_ns": 8532
+            }
+          ],
+          "median_forward_ns": 7739,
+          "median_backward_ns": 1061,
+          "median_total_ns": 8800,
+          "verification": {
+            "warmup_and_blocks": 8,
+            "exact_values": true,
+            "exact_winners": true,
+            "exact_input_gradient": true
+          }
+        },
+        "tagged": {
+          "peak_slots": 56,
+          "saved_rows": 89,
+          "updated_reads": 102,
+          "updated_tag_reads": 510,
+          "buffers_bytes": {
+            "value_rows": 3660,
+            "snapshot_rows": 1120,
+            "distinct_output_values": 0,
+            "winner_tape": 3660,
+            "scratch_value_row": 20,
+            "common_csr_row_ptr": 736,
+            "common_csr_columns": 2964,
+            "execution_order": 732,
+            "read_plan": 2964,
+            "save_plan": 732,
+            "priority_rank": 732,
+            "backward_input_gradient": 3660,
+            "backward_output_gradient": 3660,
+            "forward_value_tape_snapshot_scratch": 8460,
+            "schedule_excluding_csr": 5160
+          },
+          "blocks": [
+            {
+              "block": 1,
+              "run_position": 4,
+              "forward_ns": 22679,
+              "backward_ns": 1053,
+              "total_ns": 23732
+            },
+            {
+              "block": 2,
+              "run_position": 3,
+              "forward_ns": 15111,
+              "backward_ns": 1052,
+              "total_ns": 16163
+            },
+            {
+              "block": 3,
+              "run_position": 2,
+              "forward_ns": 12831,
+              "backward_ns": 1035,
+              "total_ns": 13866
+            },
+            {
+              "block": 4,
+              "run_position": 1,
+              "forward_ns": 11344,
+              "backward_ns": 1048,
+              "total_ns": 12392
+            },
+            {
+              "block": 5,
+              "run_position": 1,
+              "forward_ns": 11439,
+              "backward_ns": 1021,
+              "total_ns": 12460
+            },
+            {
+              "block": 6,
+              "run_position": 4,
+              "forward_ns": 14670,
+              "backward_ns": 942,
+              "total_ns": 15612
+            },
+            {
+              "block": 7,
+              "run_position": 3,
+              "forward_ns": 11848,
+              "backward_ns": 1053,
+              "total_ns": 12901
+            }
+          ],
+          "median_forward_ns": 12831,
+          "median_backward_ns": 1048,
+          "median_total_ns": 13866,
+          "verification": {
+            "warmup_and_blocks": 8,
+            "exact_values": true,
+            "exact_winners": true,
+            "exact_input_gradient": true
+          }
+        }
+      }
+    }
+  ]
+}

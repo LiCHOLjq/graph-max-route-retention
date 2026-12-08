@@ -1,0 +1,29 @@
+{
+  "lscpu": [
+    {
+      "field": "Architecture:",
+      "data": "x86_64"
+    },
+    {
+      "field": "CPU(s):",
+      "data": "72"
+    },
+    {
+      "field": "Model name:",
+      "data": "Intel(R) Xeon(R) w9-3475X"
+    },
+    {
+      "field": "Thread(s) per core:",
+      "data": "2"
+    },
+    {
+      "field": "Core(s) per socket:",
+      "data": "36"
+    },
+    {
+      "field": "Socket(s):",
+      "data": "1"
+    }
+  ],
+  "scope": "Processor model and topology from the recorded native-kernel run."
+}

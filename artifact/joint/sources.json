@@ -1,0 +1,42 @@
+{
+  "inputs/cora.tgz": {
+    "url": "https://linqs-data.soe.ucsc.edu/public/lbc/cora.tgz",
+    "sha256": "0d4ed463d1627bb7f3e8420effe8f5545fd492ae8f88dab44ce86cee7b26d7e8"
+  },
+  "inputs/citeseer.tgz": {
+    "url": "https://linqs-data.soe.ucsc.edu/public/lbc/citeseer.tgz",
+    "sha256": "b02ee7b5d83130f8fd45b59017a76fdae3e998629a1904c2c5e07343a9664685"
+  },
+  "inputs/cornell_out1_graph_edges.txt": {
+    "url": "https://raw.githubusercontent.com/bingzhewei/geom-gcn/1124af17444d7fd09686504ec46caa3f39f4f632/new_data/cornell/out1_graph_edges.txt",
+    "sha256": "12dc60defc4f8a1f18499e3695bfd62ef0421f9b722297276e7f02dec7ae3dca"
+  },
+  "inputs/cornell_out1_node_feature_label.txt": {
+    "url": "https://raw.githubusercontent.com/bingzhewei/geom-gcn/1124af17444d7fd09686504ec46caa3f39f4f632/new_data/cornell/out1_node_feature_label.txt",
+    "sha256": "38561ad44e29199a826ccef7f94f469b94a912076f83fbc453a69b8ac2b4b858"
+  },
+  "inputs/texas_out1_graph_edges.txt": {
+    "url": "https://raw.githubusercontent.com/bingzhewei/geom-gcn/1124af17444d7fd09686504ec46caa3f39f4f632/new_data/texas/out1_graph_edges.txt",
+    "sha256": "0fe85183243a78cbee9b85a684f8240963d04d1020d10e9cd2b8cfb25e33b476"
+  },
+  "inputs/texas_out1_node_feature_label.txt": {
+    "url": "https://raw.githubusercontent.com/bingzhewei/geom-gcn/1124af17444d7fd09686504ec46caa3f39f4f632/new_data/texas/out1_node_feature_label.txt",
+    "sha256": "cf5a3ca346cdd1210b8342e22517fcbbdae658065b7a3145f59350e50e6236a3"
+  },
+  "joint/panel_source/alpha/inputs/1138_bus.mtx.gz": {
+    "url": "https://math.nist.gov/pub/MatrixMarket2/Harwell-Boeing/psadmit/1138_bus.mtx.gz",
+    "sha256": "0544e52ed96893ae82c5a7f9051d662e04a1c27fe57768578de09932381fd963"
+  },
+  "joint/panel_source/alpha/inputs/bcsstk14.mtx.gz": {
+    "url": "https://math.nist.gov/pub/MatrixMarket2/Harwell-Boeing/bcsstruc2/bcsstk14.mtx.gz",
+    "sha256": "9ec9a34b7df5c84a819ded555a2ef2cb398127b593d24bcd88f5e407b1eaa1aa"
+  },
+  "joint/panel_source/alpha/inputs/ca-GrQc.txt.gz": {
+    "url": "https://snap.stanford.edu/data/ca-GrQc.txt.gz",
+    "sha256": "a254442cdf5d684712578b630c2e0d7543518ab154ef2341cabb607572ce7230"
+  },
+  "joint/panel_source/alpha/inputs/facebook_combined.txt.gz": {
+    "url": "https://snap.stanford.edu/data/facebook_combined.txt.gz",
+    "sha256": "125e84db872eeba443d270c70315c256b0af43a502fcfe51f50621166ad035d7"
+  }
+}

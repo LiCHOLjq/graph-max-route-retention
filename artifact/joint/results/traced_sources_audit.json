@@ -1,0 +1,70 @@
+{
+  "scope": "Frozen Cora seed 107, 64 learned channels, closed neighborhoods.",
+  "source_pair_key": "Synchronous internal source ID -> traceback internal source ID.",
+  "upstream": "Archived derivative of mean training-label cross-entropy at the output cell.",
+  "cells_per_order_pair": 173312,
+  "source_pairs": {
+    "2656->166": {
+      "synchronous_cora_id": "1153287",
+      "traced_cora_id": "7430",
+      "input_dimension": 1433,
+      "synchronous_nonzero_terms": 20,
+      "traced_nonzero_terms": 20,
+      "different_input_coordinates": 0
+    }
+  },
+  "runs": [
+    {
+      "execution": "id",
+      "priority": "id",
+      "edited_winners": 0,
+      "edited_positive_max_winners": 0,
+      "edited_winners_nonzero_upstream": 0,
+      "counts_by_source_pair": {}
+    },
+    {
+      "execution": "id",
+      "priority": "minimax",
+      "edited_winners": 0,
+      "edited_positive_max_winners": 0,
+      "edited_winners_nonzero_upstream": 0,
+      "counts_by_source_pair": {}
+    },
+    {
+      "execution": "degree",
+      "priority": "id",
+      "edited_winners": 0,
+      "edited_positive_max_winners": 0,
+      "edited_winners_nonzero_upstream": 0,
+      "counts_by_source_pair": {}
+    },
+    {
+      "execution": "degree",
+      "priority": "minimax",
+      "edited_winners": 18,
+      "edited_positive_max_winners": 18,
+      "edited_winners_nonzero_upstream": 13,
+      "counts_by_source_pair": {
+        "2656->166": 18
+      }
+    },
+    {
+      "execution": "rcm",
+      "priority": "id",
+      "edited_winners": 0,
+      "edited_positive_max_winners": 0,
+      "edited_winners_nonzero_upstream": 0,
+      "counts_by_source_pair": {}
+    },
+    {
+      "execution": "rcm",
+      "priority": "minimax",
+      "edited_winners": 18,
+      "edited_positive_max_winners": 18,
+      "edited_winners_nonzero_upstream": 13,
+      "counts_by_source_pair": {
+        "2656->166": 18
+      }
+    }
+  ]
+}

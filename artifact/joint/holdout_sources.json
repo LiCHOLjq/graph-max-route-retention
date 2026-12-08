@@ -1,0 +1,18 @@
+{
+  "joint/panel_source/holdout/inputs/USAir97.tar.gz": {
+    "url": "https://www.cise.ufl.edu/research/sparse/MM/Pajek/USAir97.tar.gz",
+    "sha256": "b86617eb5895496373a9abe1b147693bbb569c209660beb2011f0c0a30d63a0d"
+  },
+  "joint/panel_source/holdout/inputs/dwt_1005.mtx.gz": {
+    "url": "https://math.nist.gov/pub/MatrixMarket2/Harwell-Boeing/dwt/dwt_1005.mtx.gz",
+    "sha256": "d9ebbe8b7badbca91bbb10ad51165033f5b551ce82917da337c3e3f3bde7f815"
+  },
+  "joint/panel_source/holdout/inputs/email-Eu-core.txt.gz": {
+    "url": "https://snap.stanford.edu/data/email-Eu-core.txt.gz",
+    "sha256": "4b47acdb80197b085fe63c819c357ae488131ee904ed93d1b219a68b0f9e245f"
+  },
+  "joint/panel_source/holdout/inputs/p2p-Gnutella06.txt.gz": {
+    "url": "https://snap.stanford.edu/data/p2p-Gnutella06.txt.gz",
+    "sha256": "6a434703d41d94a66cad5caa5747ac0c5676e99dec3127f178fb523f62c055b8"
+  }
+}

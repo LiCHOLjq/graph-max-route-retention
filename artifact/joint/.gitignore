@@ -1,0 +1,6 @@
+/inputs/
+/panel_source/alpha/inputs/
+/panel_source/holdout/inputs/
+/panel_source/revision/solver/replay/
+/rerun/
+__pycache__/

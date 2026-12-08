@@ -1,3 +1,7 @@
+# In-Place Graph Max Aggregation with Exact Backward Winners
+
+The merged study characterizes which overwritten rows preserve both the synchronous maximum and its original winning source. See the [joint experiment instructions](artifact/joint/README.md) for the closed-neighborhood computation, data acquisition, exact frontiers, trained loss replay and native CPU results. A physical row and its original source can be different. The prefix of the original study below describes the open-neighborhood backward controls.
+
 # Preserving Gradient Routes under Load Caps in Graph Max Aggregation
 
 This repository contains experiments for stable, single-winner neighborhood maxima. A shared source order resolves tied values. The primary objective limits writes to the busiest source/channel address during backpropagation. At a specified peak, the secondary objective minimizes changed winners relative to a reference order.

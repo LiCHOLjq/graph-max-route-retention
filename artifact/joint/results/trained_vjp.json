@@ -1,0 +1,212 @@
+{
+  "case": "cora/trained64",
+  "classification": "closed-neighborhood, frozen Cora 107/ID after 25 original training epochs",
+  "method": "Actual dLoss/dY from packed training-label mean cross entropy. Float64 accumulation of routes, ReLU (strict z>0) and normalized sparse input-transpose product. Reconstructs the output head gradient using the same float32 classifier at each pooled matrix. Orders change only the receiving cells' backward destinations. No retraining.",
+  "train_count": 1353,
+  "test_count": 1355,
+  "train_loss": 0.18406683206558228,
+  "train_correct": 1304,
+  "test_correct": 1175,
+  "upstream_nonzero_cells": 86592,
+  "rebuilt_archived_upstream_max_abs": 0.0,
+  "runs": [
+    {
+      "execution": "id",
+      "priority": "id",
+      "modes": {
+        "physical_naive": {
+          "edited_winners": 6163,
+          "edited_positive_max_winners": 6163,
+          "edited_winners_nonzero_upstream": 2927,
+          "pool_input_grad_relative_l2": 0.26800249678545446,
+          "pre_relu_grad_relative_l2": 0.24471654022217113,
+          "projection_W_grad_relative_l2": 0.2190784907776182,
+          "head_grad_relative_l2": 0.0
+        },
+        "traced_naive": {
+          "edited_winners": 0,
+          "edited_positive_max_winners": 0,
+          "edited_winners_nonzero_upstream": 0,
+          "pool_input_grad_relative_l2": 0.0,
+          "pre_relu_grad_relative_l2": 0.0,
+          "projection_W_grad_relative_l2": 0.0,
+          "head_grad_relative_l2": 0.0
+        },
+        "tagged": {
+          "edited_winners": 0,
+          "edited_positive_max_winners": 0,
+          "edited_winners_nonzero_upstream": 0,
+          "pool_input_grad_relative_l2": 0.0,
+          "pre_relu_grad_relative_l2": 0.0,
+          "projection_W_grad_relative_l2": 0.0,
+          "head_grad_relative_l2": 0.0
+        }
+      }
+    },
+    {
+      "execution": "id",
+      "priority": "minimax",
+      "modes": {
+        "physical_naive": {
+          "edited_winners": 8184,
+          "edited_positive_max_winners": 8184,
+          "edited_winners_nonzero_upstream": 3742,
+          "pool_input_grad_relative_l2": 0.2743675412614164,
+          "pre_relu_grad_relative_l2": 0.2507353506552641,
+          "projection_W_grad_relative_l2": 0.22468892139195232,
+          "head_grad_relative_l2": 0.0
+        },
+        "traced_naive": {
+          "edited_winners": 0,
+          "edited_positive_max_winners": 0,
+          "edited_winners_nonzero_upstream": 0,
+          "pool_input_grad_relative_l2": 0.0,
+          "pre_relu_grad_relative_l2": 0.0,
+          "projection_W_grad_relative_l2": 0.0,
+          "head_grad_relative_l2": 0.0
+        },
+        "tagged": {
+          "edited_winners": 0,
+          "edited_positive_max_winners": 0,
+          "edited_winners_nonzero_upstream": 0,
+          "pool_input_grad_relative_l2": 0.0,
+          "pre_relu_grad_relative_l2": 0.0,
+          "projection_W_grad_relative_l2": 0.0,
+          "head_grad_relative_l2": 0.0
+        }
+      }
+    },
+    {
+      "execution": "degree",
+      "priority": "id",
+      "modes": {
+        "physical_naive": {
+          "edited_winners": 7262,
+          "edited_positive_max_winners": 7262,
+          "edited_winners_nonzero_upstream": 3424,
+          "pool_input_grad_relative_l2": 0.27456587595790344,
+          "pre_relu_grad_relative_l2": 0.25166902140498404,
+          "projection_W_grad_relative_l2": 0.22534566677050077,
+          "head_grad_relative_l2": 0.0
+        },
+        "traced_naive": {
+          "edited_winners": 0,
+          "edited_positive_max_winners": 0,
+          "edited_winners_nonzero_upstream": 0,
+          "pool_input_grad_relative_l2": 0.0,
+          "pre_relu_grad_relative_l2": 0.0,
+          "projection_W_grad_relative_l2": 0.0,
+          "head_grad_relative_l2": 0.0
+        },
+        "tagged": {
+          "edited_winners": 0,
+          "edited_positive_max_winners": 0,
+          "edited_winners_nonzero_upstream": 0,
+          "pool_input_grad_relative_l2": 0.0,
+          "pre_relu_grad_relative_l2": 0.0,
+          "projection_W_grad_relative_l2": 0.0,
+          "head_grad_relative_l2": 0.0
+        }
+      }
+    },
+    {
+      "execution": "degree",
+      "priority": "minimax",
+      "modes": {
+        "physical_naive": {
+          "edited_winners": 16796,
+          "edited_positive_max_winners": 16796,
+          "edited_winners_nonzero_upstream": 7769,
+          "pool_input_grad_relative_l2": 0.3877200901614555,
+          "pre_relu_grad_relative_l2": 0.3626573721246442,
+          "projection_W_grad_relative_l2": 0.3277028896938048,
+          "head_grad_relative_l2": 0.0
+        },
+        "traced_naive": {
+          "edited_winners": 18,
+          "edited_positive_max_winners": 18,
+          "edited_winners_nonzero_upstream": 13,
+          "pool_input_grad_relative_l2": 0.003308284813829812,
+          "pre_relu_grad_relative_l2": 0.003397752092707637,
+          "projection_W_grad_relative_l2": 3.353519998559448e-17,
+          "head_grad_relative_l2": 0.0
+        },
+        "tagged": {
+          "edited_winners": 0,
+          "edited_positive_max_winners": 0,
+          "edited_winners_nonzero_upstream": 0,
+          "pool_input_grad_relative_l2": 0.0,
+          "pre_relu_grad_relative_l2": 0.0,
+          "projection_W_grad_relative_l2": 0.0,
+          "head_grad_relative_l2": 0.0
+        }
+      }
+    },
+    {
+      "execution": "rcm",
+      "priority": "id",
+      "modes": {
+        "physical_naive": {
+          "edited_winners": 3420,
+          "edited_positive_max_winners": 3420,
+          "edited_winners_nonzero_upstream": 1765,
+          "pool_input_grad_relative_l2": 0.19010705414199258,
+          "pre_relu_grad_relative_l2": 0.17859247370539497,
+          "projection_W_grad_relative_l2": 0.16017918425776986,
+          "head_grad_relative_l2": 0.0
+        },
+        "traced_naive": {
+          "edited_winners": 0,
+          "edited_positive_max_winners": 0,
+          "edited_winners_nonzero_upstream": 0,
+          "pool_input_grad_relative_l2": 0.0,
+          "pre_relu_grad_relative_l2": 0.0,
+          "projection_W_grad_relative_l2": 0.0,
+          "head_grad_relative_l2": 0.0
+        },
+        "tagged": {
+          "edited_winners": 0,
+          "edited_positive_max_winners": 0,
+          "edited_winners_nonzero_upstream": 0,
+          "pool_input_grad_relative_l2": 0.0,
+          "pre_relu_grad_relative_l2": 0.0,
+          "projection_W_grad_relative_l2": 0.0,
+          "head_grad_relative_l2": 0.0
+        }
+      }
+    },
+    {
+      "execution": "rcm",
+      "priority": "minimax",
+      "modes": {
+        "physical_naive": {
+          "edited_winners": 10528,
+          "edited_positive_max_winners": 10528,
+          "edited_winners_nonzero_upstream": 5224,
+          "pool_input_grad_relative_l2": 0.3261486778191485,
+          "pre_relu_grad_relative_l2": 0.31171817454492434,
+          "projection_W_grad_relative_l2": 0.27921354036463636,
+          "head_grad_relative_l2": 0.0
+        },
+        "traced_naive": {
+          "edited_winners": 18,
+          "edited_positive_max_winners": 18,
+          "edited_winners_nonzero_upstream": 13,
+          "pool_input_grad_relative_l2": 0.003308284813829812,
+          "pre_relu_grad_relative_l2": 0.003397752092707637,
+          "projection_W_grad_relative_l2": 3.353519998559448e-17,
+          "head_grad_relative_l2": 0.0
+        },
+        "tagged": {
+          "edited_winners": 0,
+          "edited_positive_max_winners": 0,
+          "edited_winners_nonzero_upstream": 0,
+          "pool_input_grad_relative_l2": 0.0,
+          "pre_relu_grad_relative_l2": 0.0,
+          "projection_W_grad_relative_l2": 0.0,
+          "head_grad_relative_l2": 0.0
+        }
+      }
+    }
+  ]
+}

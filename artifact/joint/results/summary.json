@@ -1,0 +1,171 @@
+{
+  "replay": {
+    "jq26_full": {
+      "cases": 78,
+      "cells": 1771716,
+      "winner_errors": 90127,
+      "winner_errors_cases": 78,
+      "traced_winner_errors": 5284,
+      "traced_winner_errors_cases": 50
+    },
+    "jq38_panel": {
+      "cases": 256,
+      "cells": 18432,
+      "winner_errors": 1233,
+      "winner_errors_cases": 232,
+      "traced_winner_errors": 424,
+      "traced_winner_errors_cases": 154
+    }
+  },
+  "timing": [
+    {
+      "case": [
+        "cora/bit1",
+        "id",
+        "id"
+      ],
+      "tagged_to_sync_time": 2.7411889225574795,
+      "tagged_forward_bytes": 325620,
+      "sync_forward_bytes": 302196
+    },
+    {
+      "case": [
+        "cora/bit1",
+        "rcm",
+        "minimax"
+      ],
+      "tagged_to_sync_time": 2.518250732385008,
+      "tagged_forward_bytes": 318564,
+      "sync_forward_bytes": 302196
+    },
+    {
+      "case": [
+        "cora/trained64",
+        "id",
+        "id"
+      ],
+      "tagged_to_sync_time": 1.340162142403449,
+      "tagged_forward_bytes": 1760196,
+      "sync_forward_bytes": 2154468
+    },
+    {
+      "case": [
+        "cora/trained64",
+        "rcm",
+        "minimax"
+      ],
+      "tagged_to_sync_time": 1.2465917401061632,
+      "tagged_forward_bytes": 1695684,
+      "sync_forward_bytes": 2154468
+    },
+    {
+      "case": [
+        "citeseer/bit1",
+        "id",
+        "id"
+      ],
+      "tagged_to_sync_time": 2.280981891625956,
+      "tagged_forward_bytes": 328468,
+      "sync_forward_bytes": 314500
+    },
+    {
+      "case": [
+        "citeseer/bit1",
+        "rcm",
+        "minimax"
+      ],
+      "tagged_to_sync_time": 2.296414106071209,
+      "tagged_forward_bytes": 317188,
+      "sync_forward_bytes": 314500
+    },
+    {
+      "case": [
+        "cornell/bit1",
+        "id",
+        "id"
+      ],
+      "tagged_to_sync_time": 1.7401069518716576,
+      "tagged_forward_bytes": 17008,
+      "sync_forward_bytes": 15396
+    },
+    {
+      "case": [
+        "cornell/bit1",
+        "rcm",
+        "minimax"
+      ],
+      "tagged_to_sync_time": 1.7727913835107065,
+      "tagged_forward_bytes": 17068,
+      "sync_forward_bytes": 15396
+    },
+    {
+      "case": [
+        "texas/bit1",
+        "id",
+        "id"
+      ],
+      "tagged_to_sync_time": 1.8713516221971689,
+      "tagged_forward_bytes": 17040,
+      "sync_forward_bytes": 15412
+    },
+    {
+      "case": [
+        "texas/bit1",
+        "rcm",
+        "minimax"
+      ],
+      "tagged_to_sync_time": 1.7358537806710066,
+      "tagged_forward_bytes": 17320,
+      "sync_forward_bytes": 15412
+    }
+  ],
+  "panels": {
+    "gap_for_peak_positive": 8,
+    "gap_for_peak_sum": 8,
+    "gap_for_retention_at_peak_positive": 2,
+    "gap_for_retention_at_peak_sum": 2,
+    "gap_for_route_positive": 10,
+    "gap_for_route_sum": 10,
+    "direct_tag_gap_at_route_positive": 32,
+    "direct_tag_gap_at_route_sum": 51,
+    "panels": 64,
+    "min_tagged_slot_sum": 146,
+    "min_direct_candidate_slot_sum": 187,
+    "min_direct_slot_sum_at_best_route": 197,
+    "multi_point_candidate_frontiers": 58
+  },
+  "all_priorities": {
+    "count": 64,
+    "slots": 178,
+    "slots_at_peak": 180,
+    "slots_at_peak_and_edits": 187,
+    "tagged": 146,
+    "strict": 9,
+    "peak_cost": 2,
+    "retention_cost": 7,
+    "direct_vs_tagged": 26,
+    "candidate_and_global": 2
+  },
+  "small": {
+    "cases": 120,
+    "tagged_slots_at_route_opt_sum": 84,
+    "direct_slots_at_route_opt_sum": 185,
+    "tagged_same_order_gap_cases": 4,
+    "tagged_same_order_gap_sum": 4,
+    "direct_route_vs_direct_min_gap_cases": 21,
+    "direct_route_vs_direct_min_gap_sum": 21,
+    "direct_peak_vs_direct_min_gap_cases": 12,
+    "direct_peak_vs_direct_min_gap_sum": 12,
+    "direct_retention_after_peak_gap_cases": 9,
+    "direct_retention_after_peak_gap_sum": 9,
+    "direct_vs_tagged_at_route_opt_gap_cases": 67,
+    "direct_vs_tagged_at_route_opt_gap_sum": 101,
+    "direct_same_vs_free_at_route_opt_gap_cases": 88,
+    "direct_same_vs_free_at_route_opt_gap_sum": 102
+  },
+  "binary": {
+    "complete_binary_sweeps": 55888,
+    "directed_edge_priority_tests": 32464,
+    "edge_cases_with_binary_counterexample": 27944
+  }
+}

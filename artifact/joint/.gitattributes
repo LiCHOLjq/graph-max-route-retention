@@ -1,0 +1,4 @@
+# The R2 logs contain native line endings, and the checker authenticates their bytes.
+panel_source/revision/solver/recorded/*.log -text
+panel_source/revision/solver/recorded/*.json -text
+*.gz -text
