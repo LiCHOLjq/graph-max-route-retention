@@ -2,6 +2,9 @@
 
 python -B workloads.py --build   # after fetch_sources.py; needs NumPy and SciPy
 python -B workloads.py --verify  # standalone: needs only numpy and the inputs directory
+Add --strict to either command to require the recorded bit patterns even for loss
+and upstream derivatives. The default checks these two outputs against a float64
+reference computed from the exact archived model ingredients.
 
 iter_workloads() yields dicts; orders are lists from first to last, not inverse ranks.
 Each full graph is symmetrized with one self membership at every vertex. Panel
@@ -39,17 +42,65 @@ def array_digest(array):
     return h.hexdigest()
 
 
-def verify_frozen_arrays(directory):
+def loss_reference(archive):
+    """Compute loss and dLoss/dY in binary64 without invoking a BLAS GEMM."""
+    x = archive["x_trained64"]
+    nodes, columns = archive["idx"], archive["ptr"]
+    train = archive["training_train"]
+    labels = archive["training_y"][train]
+    head = archive["training_head"].astype(np.float64)
+    pool = np.stack([x[nodes[columns[i]:columns[i + 1]]].max(axis=0) for i in train])
+    logits = np.einsum("rc,ck->rk", pool.astype(np.float64), head, optimize=False)
+    centered = logits - logits.max(axis=1, keepdims=True)
+    exp = np.exp(centered)
+    denom = exp.sum(axis=1)
+    row = np.arange(len(train))
+    loss = (np.log(denom) - centered[row, labels]).mean()
+    dy = exp / denom[:, None]
+    dy[row, labels] -= 1
+    upstream = np.zeros(x.shape, dtype=np.float64)
+    upstream[train] = np.einsum("rk,ck->rc", dy / len(train), head, optimize=False)
+    return loss, upstream
+
+
+def verify_numeric_loss(archive):
+    loss, upstream = archive["training_loss"], archive["upstream"]
+    expected_loss, expected_upstream = loss_reference(archive)
+    if loss.shape != () or loss.dtype != np.float64 or not np.isfinite(loss):
+        raise ValueError("Invalid frozen Cora loss shape, dtype or value")
+    if (upstream.shape != expected_upstream.shape or upstream.dtype != np.float32
+            or not np.isfinite(upstream).all()
+            or not np.array_equal(upstream != 0, expected_upstream != 0)):
+        raise ValueError("Invalid frozen Cora upstream shape, dtype, values or nonzero support")
+    delta = upstream.astype(np.float64) - expected_upstream
+    relative_l2 = float(np.sqrt(np.sum(delta**2) / np.sum(expected_upstream**2)))
+    loss_error = float(abs(loss - expected_loss))
+    if (loss_error > 1.e-7 or relative_l2 > 2.e-6
+            or not np.allclose(upstream, expected_upstream, atol=3.e-10, rtol=3.e-6)):
+        raise ValueError(f"Frozen Cora loss/upstream outside numerical tolerance: "
+                         f"loss error {loss_error:.3g}, max component error "
+                         f"{np.max(np.abs(delta)):.3g}, relative L2 {relative_l2:.3g}")
+    return {"loss_abs": loss_error, "upstream_max_abs": float(np.max(np.abs(delta))),
+            "upstream_relative_l2": relative_l2}
+
+
+def verify_frozen_arrays(directory, strict=False):
     reference = json.loads((HERE / "expected_inputs.json").read_text(encoding="utf8"))
+    diagnostics = {}
     for name, fields in reference["npz"].items():
         with np.load(directory / name, allow_pickle=False) as archive:
             if set(archive.files) != set(fields):
                 raise ValueError(f"Input fields differ: {name}")
             for key, expected in fields.items():
+                if not strict and name == "cora.npz" and key in ("training_loss", "upstream"):
+                    continue
                 if array_digest(archive[key]) != expected:
                     raise ValueError(f"Frozen input differs: {name}/{key}")
+            if name == "cora.npz":
+                diagnostics = verify_numeric_loss(archive)
     if checksum(directory / "panels.json") != reference["panels_sha256"]:
         raise ValueError("Panel topology, inputs or orders differ from the measured panel input")
+    return diagnostics
 
 
 def rcm(closed):
@@ -271,8 +322,8 @@ def iter_workloads():
                "upstream":None, "training":None}
 
 
-def verify():
-    verify_frozen_arrays(INPUTS)
+def verify(strict=False):
+    diagnostics = verify_frozen_arrays(INPUTS, strict)
     count=0
     for w in iter_workloads():
         n = w["n"]
@@ -283,6 +334,7 @@ def verify():
         count+=1
     assert count == 77
     print(f"Verified {count} bundled cases")
+    print("Frozen Cora vs binary64 reference:", json.dumps(diagnostics, sort_keys=True))
 
 
 if __name__=="__main__":
@@ -290,6 +342,7 @@ if __name__=="__main__":
     group=parser.add_mutually_exclusive_group(required=True)
     group.add_argument("--build",action="store_true")
     group.add_argument("--verify",action="store_true")
+    parser.add_argument("--strict", action="store_true", help="require every archived array digest")
     args=parser.parse_args()
     if args.build:
         # Build and check all five files before making any of them visible.
@@ -299,7 +352,7 @@ if __name__=="__main__":
         with tempfile.TemporaryDirectory(dir=HERE) as scratch:
             INPUTS = Path(scratch) / "inputs"
             build()
-            verify_frozen_arrays(INPUTS)
+            verify_frozen_arrays(INPUTS, args.strict)
             INPUTS.rename(destination)
         INPUTS = destination
-    verify()
+    verify(args.strict)

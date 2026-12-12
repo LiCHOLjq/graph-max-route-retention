@@ -37,7 +37,8 @@ class RouteDP:
         self.full = (1 << n) - 1
         self.dep = [sum(1 << w for w in row - {u}) for u, row in enumerate(closed)]
         channels = len(features[0])
-        assert n * channels < 125
+        if n * channels >= 125:
+            raise ValueError("The uint8 route DP supports fewer than 125 receiver-channel cells")
         cells = []
         for row in closed:
             for c in range(channels):
@@ -138,7 +139,12 @@ class RouteDP:
         return edits, peak, priority
 
 
-def solve_panel(panel, seconds):
+def solve_panel(panel, seconds, *, allowed_directions=None):
+    """Solve the induced panel, optionally restricting which inclusions allow forwarding.
+
+    The optional donor-indexed bit masks restrict reads only. Features, priority
+    comparisons, synchronous winners and reference edits stay on the panel.
+    """
     deadline = time.monotonic() + seconds
 
     def check_limit():
@@ -147,18 +153,25 @@ def solve_panel(panel, seconds):
 
     closed = [set(vs) for vs in panel["closed"]]
     n = len(closed)
-    assert 2 <= n <= 18
+    if not 2 <= n <= 18:
+        raise ValueError("The panel solver supports 2 through 18 vertices")
     full = (1 << n) - 1
     route = RouteDP(closed, panel["X"])
     baseline_masks = route.dep
     forwardable = [sum(1 << v for v in row - {u} if row <= closed[v]) for u,row in enumerate(closed)]
+    if allowed_directions is not None:
+        if len(allowed_directions) != n or any(
+                mask < 0 or mask & ~local for mask, local in zip(allowed_directions, forwardable)):
+            raise ValueError("Allowed directions must be a subset of induced-panel inclusions")
+        forwardable = list(allowed_directions)
     eligible = [u for u in range(n) if forwardable[u]]
     # Specifying a subset requires every vertex in it to follow all its neighbors.
     # An independent subset always admits some order witnessing this requirement.
     subsets = [0]
     for u in eligible:
         subsets += [s | (1 << u) for s in subsets if not(s & baseline_masks[u])]
-    assert len(subsets) <= 16384
+    if len(subsets) > 16384:
+        raise ValueError("The panel solver supports at most 16384 eligible independent sets")
     maximal = [s for s in subsets if all(s & ((1 << u) | baseline_masks[u]) for u in eligible)]
 
     def unsafe(s):
@@ -194,7 +207,8 @@ def solve_panel(panel, seconds):
 
     base = solve_execution(tuple(baseline_masks))["slots"]
     tag = solve_execution(tuple(m & ~s for m,s in zip(baseline_masks, forwardable)))["slots"]
-    assert tag == panel["optimal_slots"]
+    if allowed_directions is None:
+        assert tag == panel["optimal_slots"]
     @lru_cache(maxsize=None)
     def witness(s):
         return solve_execution(unsafe(s))

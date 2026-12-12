@@ -1,6 +1,6 @@
 # In-Place Graph Max Aggregation with Exact Backward Winners
 
-The merged study characterizes which overwritten rows preserve both the synchronous maximum and its original winning source. See the [joint experiment instructions](artifact/joint/README.md) for the closed-neighborhood computation, data acquisition, exact frontiers, trained loss replay and native CPU results. A physical row and its original source can be different. The prefix of the original study below describes the open-neighborhood backward controls.
+The merged study characterizes which overwritten rows preserve both the synchronous maximum and its original winning source. See the [joint experiment instructions](artifact/joint/README.md) for the closed-neighborhood computation, data acquisition, exact frontiers, trained loss replay and native CPU results. A physical row and its original source can be different. The [matched-peak orders](artifact/joint/results/priority_controls.json), [boundary sensitivity analysis](artifact/joint/results/boundary_v012.json), [self-winner masking results](artifact/joint/results/masked_replays.json), [paired CPU measurements](artifact/joint/results/paired_native.json) and [numerical portability check](artifact/joint/results/numeric_portability.json) accompany the revised analysis. The instructions below describe the original open-neighborhood backward controls.
 
 # Preserving Gradient Routes under Load Caps in Graph Max Aggregation
 

@@ -1,0 +1,3899 @@
+{
+  "scope": "Within-setting, same-campaign block pairs only. Differences are mode minus baseline in nanoseconds; linear-interpolated quartiles use h=(n-1)*p. First byte count includes all forward arrays and plans; second also includes both gradient tensors.",
+  "campaigns": {
+    "cpu": [
+      {
+        "name": "cora/bit1",
+        "execution": "id",
+        "priority": "id",
+        "baseline": "sync",
+        "mode": "tagged",
+        "baseline_bytes": [
+          302196,
+          453844
+        ],
+        "mode_bytes": [
+          325620,
+          477268
+        ],
+        "paired": {
+          "forward_ns": {
+            "delta_ns": [
+              534430,
+              525618,
+              504855,
+              524870,
+              561343,
+              525910,
+              543635
+            ],
+            "q25_median_q75_ns": [
+              525244.0,
+              525910.0,
+              539032.5
+            ],
+            "ratio_of_medians": 2.8690604026845636,
+            "mode_slower": 7
+          },
+          "backward_ns": {
+            "delta_ns": [
+              340,
+              -739,
+              -110,
+              200,
+              -298,
+              -1131,
+              193
+            ],
+            "q25_median_q75_ns": [
+              -518.5,
+              -110.0,
+              196.5
+            ],
+            "ratio_of_medians": 1.0019951695894151,
+            "mode_slower": 3
+          },
+          "total_ns": {
+            "delta_ns": [
+              534770,
+              524879,
+              504745,
+              525070,
+              561045,
+              524779,
+              543828
+            ],
+            "q25_median_q75_ns": [
+              524829.0,
+              525070.0,
+              539299.0
+            ],
+            "ratio_of_medians": 2.7411889225574795,
+            "mode_slower": 7
+          }
+        }
+      },
+      {
+        "name": "cora/bit1",
+        "execution": "id",
+        "priority": "id",
+        "baseline": "original_only",
+        "mode": "tagged",
+        "baseline_bytes": [
+          319492,
+          471140
+        ],
+        "mode_bytes": [
+          325620,
+          477268
+        ],
+        "paired": {
+          "forward_ns": {
+            "delta_ns": [
+              492844,
+              502947,
+              488820,
+              498384,
+              533017,
+              512931,
+              522255
+            ],
+            "q25_median_q75_ns": [
+              495614.0,
+              502947.0,
+              517593.0
+            ],
+            "ratio_of_medians": 2.6433271716632603,
+            "mode_slower": 7
+          },
+          "backward_ns": {
+            "delta_ns": [
+              51,
+              313,
+              94,
+              -2,
+              625,
+              -812,
+              -805
+            ],
+            "q25_median_q75_ns": [
+              -403.5,
+              51.0,
+              203.5
+            ],
+            "ratio_of_medians": 1.0015219102597743,
+            "mode_slower": 4
+          },
+          "total_ns": {
+            "delta_ns": [
+              492895,
+              503260,
+              488914,
+              498382,
+              533642,
+              512119,
+              521450
+            ],
+            "q25_median_q75_ns": [
+              495638.5,
+              503260.0,
+              516784.5
+            ],
+            "ratio_of_medians": 2.5410908868613697,
+            "mode_slower": 7
+          }
+        }
+      },
+      {
+        "name": "cora/bit1",
+        "execution": "id",
+        "priority": "id",
+        "baseline": "physical",
+        "mode": "tagged",
+        "baseline_bytes": [
+          319492,
+          471140
+        ],
+        "mode_bytes": [
+          325620,
+          477268
+        ],
+        "paired": {
+          "forward_ns": {
+            "delta_ns": [
+              512456,
+              500193,
+              469463,
+              503512,
+              511592,
+              506394,
+              505979
+            ],
+            "q25_median_q75_ns": [
+              501852.5,
+              505979.0,
+              508993.0
+            ],
+            "ratio_of_medians": 2.60298745665592,
+            "mode_slower": 7
+          },
+          "backward_ns": {
+            "delta_ns": [
+              316,
+              28,
+              -236,
+              195,
+              478,
+              -44,
+              -149
+            ],
+            "q25_median_q75_ns": [
+              -96.5,
+              28.0,
+              255.5
+            ],
+            "ratio_of_medians": 0.9993715961457897,
+            "mode_slower": 4
+          },
+          "total_ns": {
+            "delta_ns": [
+              512772,
+              500221,
+              469227,
+              503707,
+              512070,
+              506350,
+              505830
+            ],
+            "q25_median_q75_ns": [
+              501964.0,
+              505830.0,
+              509210.0
+            ],
+            "ratio_of_medians": 2.510625575671554,
+            "mode_slower": 7
+          }
+        }
+      },
+      {
+        "name": "cora/bit1",
+        "execution": "rcm",
+        "priority": "minimax",
+        "baseline": "sync",
+        "mode": "tagged",
+        "baseline_bytes": [
+          302196,
+          453844
+        ],
+        "mode_bytes": [
+          318564,
+          470212
+        ],
+        "paired": {
+          "forward_ns": {
+            "delta_ns": [
+              492524,
+              525339,
+              532908,
+              483542,
+              492771,
+              536439,
+              489597
+            ],
+            "q25_median_q75_ns": [
+              491060.5,
+              492771.0,
+              529123.5
+            ],
+            "ratio_of_medians": 2.6059900325857774,
+            "mode_slower": 7
+          },
+          "backward_ns": {
+            "delta_ns": [
+              28,
+              3233,
+              -914,
+              185,
+              1034,
+              -1074,
+              535
+            ],
+            "q25_median_q75_ns": [
+              -443.0,
+              185.0,
+              784.5
+            ],
+            "ratio_of_medians": 1.008824664938503,
+            "mode_slower": 5
+          },
+          "total_ns": {
+            "delta_ns": [
+              492552,
+              528572,
+              531994,
+              483727,
+              493805,
+              535365,
+              490132
+            ],
+            "q25_median_q75_ns": [
+              491342.0,
+              493805.0,
+              530283.0
+            ],
+            "ratio_of_medians": 2.518250732385008,
+            "mode_slower": 7
+          }
+        }
+      },
+      {
+        "name": "cora/bit1",
+        "execution": "rcm",
+        "priority": "minimax",
+        "baseline": "original_only",
+        "mode": "tagged",
+        "baseline_bytes": [
+          312212,
+          463860
+        ],
+        "mode_bytes": [
+          318564,
+          470212
+        ],
+        "paired": {
+          "forward_ns": {
+            "delta_ns": [
+              473413,
+              491801,
+              485472,
+              471807,
+              481613,
+              495932,
+              478112
+            ],
+            "q25_median_q75_ns": [
+              475762.5,
+              481613.0,
+              488636.5
+            ],
+            "ratio_of_medians": 2.419198135170483,
+            "mode_slower": 7
+          },
+          "backward_ns": {
+            "delta_ns": [
+              1,
+              3249,
+              -918,
+              -802,
+              -1,
+              -169,
+              606
+            ],
+            "q25_median_q75_ns": [
+              -485.5,
+              -1.0,
+              303.5
+            ],
+            "ratio_of_medians": 0.9579950767296915,
+            "mode_slower": 3
+          },
+          "total_ns": {
+            "delta_ns": [
+              473414,
+              495050,
+              484554,
+              471005,
+              481612,
+              495763,
+              478718
+            ],
+            "q25_median_q75_ns": [
+              476066.0,
+              481612.0,
+              489802.0
+            ],
+            "ratio_of_medians": 2.3402789862190914,
+            "mode_slower": 7
+          }
+        }
+      },
+      {
+        "name": "cora/bit1",
+        "execution": "rcm",
+        "priority": "minimax",
+        "baseline": "physical",
+        "mode": "tagged",
+        "baseline_bytes": [
+          312072,
+          463720
+        ],
+        "mode_bytes": [
+          318564,
+          470212
+        ],
+        "paired": {
+          "forward_ns": {
+            "delta_ns": [
+              493724,
+              503799,
+              460834,
+              472193,
+              468225,
+              500769,
+              474382
+            ],
+            "q25_median_q75_ns": [
+              470209.0,
+              474382.0,
+              497246.5
+            ],
+            "ratio_of_medians": 2.416496329606655,
+            "mode_slower": 7
+          },
+          "backward_ns": {
+            "delta_ns": [
+              35,
+              1,
+              43,
+              -18,
+              1032,
+              -1852,
+              -518
+            ],
+            "q25_median_q75_ns": [
+              -268.0,
+              1.0,
+              39.0
+            ],
+            "ratio_of_medians": 0.9990168769457644,
+            "mode_slower": 4
+          },
+          "total_ns": {
+            "delta_ns": [
+              493759,
+              503800,
+              460877,
+              472175,
+              469257,
+              498917,
+              473864
+            ],
+            "q25_median_q75_ns": [
+              470716.0,
+              473864.0,
+              496338.0
+            ],
+            "ratio_of_medians": 2.3444376339067308,
+            "mode_slower": 7
+          }
+        }
+      },
+      {
+        "name": "cora/trained64",
+        "execution": "id",
+        "priority": "id",
+        "baseline": "sync",
+        "mode": "tagged",
+        "baseline_bytes": [
+          2154468,
+          3540964
+        ],
+        "mode_bytes": [
+          1760196,
+          3146692
+        ],
+        "paired": {
+          "forward_ns": {
+            "delta_ns": [
+              1221276,
+              1245505,
+              1293929,
+              1177868,
+              1221308,
+              1345965,
+              1227695
+            ],
+            "q25_median_q75_ns": [
+              1221292.0,
+              1227695.0,
+              1269717.0
+            ],
+            "ratio_of_medians": 1.3718323360793194,
+            "mode_slower": 7
+          },
+          "backward_ns": {
+            "delta_ns": [
+              -6305,
+              -8188,
+              -22966,
+              5906,
+              -10071,
+              -17515,
+              5935
+            ],
+            "q25_median_q75_ns": [
+              -13793.0,
+              -8188.0,
+              -199.5
+            ],
+            "ratio_of_medians": 0.9695847433387691,
+            "mode_slower": 2
+          },
+          "total_ns": {
+            "delta_ns": [
+              1214971,
+              1237317,
+              1270963,
+              1183774,
+              1211237,
+              1328450,
+              1233630
+            ],
+            "q25_median_q75_ns": [
+              1213104.0,
+              1233630.0,
+              1254140.0
+            ],
+            "ratio_of_medians": 1.340162142403449,
+            "mode_slower": 7
+          }
+        }
+      },
+      {
+        "name": "cora/trained64",
+        "execution": "id",
+        "priority": "id",
+        "baseline": "original_only",
+        "mode": "tagged",
+        "baseline_bytes": [
+          1792372,
+          3178868
+        ],
+        "mode_bytes": [
+          1760196,
+          3146692
+        ],
+        "paired": {
+          "forward_ns": {
+            "delta_ns": [
+              954829,
+              990568,
+              1054994,
+              965256,
+              930807,
+              1098654,
+              922621
+            ],
+            "q25_median_q75_ns": [
+              942818.0,
+              965256.0,
+              1022781.0
+            ],
+            "ratio_of_medians": 1.2743639197067145,
+            "mode_slower": 7
+          },
+          "backward_ns": {
+            "delta_ns": [
+              -396,
+              -722,
+              -4015,
+              10264,
+              1313,
+              3743,
+              13004
+            ],
+            "q25_median_q75_ns": [
+              -559.0,
+              1313.0,
+              7003.5
+            ],
+            "ratio_of_medians": 0.9972415479424317,
+            "mode_slower": 4
+          },
+          "total_ns": {
+            "delta_ns": [
+              954433,
+              989846,
+              1050979,
+              975520,
+              932120,
+              1102397,
+              935625
+            ],
+            "q25_median_q75_ns": [
+              945029.0,
+              975520.0,
+              1020412.5
+            ],
+            "ratio_of_medians": 1.2557551425247873,
+            "mode_slower": 7
+          }
+        }
+      },
+      {
+        "name": "cora/trained64",
+        "execution": "id",
+        "priority": "id",
+        "baseline": "physical",
+        "mode": "tagged",
+        "baseline_bytes": [
+          1792372,
+          3178868
+        ],
+        "mode_bytes": [
+          1760196,
+          3146692
+        ],
+        "paired": {
+          "forward_ns": {
+            "delta_ns": [
+              995737,
+              1005842,
+              1044225,
+              985002,
+              952954,
+              1024345,
+              957948
+            ],
+            "q25_median_q75_ns": [
+              971475.0,
+              995737.0,
+              1015093.5
+            ],
+            "ratio_of_medians": 1.2733542798072954,
+            "mode_slower": 7
+          },
+          "backward_ns": {
+            "delta_ns": [
+              -2825,
+              -12105,
+              -4164,
+              1502,
+              -13158,
+              1624,
+              12523
+            ],
+            "q25_median_q75_ns": [
+              -8134.5,
+              -2825.0,
+              1563.0
+            ],
+            "ratio_of_medians": 0.9902837848091661,
+            "mode_slower": 3
+          },
+          "total_ns": {
+            "delta_ns": [
+              992912,
+              993737,
+              1040061,
+              986504,
+              939796,
+              1025969,
+              970471
+            ],
+            "q25_median_q75_ns": [
+              978487.5,
+              992912.0,
+              1009853.0
+            ],
+            "ratio_of_medians": 1.2549588749558138,
+            "mode_slower": 7
+          }
+        }
+      },
+      {
+        "name": "cora/trained64",
+        "execution": "rcm",
+        "priority": "minimax",
+        "baseline": "sync",
+        "mode": "tagged",
+        "baseline_bytes": [
+          2154468,
+          3540964
+        ],
+        "mode_bytes": [
+          1695684,
+          3082180
+        ],
+        "paired": {
+          "forward_ns": {
+            "delta_ns": [
+              966603,
+              1037642,
+              974165,
+              935288,
+              993483,
+              984855,
+              987457
+            ],
+            "q25_median_q75_ns": [
+              970384.0,
+              984855.0,
+              990470.0
+            ],
+            "ratio_of_medians": 1.2661319931271664,
+            "mode_slower": 7
+          },
+          "backward_ns": {
+            "delta_ns": [
+              -21692,
+              5814,
+              4321,
+              3287,
+              -9504,
+              -9411,
+              -5077
+            ],
+            "q25_median_q75_ns": [
+              -9457.5,
+              -5077.0,
+              3804.0
+            ],
+            "ratio_of_medians": 0.9729489159744636,
+            "mode_slower": 3
+          },
+          "total_ns": {
+            "delta_ns": [
+              944911,
+              1043456,
+              978486,
+              938575,
+              983979,
+              975444,
+              982380
+            ],
+            "q25_median_q75_ns": [
+              960177.5,
+              978486.0,
+              983179.5
+            ],
+            "ratio_of_medians": 1.2465917401061632,
+            "mode_slower": 7
+          }
+        }
+      },
+      {
+        "name": "cora/trained64",
+        "execution": "rcm",
+        "priority": "minimax",
+        "baseline": "original_only",
+        "mode": "tagged",
+        "baseline_bytes": [
+          1725812,
+          3112308
+        ],
+        "mode_bytes": [
+          1695684,
+          3082180
+        ],
+        "paired": {
+          "forward_ns": {
+            "delta_ns": [
+              600563,
+              876010,
+              797914,
+              767647,
+              656705,
+              824170,
+              804351
+            ],
+            "q25_median_q75_ns": [
+              712176.0,
+              797914.0,
+              814260.5
+            ],
+            "ratio_of_medians": 1.2099592441950477,
+            "mode_slower": 7
+          },
+          "backward_ns": {
+            "delta_ns": [
+              -18986,
+              483,
+              10896,
+              10892,
+              -3123,
+              -3175,
+              -16609
+            ],
+            "q25_median_q75_ns": [
+              -9892.0,
+              -3123.0,
+              5687.5
+            ],
+            "ratio_of_medians": 0.9879426564131776,
+            "mode_slower": 3
+          },
+          "total_ns": {
+            "delta_ns": [
+              581577,
+              876493,
+              808810,
+              778539,
+              653582,
+              820995,
+              787742
+            ],
+            "q25_median_q75_ns": [
+              716060.5,
+              787742.0,
+              814902.5
+            ],
+            "ratio_of_medians": 1.1965822364061778,
+            "mode_slower": 7
+          }
+        }
+      },
+      {
+        "name": "cora/trained64",
+        "execution": "rcm",
+        "priority": "minimax",
+        "baseline": "physical",
+        "mode": "tagged",
+        "baseline_bytes": [
+          1725556,
+          3112052
+        ],
+        "mode_bytes": [
+          1695684,
+          3082180
+        ],
+        "paired": {
+          "forward_ns": {
+            "delta_ns": [
+              726097,
+              323145,
+              801019,
+              788044,
+              656146,
+              722714,
+              826378
+            ],
+            "q25_median_q75_ns": [
+              689430.0,
+              726097.0,
+              794531.5
+            ],
+            "ratio_of_medians": 1.195002857153034,
+            "mode_slower": 7
+          },
+          "backward_ns": {
+            "delta_ns": [
+              -3666,
+              6585,
+              9931,
+              -1359,
+              -3018,
+              -13104,
+              -15574
+            ],
+            "q25_median_q75_ns": [
+              -8385.0,
+              -3018.0,
+              2613.0
+            ],
+            "ratio_of_medians": 0.9817759143177384,
+            "mode_slower": 2
+          },
+          "total_ns": {
+            "delta_ns": [
+              722431,
+              329730,
+              810950,
+              786685,
+              653128,
+              709610,
+              810804
+            ],
+            "q25_median_q75_ns": [
+              681369.0,
+              722431.0,
+              798744.5
+            ],
+            "ratio_of_medians": 1.182285931392436,
+            "mode_slower": 7
+          }
+        }
+      },
+      {
+        "name": "citeseer/bit1",
+        "execution": "id",
+        "priority": "id",
+        "baseline": "sync",
+        "mode": "tagged",
+        "baseline_bytes": [
+          314500,
+          473476
+        ],
+        "mode_bytes": [
+          328468,
+          487444
+        ],
+        "paired": {
+          "forward_ns": {
+            "delta_ns": [
+              382368,
+              384995,
+              370549,
+              356079,
+              391033,
+              394380,
+              356904
+            ],
+            "q25_median_q75_ns": [
+              363726.5,
+              382368.0,
+              388014.0
+            ],
+            "ratio_of_medians": 2.407283807859341,
+            "mode_slower": 7
+          },
+          "backward_ns": {
+            "delta_ns": [
+              -10879,
+              -146,
+              -1227,
+              381,
+              -1708,
+              396,
+              -38
+            ],
+            "q25_median_q75_ns": [
+              -1467.5,
+              -146.0,
+              171.5
+            ],
+            "ratio_of_medians": 0.9953110754135371,
+            "mode_slower": 2
+          },
+          "total_ns": {
+            "delta_ns": [
+              371489,
+              384849,
+              369322,
+              356460,
+              389325,
+              394776,
+              356866
+            ],
+            "q25_median_q75_ns": [
+              363094.0,
+              371489.0,
+              387087.0
+            ],
+            "ratio_of_medians": 2.280981891625956,
+            "mode_slower": 7
+          }
+        }
+      },
+      {
+        "name": "citeseer/bit1",
+        "execution": "id",
+        "priority": "id",
+        "baseline": "original_only",
+        "mode": "tagged",
+        "baseline_bytes": [
+          325204,
+          484180
+        ],
+        "mode_bytes": [
+          328468,
+          487444
+        ],
+        "paired": {
+          "forward_ns": {
+            "delta_ns": [
+              371053,
+              381336,
+              341265,
+              332440,
+              364739,
+              369609,
+              347164
+            ],
+            "q25_median_q75_ns": [
+              344214.5,
+              364739.0,
+              370331.0
+            ],
+            "ratio_of_medians": 2.310818726136758,
+            "mode_slower": 7
+          },
+          "backward_ns": {
+            "delta_ns": [
+              353,
+              -67,
+              -195,
+              -2,
+              -1319,
+              -46,
+              -1362
+            ],
+            "q25_median_q75_ns": [
+              -757.0,
+              -67.0,
+              -24.0
+            ],
+            "ratio_of_medians": 0.9915657439446367,
+            "mode_slower": 1
+          },
+          "total_ns": {
+            "delta_ns": [
+              371406,
+              381269,
+              341070,
+              332438,
+              363420,
+              369563,
+              345802
+            ],
+            "q25_median_q75_ns": [
+              343436.0,
+              363420.0,
+              370484.5
+            ],
+            "ratio_of_medians": 2.205705605448536,
+            "mode_slower": 7
+          }
+        }
+      },
+      {
+        "name": "citeseer/bit1",
+        "execution": "id",
+        "priority": "id",
+        "baseline": "physical",
+        "mode": "tagged",
+        "baseline_bytes": [
+          325204,
+          484180
+        ],
+        "mode_bytes": [
+          328468,
+          487444
+        ],
+        "paired": {
+          "forward_ns": {
+            "delta_ns": [
+              376125,
+              378274,
+              345424,
+              321836,
+              346460,
+              358666,
+              350229
+            ],
+            "q25_median_q75_ns": [
+              345942.0,
+              350229.0,
+              367395.5
+            ],
+            "ratio_of_medians": 2.2567929745018485,
+            "mode_slower": 7
+          },
+          "backward_ns": {
+            "delta_ns": [
+              397,
+              -347,
+              -338,
+              188,
+              -1779,
+              62,
+              -108
+            ],
+            "q25_median_q75_ns": [
+              -342.5,
+              -108.0,
+              125.0
+            ],
+            "ratio_of_medians": 0.9892125134843581,
+            "mode_slower": 3
+          },
+          "total_ns": {
+            "delta_ns": [
+              376522,
+              377927,
+              345086,
+              322024,
+              344681,
+              358728,
+              350121
+            ],
+            "q25_median_q75_ns": [
+              344883.5,
+              350121.0,
+              367625.0
+            ],
+            "ratio_of_medians": 2.1564470643531393,
+            "mode_slower": 7
+          }
+        }
+      },
+      {
+        "name": "citeseer/bit1",
+        "execution": "rcm",
+        "priority": "minimax",
+        "baseline": "sync",
+        "mode": "tagged",
+        "baseline_bytes": [
+          314500,
+          473476
+        ],
+        "mode_bytes": [
+          317188,
+          476164
+        ],
+        "paired": {
+          "forward_ns": {
+            "delta_ns": [
+              365157,
+              372014,
+              368160,
+              364890,
+              362189,
+              396288,
+              350362
+            ],
+            "q25_median_q75_ns": [
+              363539.5,
+              365157.0,
+              370087.0
+            ],
+            "ratio_of_medians": 2.404585056255409,
+            "mode_slower": 7
+          },
+          "backward_ns": {
+            "delta_ns": [
+              5772,
+              49,
+              -410,
+              -1255,
+              353,
+              1795,
+              23
+            ],
+            "q25_median_q75_ns": [
+              -193.5,
+              49.0,
+              1074.0
+            ],
+            "ratio_of_medians": 1.001875109017966,
+            "mode_slower": 5
+          },
+          "total_ns": {
+            "delta_ns": [
+              370929,
+              372063,
+              367750,
+              363635,
+              362542,
+              398083,
+              350385
+            ],
+            "q25_median_q75_ns": [
+              363088.5,
+              367750.0,
+              371496.0
+            ],
+            "ratio_of_medians": 2.296414106071209,
+            "mode_slower": 7
+          }
+        }
+      },
+      {
+        "name": "citeseer/bit1",
+        "execution": "rcm",
+        "priority": "minimax",
+        "baseline": "original_only",
+        "mode": "tagged",
+        "baseline_bytes": [
+          306508,
+          465484
+        ],
+        "mode_bytes": [
+          317188,
+          476164
+        ],
+        "paired": {
+          "forward_ns": {
+            "delta_ns": [
+              329698,
+              338168,
+              329750,
+              333099,
+              328563,
+              361400,
+              323044
+            ],
+            "q25_median_q75_ns": [
+              329130.5,
+              329750.0,
+              335633.5
+            ],
+            "ratio_of_medians": 2.126827409526855,
+            "mode_slower": 7
+          },
+          "backward_ns": {
+            "delta_ns": [
+              4564,
+              88,
+              60,
+              -196,
+              431,
+              1419,
+              -33
+            ],
+            "q25_median_q75_ns": [
+              13.5,
+              88.0,
+              925.0
+            ],
+            "ratio_of_medians": 1.0015257192676548,
+            "mode_slower": 5
+          },
+          "total_ns": {
+            "delta_ns": [
+              334262,
+              338256,
+              329810,
+              332903,
+              328994,
+              362819,
+              323011
+            ],
+            "q25_median_q75_ns": [
+              329402.0,
+              332903.0,
+              336259.0
+            ],
+            "ratio_of_medians": 2.0510236936305613,
+            "mode_slower": 7
+          }
+        }
+      },
+      {
+        "name": "citeseer/bit1",
+        "execution": "rcm",
+        "priority": "minimax",
+        "baseline": "physical",
+        "mode": "tagged",
+        "baseline_bytes": [
+          306436,
+          465412
+        ],
+        "mode_bytes": [
+          317188,
+          476164
+        ],
+        "paired": {
+          "forward_ns": {
+            "delta_ns": [
+              324781,
+              346650,
+              227725,
+              328846,
+              333614,
+              356324,
+              327309
+            ],
+            "q25_median_q75_ns": [
+              326045.0,
+              328846.0,
+              340132.0
+            ],
+            "ratio_of_medians": 2.1460738574140636,
+            "mode_slower": 7
+          },
+          "backward_ns": {
+            "delta_ns": [
+              5328,
+              -297,
+              -373,
+              -51,
+              -80,
+              1371,
+              -156
+            ],
+            "q25_median_q75_ns": [
+              -226.5,
+              -80.0,
+              660.0
+            ],
+            "ratio_of_medians": 0.9860515021459227,
+            "mode_slower": 2
+          },
+          "total_ns": {
+            "delta_ns": [
+              330109,
+              346353,
+              227352,
+              328795,
+              333534,
+              357695,
+              327153
+            ],
+            "q25_median_q75_ns": [
+              327974.0,
+              330109.0,
+              339943.5
+            ],
+            "ratio_of_medians": 2.065353659932103,
+            "mode_slower": 7
+          }
+        }
+      },
+      {
+        "name": "cornell/bit1",
+        "execution": "id",
+        "priority": "id",
+        "baseline": "sync",
+        "mode": "tagged",
+        "baseline_bytes": [
+          15396,
+          22716
+        ],
+        "mode_bytes": [
+          17008,
+          24328
+        ],
+        "paired": {
+          "forward_ns": {
+            "delta_ns": [
+              14133,
+              8671,
+              6260,
+              5535,
+              5362,
+              6078,
+              4971
+            ],
+            "q25_median_q75_ns": [
+              5448.5,
+              6078.0,
+              7465.5
+            ],
+            "ratio_of_medians": 1.8610765401369012,
+            "mode_slower": 7
+          },
+          "backward_ns": {
+            "delta_ns": [
+              52,
+              -1,
+              15,
+              1,
+              3,
+              -9,
+              -17
+            ],
+            "q25_median_q75_ns": [
+              -5.0,
+              1.0,
+              9.0
+            ],
+            "ratio_of_medians": 0.9981042654028436,
+            "mode_slower": 4
+          },
+          "total_ns": {
+            "delta_ns": [
+              14185,
+              8670,
+              6275,
+              5536,
+              5365,
+              6069,
+              4954
+            ],
+            "q25_median_q75_ns": [
+              5450.5,
+              6069.0,
+              7472.5
+            ],
+            "ratio_of_medians": 1.7401069518716576,
+            "mode_slower": 7
+          }
+        }
+      },
+      {
+        "name": "cornell/bit1",
+        "execution": "id",
+        "priority": "id",
+        "baseline": "original_only",
+        "mode": "tagged",
+        "baseline_bytes": [
+          16496,
+          23816
+        ],
+        "mode_bytes": [
+          17008,
+          24328
+        ],
+        "paired": {
+          "forward_ns": {
+            "delta_ns": [
+              13947,
+              9045,
+              6162,
+              5018,
+              4738,
+              5238,
+              4214
+            ],
+            "q25_median_q75_ns": [
+              4878.0,
+              5238.0,
+              7603.5
+            ],
+            "ratio_of_medians": 1.722534197264219,
+            "mode_slower": 7
+          },
+          "backward_ns": {
+            "delta_ns": [
+              81,
+              -6,
+              17,
+              -8,
+              -1,
+              -7,
+              -7
+            ],
+            "q25_median_q75_ns": [
+              -7.0,
+              -6.0,
+              8.0
+            ],
+            "ratio_of_medians": 0.9962157048249763,
+            "mode_slower": 2
+          },
+          "total_ns": {
+            "delta_ns": [
+              14028,
+              9039,
+              6179,
+              5010,
+              4737,
+              5231,
+              4207
+            ],
+            "q25_median_q75_ns": [
+              4873.5,
+              5231.0,
+              7609.0
+            ],
+            "ratio_of_medians": 1.6257806645016237,
+            "mode_slower": 7
+          }
+        }
+      },
+      {
+        "name": "cornell/bit1",
+        "execution": "id",
+        "priority": "id",
+        "baseline": "physical",
+        "mode": "tagged",
+        "baseline_bytes": [
+          16496,
+          23816
+        ],
+        "mode_bytes": [
+          17008,
+          24328
+        ],
+        "paired": {
+          "forward_ns": {
+            "delta_ns": [
+              16902,
+              9912,
+              5966,
+              5128,
+              4604,
+              5077,
+              4418
+            ],
+            "q25_median_q75_ns": [
+              4840.5,
+              5128.0,
+              7939.0
+            ],
+            "ratio_of_medians": 1.6997726626882637,
+            "mode_slower": 7
+          },
+          "backward_ns": {
+            "delta_ns": [
+              83,
+              4,
+              22,
+              -4,
+              4,
+              -5,
+              31
+            ],
+            "q25_median_q75_ns": [
+              0.0,
+              4.0,
+              26.5
+            ],
+            "ratio_of_medians": 1.0009505703422052,
+            "mode_slower": 5
+          },
+          "total_ns": {
+            "delta_ns": [
+              16985,
+              9916,
+              5988,
+              5124,
+              4608,
+              5072,
+              4449
+            ],
+            "q25_median_q75_ns": [
+              4840.0,
+              5124.0,
+              7952.0
+            ],
+            "ratio_of_medians": 1.6087010258311705,
+            "mode_slower": 7
+          }
+        }
+      },
+      {
+        "name": "cornell/bit1",
+        "execution": "rcm",
+        "priority": "minimax",
+        "baseline": "sync",
+        "mode": "tagged",
+        "baseline_bytes": [
+          15396,
+          22716
+        ],
+        "mode_bytes": [
+          17068,
+          24388
+        ],
+        "paired": {
+          "forward_ns": {
+            "delta_ns": [
+              9355,
+              5264,
+              5345,
+              4967,
+              4199,
+              4148,
+              6194
+            ],
+            "q25_median_q75_ns": [
+              4583.0,
+              5264.0,
+              5769.5
+            ],
+            "ratio_of_medians": 1.88457549266558,
+            "mode_slower": 7
+          },
+          "backward_ns": {
+            "delta_ns": [
+              -121,
+              135,
+              10,
+              0,
+              1,
+              -6,
+              56
+            ],
+            "q25_median_q75_ns": [
+              -3.0,
+              1.0,
+              33.0
+            ],
+            "ratio_of_medians": 1.000952380952381,
+            "mode_slower": 4
+          },
+          "total_ns": {
+            "delta_ns": [
+              9234,
+              5399,
+              5355,
+              4967,
+              4200,
+              4142,
+              6250
+            ],
+            "q25_median_q75_ns": [
+              4583.5,
+              5355.0,
+              5824.5
+            ],
+            "ratio_of_medians": 1.7727913835107065,
+            "mode_slower": 7
+          }
+        }
+      },
+      {
+        "name": "cornell/bit1",
+        "execution": "rcm",
+        "priority": "minimax",
+        "baseline": "original_only",
+        "mode": "tagged",
+        "baseline_bytes": [
+          17436,
+          24756
+        ],
+        "mode_bytes": [
+          17068,
+          24388
+        ],
+        "paired": {
+          "forward_ns": {
+            "delta_ns": [
+              11019,
+              6582,
+              5194,
+              4304,
+              3499,
+              3555,
+              5145
+            ],
+            "q25_median_q75_ns": [
+              3929.5,
+              5145.0,
+              5888.0
+            ],
+            "ratio_of_medians": 1.679297597042514,
+            "mode_slower": 7
+          },
+          "backward_ns": {
+            "delta_ns": [
+              -3,
+              6,
+              -1,
+              -6,
+              1,
+              -4,
+              62
+            ],
+            "q25_median_q75_ns": [
+              -3.5,
+              -1.0,
+              3.5
+            ],
+            "ratio_of_medians": 0.9990494296577946,
+            "mode_slower": 3
+          },
+          "total_ns": {
+            "delta_ns": [
+              11016,
+              6588,
+              5193,
+              4298,
+              3500,
+              3551,
+              5207
+            ],
+            "q25_median_q75_ns": [
+              3924.5,
+              5193.0,
+              5897.5
+            ],
+            "ratio_of_medians": 1.6041304095602738,
+            "mode_slower": 7
+          }
+        }
+      },
+      {
+        "name": "cornell/bit1",
+        "execution": "rcm",
+        "priority": "minimax",
+        "baseline": "physical",
+        "mode": "tagged",
+        "baseline_bytes": [
+          17436,
+          24756
+        ],
+        "mode_bytes": [
+          17068,
+          24388
+        ],
+        "paired": {
+          "forward_ns": {
+            "delta_ns": [
+              13813,
+              7635,
+              4954,
+              4509,
+              3420,
+              3562,
+              4890
+            ],
+            "q25_median_q75_ns": [
+              4035.5,
+              4890.0,
+              6294.5
+            ],
+            "ratio_of_medians": 1.6643548809212247,
+            "mode_slower": 7
+          },
+          "backward_ns": {
+            "delta_ns": [
+              -4,
+              -2,
+              -1,
+              -3,
+              -3,
+              -6,
+              54
+            ],
+            "q25_median_q75_ns": [
+              -3.5,
+              -3.0,
+              -1.5
+            ],
+            "ratio_of_medians": 0.9971537001897534,
+            "mode_slower": 1
+          },
+          "total_ns": {
+            "delta_ns": [
+              13809,
+              7633,
+              4953,
+              4506,
+              3417,
+              3556,
+              4944
+            ],
+            "q25_median_q75_ns": [
+              4031.0,
+              4944.0,
+              6293.0
+            ],
+            "ratio_of_medians": 1.5661531490711373,
+            "mode_slower": 7
+          }
+        }
+      },
+      {
+        "name": "texas/bit1",
+        "execution": "id",
+        "priority": "id",
+        "baseline": "sync",
+        "mode": "tagged",
+        "baseline_bytes": [
+          15412,
+          22732
+        ],
+        "mode_bytes": [
+          17040,
+          24360
+        ],
+        "paired": {
+          "forward_ns": {
+            "delta_ns": [
+              10076,
+              6759,
+              6776,
+              6331,
+              6019,
+              8012,
+              6009
+            ],
+            "q25_median_q75_ns": [
+              6175.0,
+              6759.0,
+              7394.0
+            ],
+            "ratio_of_medians": 2.022202617262167,
+            "mode_slower": 7
+          },
+          "backward_ns": {
+            "delta_ns": [
+              -54,
+              -5,
+              -2,
+              -8,
+              -8,
+              -14,
+              -2
+            ],
+            "q25_median_q75_ns": [
+              -11.0,
+              -8.0,
+              -3.5
+            ],
+            "ratio_of_medians": 0.9941077441077442,
+            "mode_slower": 0
+          },
+          "total_ns": {
+            "delta_ns": [
+              10022,
+              6754,
+              6774,
+              6323,
+              6011,
+              7998,
+              6007
+            ],
+            "q25_median_q75_ns": [
+              6167.0,
+              6754.0,
+              7386.0
+            ],
+            "ratio_of_medians": 1.8713516221971689,
+            "mode_slower": 7
+          }
+        }
+      },
+      {
+        "name": "texas/bit1",
+        "execution": "id",
+        "priority": "id",
+        "baseline": "original_only",
+        "mode": "tagged",
+        "baseline_bytes": [
+          16588,
+          23908
+        ],
+        "mode_bytes": [
+          17040,
+          24360
+        ],
+        "paired": {
+          "forward_ns": {
+            "delta_ns": [
+              12535,
+              8183,
+              6416,
+              5535,
+              5619,
+              7114,
+              5129
+            ],
+            "q25_median_q75_ns": [
+              5577.0,
+              6416.0,
+              7648.5
+            ],
+            "ratio_of_medians": 1.8744718549816002,
+            "mode_slower": 7
+          },
+          "backward_ns": {
+            "delta_ns": [
+              -42,
+              -3,
+              5,
+              -4,
+              -8,
+              -8,
+              -9
+            ],
+            "q25_median_q75_ns": [
+              -8.5,
+              -8.0,
+              -3.5
+            ],
+            "ratio_of_medians": 0.9957841483979764,
+            "mode_slower": 1
+          },
+          "total_ns": {
+            "delta_ns": [
+              12493,
+              8180,
+              6421,
+              5531,
+              5611,
+              7106,
+              5120
+            ],
+            "q25_median_q75_ns": [
+              5571.0,
+              6421.0,
+              7643.0
+            ],
+            "ratio_of_medians": 1.7538154496360647,
+            "mode_slower": 7
+          }
+        }
+      },
+      {
+        "name": "texas/bit1",
+        "execution": "id",
+        "priority": "id",
+        "baseline": "physical",
+        "mode": "tagged",
+        "baseline_bytes": [
+          16588,
+          23908
+        ],
+        "mode_bytes": [
+          17040,
+          24360
+        ],
+        "paired": {
+          "forward_ns": {
+            "delta_ns": [
+              14682,
+              8920,
+              6180,
+              5764,
+              5051,
+              7107,
+              5290
+            ],
+            "q25_median_q75_ns": [
+              5527.0,
+              6180.0,
+              8013.5
+            ],
+            "ratio_of_medians": 1.8891483516483516,
+            "mode_slower": 7
+          },
+          "backward_ns": {
+            "delta_ns": [
+              2,
+              -3,
+              -5,
+              -6,
+              -12,
+              -6,
+              1
+            ],
+            "q25_median_q75_ns": [
+              -6.0,
+              -5.0,
+              -1.0
+            ],
+            "ratio_of_medians": 0.9974662162162162,
+            "mode_slower": 2
+          },
+          "total_ns": {
+            "delta_ns": [
+              14684,
+              8917,
+              6175,
+              5758,
+              5039,
+              7101,
+              5291
+            ],
+            "q25_median_q75_ns": [
+              5524.5,
+              6175.0,
+              8009.0
+            ],
+            "ratio_of_medians": 1.7650047258979207,
+            "mode_slower": 7
+          }
+        }
+      },
+      {
+        "name": "texas/bit1",
+        "execution": "rcm",
+        "priority": "minimax",
+        "baseline": "sync",
+        "mode": "tagged",
+        "baseline_bytes": [
+          15412,
+          22732
+        ],
+        "mode_bytes": [
+          17320,
+          24640
+        ],
+        "paired": {
+          "forward_ns": {
+            "delta_ns": [
+              10110,
+              5482,
+              5437,
+              4534,
+              4521,
+              7730,
+              5089
+            ],
+            "q25_median_q75_ns": [
+              4811.5,
+              5437.0,
+              6606.0
+            ],
+            "ratio_of_medians": 1.8488472622478387,
+            "mode_slower": 7
+          },
+          "backward_ns": {
+            "delta_ns": [
+              9,
+              -6,
+              -20,
+              -58,
+              -33,
+              -106,
+              -2
+            ],
+            "q25_median_q75_ns": [
+              -45.5,
+              -20.0,
+              -4.0
+            ],
+            "ratio_of_medians": 0.9933649289099526,
+            "mode_slower": 1
+          },
+          "total_ns": {
+            "delta_ns": [
+              10119,
+              5476,
+              5417,
+              4476,
+              4488,
+              7624,
+              5087
+            ],
+            "q25_median_q75_ns": [
+              4787.5,
+              5417.0,
+              6550.0
+            ],
+            "ratio_of_medians": 1.7358537806710066,
+            "mode_slower": 7
+          }
+        }
+      },
+      {
+        "name": "texas/bit1",
+        "execution": "rcm",
+        "priority": "minimax",
+        "baseline": "original_only",
+        "mode": "tagged",
+        "baseline_bytes": [
+          17768,
+          25088
+        ],
+        "mode_bytes": [
+          17320,
+          24640
+        ],
+        "paired": {
+          "forward_ns": {
+            "delta_ns": [
+              11802,
+              6418,
+              5022,
+              3896,
+              3944,
+              7462,
+              4005
+            ],
+            "q25_median_q75_ns": [
+              3974.5,
+              5022.0,
+              6940.0
+            ],
+            "ratio_of_medians": 1.6431041106415674,
+            "mode_slower": 7
+          },
+          "backward_ns": {
+            "delta_ns": [
+              -2,
+              26,
+              -17,
+              -4,
+              -29,
+              -112,
+              6
+            ],
+            "q25_median_q75_ns": [
+              -23.0,
+              -4.0,
+              2.0
+            ],
+            "ratio_of_medians": 0.9961977186311787,
+            "mode_slower": 2
+          },
+          "total_ns": {
+            "delta_ns": [
+              11800,
+              6444,
+              5005,
+              3892,
+              3915,
+              7350,
+              4011
+            ],
+            "q25_median_q75_ns": [
+              3963.0,
+              5005.0,
+              6897.0
+            ],
+            "ratio_of_medians": 1.5648346687732761,
+            "mode_slower": 7
+          }
+        }
+      },
+      {
+        "name": "texas/bit1",
+        "execution": "rcm",
+        "priority": "minimax",
+        "baseline": "physical",
+        "mode": "tagged",
+        "baseline_bytes": [
+          17748,
+          25068
+        ],
+        "mode_bytes": [
+          17320,
+          24640
+        ],
+        "paired": {
+          "forward_ns": {
+            "delta_ns": [
+              13977,
+              7372,
+              5023,
+              4084,
+              3572,
+              7254,
+              4362
+            ],
+            "q25_median_q75_ns": [
+              4223.0,
+              5023.0,
+              7313.0
+            ],
+            "ratio_of_medians": 1.6579661454968342,
+            "mode_slower": 7
+          },
+          "backward_ns": {
+            "delta_ns": [
+              -26,
+              -9,
+              -26,
+              -16,
+              -23,
+              -110,
+              7
+            ],
+            "q25_median_q75_ns": [
+              -26.0,
+              -23.0,
+              -12.5
+            ],
+            "ratio_of_medians": 0.9877474081055608,
+            "mode_slower": 1
+          },
+          "total_ns": {
+            "delta_ns": [
+              13951,
+              7363,
+              4997,
+              4068,
+              3549,
+              7144,
+              4369
+            ],
+            "q25_median_q75_ns": [
+              4218.5,
+              4997.0,
+              7253.5
+            ],
+            "ratio_of_medians": 1.5756818181818182,
+            "mode_slower": 7
+          }
+        }
+      }
+    ],
+    "native_control": [
+      {
+        "name": "cora/trained64",
+        "execution": "rcm",
+        "priority": "id",
+        "baseline": "sync",
+        "mode": "tagged",
+        "baseline_bytes": [
+          2154468,
+          3540964
+        ],
+        "mode_bytes": [
+          1695684,
+          3082180
+        ],
+        "paired": {
+          "forward_ns": {
+            "delta_ns": [
+              323019,
+              645609,
+              344399,
+              480545,
+              592104,
+              670549,
+              469656,
+              482861,
+              442275,
+              497348,
+              369112,
+              629486,
+              515038,
+              475463,
+              469078,
+              519643,
+              514241,
+              573156,
+              514070,
+              514604
+            ],
+            "q25_median_q75_ns": [
+              469511.5,
+              505709.0,
+              533021.25
+            ],
+            "ratio_of_medians": 1.298933730502793,
+            "mode_slower": 20
+          },
+          "backward_ns": {
+            "delta_ns": [
+              -10644,
+              -1560,
+              -9166,
+              14516,
+              -6414,
+              7417,
+              -5085,
+              4270,
+              -8468,
+              -5606,
+              -13074,
+              6048,
+              -9449,
+              -4889,
+              -7057,
+              -1721,
+              -872,
+              -7796,
+              -3213,
+              -7748
+            ],
+            "q25_median_q75_ns": [
+              -7964.0,
+              -5345.5,
+              -1388.0
+            ],
+            "ratio_of_medians": 0.9578461777019693,
+            "mode_slower": 4
+          },
+          "total_ns": {
+            "delta_ns": [
+              312375,
+              644049,
+              335233,
+              495061,
+              585690,
+              677966,
+              464571,
+              487131,
+              433807,
+              491742,
+              356038,
+              635534,
+              505589,
+              470574,
+              462021,
+              517922,
+              513369,
+              565360,
+              510857,
+              506856
+            ],
+            "q25_median_q75_ns": [
+              463933.5,
+              500325.0,
+              529781.5
+            ],
+            "ratio_of_medians": 1.2806785075789229,
+            "mode_slower": 20
+          }
+        }
+      },
+      {
+        "name": "cora/trained64",
+        "execution": "rcm",
+        "priority": "id",
+        "baseline": "original_only",
+        "mode": "tagged",
+        "baseline_bytes": [
+          1725812,
+          3112308
+        ],
+        "mode_bytes": [
+          1695684,
+          3082180
+        ],
+        "paired": {
+          "forward_ns": {
+            "delta_ns": [
+              339666,
+              556678,
+              253440,
+              396966,
+              484446,
+              493667,
+              394941,
+              397058,
+              326412,
+              258174,
+              253734,
+              423082,
+              414362,
+              374086,
+              342190,
+              406456,
+              419778,
+              465180,
+              355296,
+              414329
+            ],
+            "q25_median_q75_ns": [
+              341559.0,
+              397012.0,
+              420604.0
+            ],
+            "ratio_of_medians": 1.2094973171792809,
+            "mode_slower": 20
+          },
+          "backward_ns": {
+            "delta_ns": [
+              300,
+              5215,
+              2996,
+              18273,
+              6249,
+              10968,
+              -7653,
+              8114,
+              -4929,
+              -3978,
+              -9564,
+              -145,
+              -3203,
+              -388,
+              -9472,
+              502,
+              248,
+              -428,
+              -1376,
+              -153
+            ],
+            "q25_median_q75_ns": [
+              -3396.75,
+              -149.0,
+              3550.75
+            ],
+            "ratio_of_medians": 0.9786049237983587,
+            "mode_slower": 9
+          },
+          "total_ns": {
+            "delta_ns": [
+              339966,
+              561893,
+              256436,
+              415239,
+              490695,
+              504635,
+              387288,
+              405172,
+              321483,
+              254196,
+              244170,
+              422937,
+              411159,
+              373698,
+              332718,
+              406958,
+              420026,
+              464752,
+              353920,
+              414176
+            ],
+            "q25_median_q75_ns": [
+              338154.0,
+              406065.0,
+              420753.75
+            ],
+            "ratio_of_medians": 1.191332072858645,
+            "mode_slower": 20
+          }
+        }
+      },
+      {
+        "name": "cora/trained64",
+        "execution": "rcm",
+        "priority": "id",
+        "baseline": "physical",
+        "mode": "tagged",
+        "baseline_bytes": [
+          1695860,
+          3082356
+        ],
+        "mode_bytes": [
+          1695684,
+          3082180
+        ],
+        "paired": {
+          "forward_ns": {
+            "delta_ns": [
+              373548,
+              510170,
+              252546,
+              398940,
+              443476,
+              426798,
+              392081,
+              386678,
+              473031,
+              312061,
+              258365,
+              478546,
+              339824,
+              349473,
+              295647,
+              413072,
+              414332,
+              494783,
+              408679,
+              401213
+            ],
+            "q25_median_q75_ns": [
+              347060.75,
+              400076.5,
+              430967.5
+            ],
+            "ratio_of_medians": 1.1968250087984655,
+            "mode_slower": 20
+          },
+          "backward_ns": {
+            "delta_ns": [
+              -10630,
+              -23,
+              -6689,
+              18751,
+              4024,
+              -4619,
+              -1773,
+              5404,
+              459,
+              -5642,
+              -415,
+              5274,
+              122,
+              -9340,
+              -5466,
+              492,
+              -247,
+              22,
+              -1197,
+              107
+            ],
+            "q25_median_q75_ns": [
+              -4830.75,
+              -135.0,
+              467.25
+            ],
+            "ratio_of_medians": 1.0031667925263696,
+            "mode_slower": 9
+          },
+          "total_ns": {
+            "delta_ns": [
+              362918,
+              510147,
+              245857,
+              417691,
+              447500,
+              422179,
+              390308,
+              392082,
+              473490,
+              306419,
+              257950,
+              483820,
+              339946,
+              340133,
+              290181,
+              413564,
+              414085,
+              494805,
+              407482,
+              401320
+            ],
+            "q25_median_q75_ns": [
+              340086.25,
+              404401.0,
+              428509.25
+            ],
+            "ratio_of_medians": 1.1962623968395776,
+            "mode_slower": 20
+          }
+        }
+      },
+      {
+        "name": "cora/trained64",
+        "execution": "rcm",
+        "priority": "id",
+        "baseline": "self_winner",
+        "mode": "tagged",
+        "baseline_bytes": [
+          1684852,
+          3071348
+        ],
+        "mode_bytes": [
+          1695684,
+          3082180
+        ],
+        "paired": {
+          "forward_ns": {
+            "delta_ns": [
+              418339,
+              521397,
+              403645,
+              392935,
+              499230,
+              431319,
+              388618,
+              395158,
+              350143,
+              399386,
+              340506,
+              421775,
+              417153,
+              385471,
+              332464,
+              419075,
+              417200,
+              455311,
+              406705,
+              412347
+            ],
+            "q25_median_q75_ns": [
+              391855.75,
+              409526.0,
+              419750.0
+            ],
+            "ratio_of_medians": 1.2271453403809998,
+            "mode_slower": 20
+          },
+          "backward_ns": {
+            "delta_ns": [
+              -9430,
+              -4097,
+              4269,
+              19807,
+              -2296,
+              -427,
+              4762,
+              8851,
+              -4908,
+              1349,
+              -10152,
+              2613,
+              -6419,
+              -2000,
+              -3978,
+              78,
+              3141,
+              400,
+              -624,
+              -6784
+            ],
+            "q25_median_q75_ns": [
+              -4299.75,
+              -525.5,
+              2745.0
+            ],
+            "ratio_of_medians": 0.9963225509883145,
+            "mode_slower": 9
+          },
+          "total_ns": {
+            "delta_ns": [
+              408909,
+              517300,
+              407914,
+              412742,
+              496934,
+              430892,
+              393380,
+              404009,
+              345235,
+              400735,
+              330354,
+              424388,
+              410734,
+              383471,
+              328486,
+              419153,
+              420341,
+              455711,
+              406081,
+              405563
+            ],
+            "q25_median_q75_ns": [
+              398896.25,
+              408411.5,
+              421352.75
+            ],
+            "ratio_of_medians": 1.2087099186758075,
+            "mode_slower": 20
+          }
+        }
+      },
+      {
+        "name": "cora/trained64",
+        "execution": "rcm",
+        "priority": "id",
+        "baseline": "sync",
+        "mode": "self_winner",
+        "baseline_bytes": [
+          2154468,
+          3540964
+        ],
+        "mode_bytes": [
+          1684852,
+          3071348
+        ],
+        "paired": {
+          "forward_ns": {
+            "delta_ns": [
+              -95320,
+              124212,
+              -59246,
+              87610,
+              92874,
+              239230,
+              81038,
+              87703,
+              92132,
+              97962,
+              28606,
+              207711,
+              97885,
+              89992,
+              136614,
+              100568,
+              97041,
+              117845,
+              107365,
+              102257
+            ],
+            "q25_median_q75_ns": [
+              87679.75,
+              97463.0,
+              109985.0
+            ],
+            "ratio_of_medians": 1.0585003159442423,
+            "mode_slower": 18
+          },
+          "backward_ns": {
+            "delta_ns": [
+              -1214,
+              2537,
+              -13435,
+              -5291,
+              -4118,
+              7844,
+              -9847,
+              -4581,
+              -3560,
+              -6955,
+              -2922,
+              3435,
+              -3030,
+              -2889,
+              -3079,
+              -1799,
+              -4013,
+              -8196,
+              -2589,
+              -964
+            ],
+            "q25_median_q75_ns": [
+              -4758.5,
+              -3054.5,
+              -1652.75
+            ],
+            "ratio_of_medians": 0.9613816095518685,
+            "mode_slower": 3
+          },
+          "total_ns": {
+            "delta_ns": [
+              -96534,
+              126749,
+              -72681,
+              82319,
+              88756,
+              247074,
+              71191,
+              83122,
+              88572,
+              91007,
+              25684,
+              211146,
+              94855,
+              87103,
+              133535,
+              98769,
+              93028,
+              109649,
+              104776,
+              101293
+            ],
+            "q25_median_q75_ns": [
+              82921.25,
+              92017.5,
+              105994.25
+            ],
+            "ratio_of_medians": 1.0595416549422876,
+            "mode_slower": 18
+          }
+        }
+      },
+      {
+        "name": "cora/trained64",
+        "execution": "rcm",
+        "priority": "id",
+        "baseline": "original_only",
+        "mode": "self_winner",
+        "baseline_bytes": [
+          1725812,
+          3112308
+        ],
+        "mode_bytes": [
+          1684852,
+          3071348
+        ],
+        "paired": {
+          "forward_ns": {
+            "delta_ns": [
+              -78673,
+              35281,
+              -150205,
+              4031,
+              -14784,
+              62348,
+              6323,
+              1900,
+              -23731,
+              -141212,
+              -86772,
+              1307,
+              -2791,
+              -11385,
+              9726,
+              -12619,
+              2578,
+              9869,
+              -51409,
+              1982
+            ],
+            "q25_median_q75_ns": [
+              -30650.5,
+              -742.0,
+              4604.0
+            ],
+            "ratio_of_medians": 0.9856186365045893,
+            "mode_slower": 10
+          },
+          "backward_ns": {
+            "delta_ns": [
+              9730,
+              9312,
+              -1273,
+              -1534,
+              8545,
+              11395,
+              -12415,
+              -737,
+              -21,
+              -5327,
+              588,
+              -2758,
+              3216,
+              1612,
+              -5494,
+              424,
+              -2893,
+              -828,
+              -752,
+              6631
+            ],
+            "q25_median_q75_ns": [
+              -1840.0,
+              -379.0,
+              4069.75
+            ],
+            "ratio_of_medians": 0.9822169766483951,
+            "mode_slower": 9
+          },
+          "total_ns": {
+            "delta_ns": [
+              -68943,
+              44593,
+              -151478,
+              2497,
+              -6239,
+              73743,
+              -6092,
+              1163,
+              -23752,
+              -146539,
+              -86184,
+              -1451,
+              425,
+              -9773,
+              4232,
+              -12195,
+              -315,
+              9041,
+              -52161,
+              8613
+            ],
+            "q25_median_q75_ns": [
+              -30854.25,
+              -3771.5,
+              2930.75
+            ],
+            "ratio_of_medians": 0.9856228152440409,
+            "mode_slower": 8
+          }
+        }
+      },
+      {
+        "name": "cora/trained64",
+        "execution": "rcm",
+        "priority": "id",
+        "baseline": "physical",
+        "mode": "self_winner",
+        "baseline_bytes": [
+          1695860,
+          3082356
+        ],
+        "mode_bytes": [
+          1684852,
+          3071348
+        ],
+        "paired": {
+          "forward_ns": {
+            "delta_ns": [
+              -44791,
+              -11227,
+              -151099,
+              6005,
+              -55754,
+              -4521,
+              3463,
+              -8480,
+              122888,
+              -87325,
+              -82141,
+              56771,
+              -77329,
+              -35998,
+              -36817,
+              -6003,
+              -2868,
+              39472,
+              1974,
+              -11134
+            ],
+            "q25_median_q75_ns": [
+              -47531.75,
+              -9807.0,
+              2346.25
+            ],
+            "ratio_of_medians": 0.9752919800248597,
+            "mode_slower": 6
+          },
+          "backward_ns": {
+            "delta_ns": [
+              -1200,
+              4074,
+              -10958,
+              -1056,
+              6320,
+              -4192,
+              -6535,
+              -3447,
+              5367,
+              -6991,
+              9737,
+              2661,
+              6541,
+              -7340,
+              -1488,
+              414,
+              -3388,
+              -378,
+              -573,
+              6891
+            ],
+            "q25_median_q75_ns": [
+              -3633.25,
+              -814.5,
+              4397.25
+            ],
+            "ratio_of_medians": 1.0068695037879711,
+            "mode_slower": 8
+          },
+          "total_ns": {
+            "delta_ns": [
+              -45991,
+              -7153,
+              -162057,
+              4949,
+              -49434,
+              -8713,
+              -3072,
+              -11927,
+              128255,
+              -94316,
+              -72404,
+              59432,
+              -70788,
+              -43338,
+              -38305,
+              -5589,
+              -6256,
+              39094,
+              1401,
+              -4243
+            ],
+            "q25_median_q75_ns": [
+              -46851.75,
+              -7933.0,
+              -1953.75
+            ],
+            "ratio_of_medians": 0.9897018121189354,
+            "mode_slower": 5
+          }
+        }
+      },
+      {
+        "name": "cora/trained64",
+        "execution": "rcm",
+        "priority": "id",
+        "baseline": "tagged",
+        "mode": "self_winner",
+        "baseline_bytes": [
+          1695684,
+          3082180
+        ],
+        "mode_bytes": [
+          1684852,
+          3071348
+        ],
+        "paired": {
+          "forward_ns": {
+            "delta_ns": [
+              -418339,
+              -521397,
+              -403645,
+              -392935,
+              -499230,
+              -431319,
+              -388618,
+              -395158,
+              -350143,
+              -399386,
+              -340506,
+              -421775,
+              -417153,
+              -385471,
+              -332464,
+              -419075,
+              -417200,
+              -455311,
+              -406705,
+              -412347
+            ],
+            "q25_median_q75_ns": [
+              -419750.0,
+              -409526.0,
+              -391855.75
+            ],
+            "ratio_of_medians": 0.8148993987049029,
+            "mode_slower": 0
+          },
+          "backward_ns": {
+            "delta_ns": [
+              9430,
+              4097,
+              -4269,
+              -19807,
+              2296,
+              427,
+              -4762,
+              -8851,
+              4908,
+              -1349,
+              10152,
+              -2613,
+              6419,
+              2000,
+              3978,
+              -78,
+              -3141,
+              -400,
+              624,
+              6784
+            ],
+            "q25_median_q75_ns": [
+              -2745.0,
+              525.5,
+              4299.75
+            ],
+            "ratio_of_medians": 1.003691022558947,
+            "mode_slower": 11
+          },
+          "total_ns": {
+            "delta_ns": [
+              -408909,
+              -517300,
+              -407914,
+              -412742,
+              -496934,
+              -430892,
+              -393380,
+              -404009,
+              -345235,
+              -400735,
+              -330354,
+              -424388,
+              -410734,
+              -383471,
+              -328486,
+              -419153,
+              -420341,
+              -455711,
+              -406081,
+              -405563
+            ],
+            "q25_median_q75_ns": [
+              -421352.75,
+              -408411.5,
+              -398896.25
+            ],
+            "ratio_of_medians": 0.8273283643568856,
+            "mode_slower": 0
+          }
+        }
+      },
+      {
+        "name": "cora/trained64",
+        "execution": "rcm",
+        "priority": "minimax",
+        "baseline": "sync",
+        "mode": "tagged",
+        "baseline_bytes": [
+          2154468,
+          3540964
+        ],
+        "mode_bytes": [
+          1695684,
+          3082180
+        ],
+        "paired": {
+          "forward_ns": {
+            "delta_ns": [
+              403507,
+              407894,
+              409615,
+              178119,
+              163103,
+              401960,
+              335299,
+              268967,
+              379547,
+              415274,
+              406336,
+              408619,
+              414396,
+              414609,
+              404014,
+              403356,
+              398229,
+              401569,
+              407106,
+              415157
+            ],
+            "q25_median_q75_ns": [
+              393558.5,
+              403760.5,
+              408868.0
+            ],
+            "ratio_of_medians": 1.2480015511395908,
+            "mode_slower": 20
+          },
+          "backward_ns": {
+            "delta_ns": [
+              -994,
+              -2405,
+              -1492,
+              -18698,
+              -707,
+              -1507,
+              -3570,
+              -8321,
+              -2030,
+              -2236,
+              -1127,
+              -1811,
+              427,
+              -7835,
+              -2009,
+              204,
+              -7465,
+              381,
+              -1342,
+              -2062
+            ],
+            "q25_median_q75_ns": [
+              -2696.25,
+              -1910.0,
+              -1093.75
+            ],
+            "ratio_of_medians": 0.9843429338918658,
+            "mode_slower": 3
+          },
+          "total_ns": {
+            "delta_ns": [
+              402513,
+              405489,
+              408123,
+              159421,
+              162396,
+              400453,
+              331729,
+              260646,
+              377517,
+              413038,
+              405209,
+              406808,
+              414823,
+              406774,
+              402005,
+              403560,
+              390764,
+              401950,
+              405764,
+              413095
+            ],
+            "q25_median_q75_ns": [
+              387452.25,
+              403036.5,
+              406782.5
+            ],
+            "ratio_of_medians": 1.2320612409199652,
+            "mode_slower": 20
+          }
+        }
+      },
+      {
+        "name": "cora/trained64",
+        "execution": "rcm",
+        "priority": "minimax",
+        "baseline": "original_only",
+        "mode": "tagged",
+        "baseline_bytes": [
+          1725812,
+          3112308
+        ],
+        "mode_bytes": [
+          1695684,
+          3082180
+        ],
+        "paired": {
+          "forward_ns": {
+            "delta_ns": [
+              268683,
+              284504,
+              216039,
+              -99094,
+              297124,
+              265911,
+              194630,
+              123273,
+              202899,
+              289193,
+              252963,
+              246048,
+              296894,
+              296665,
+              296874,
+              274963,
+              263749,
+              297044,
+              283632,
+              242833
+            ],
+            "q25_median_q75_ns": [
+              236134.5,
+              267297.0,
+              291061.0
+            ],
+            "ratio_of_medians": 1.152319032848919,
+            "mode_slower": 19
+          },
+          "backward_ns": {
+            "delta_ns": [
+              -3982,
+              588,
+              542,
+              -17069,
+              1165,
+              1416,
+              5279,
+              -6107,
+              -315,
+              125,
+              813,
+              -243,
+              2316,
+              -15,
+              -205,
+              2071,
+              -6315,
+              2739,
+              1312,
+              -513
+            ],
+            "q25_median_q75_ns": [
+              -364.5,
+              333.5,
+              1338.0
+            ],
+            "ratio_of_medians": 1.0046926078245282,
+            "mode_slower": 11
+          },
+          "total_ns": {
+            "delta_ns": [
+              264701,
+              285092,
+              216581,
+              -116163,
+              298289,
+              267327,
+              199909,
+              117166,
+              202584,
+              289318,
+              253776,
+              245805,
+              299210,
+              296650,
+              296669,
+              277034,
+              257434,
+              299783,
+              284944,
+              242320
+            ],
+            "q25_median_q75_ns": [
+              235885.25,
+              266014.0,
+              291151.0
+            ],
+            "ratio_of_medians": 1.1422770485920144,
+            "mode_slower": 19
+          }
+        }
+      },
+      {
+        "name": "cora/trained64",
+        "execution": "rcm",
+        "priority": "minimax",
+        "baseline": "physical",
+        "mode": "tagged",
+        "baseline_bytes": [
+          1725556,
+          3112052
+        ],
+        "mode_bytes": [
+          1695684,
+          3082180
+        ],
+        "paired": {
+          "forward_ns": {
+            "delta_ns": [
+              267743,
+              297443,
+              292758,
+              -92512,
+              290753,
+              273340,
+              224925,
+              111081,
+              299489,
+              293549,
+              235736,
+              234864,
+              297350,
+              256170,
+              291140,
+              286689,
+              276632,
+              285933,
+              266976,
+              288050
+            ],
+            "q25_median_q75_ns": [
+              251061.5,
+              281282.5,
+              291544.5
+            ],
+            "ratio_of_medians": 1.1597784280083678,
+            "mode_slower": 19
+          },
+          "backward_ns": {
+            "delta_ns": [
+              965,
+              300,
+              1082,
+              -16649,
+              1167,
+              1171,
+              6639,
+              -10588,
+              1408,
+              1086,
+              714,
+              776,
+              -2823,
+              -132,
+              1351,
+              2516,
+              -1300,
+              1940,
+              1640,
+              183
+            ],
+            "q25_median_q75_ns": [
+              104.25,
+              1023.5,
+              1365.25
+            ],
+            "ratio_of_medians": 1.0081816607665077,
+            "mode_slower": 15
+          },
+          "total_ns": {
+            "delta_ns": [
+              268708,
+              297743,
+              293840,
+              -109161,
+              291920,
+              274511,
+              231564,
+              100493,
+              300897,
+              294635,
+              236450,
+              235640,
+              294527,
+              256038,
+              292491,
+              289205,
+              275332,
+              287873,
+              268616,
+              288233
+            ],
+            "q25_median_q75_ns": [
+              251141.0,
+              281602.5,
+              292828.25
+            ],
+            "ratio_of_medians": 1.1508293774541227,
+            "mode_slower": 19
+          }
+        }
+      },
+      {
+        "name": "cora/trained64",
+        "execution": "rcm",
+        "priority": "minimax",
+        "baseline": "self_winner",
+        "mode": "tagged",
+        "baseline_bytes": [
+          1684852,
+          3071348
+        ],
+        "mode_bytes": [
+          1695684,
+          3082180
+        ],
+        "paired": {
+          "forward_ns": {
+            "delta_ns": [
+              272618,
+              283638,
+              288078,
+              242842,
+              -118383,
+              281787,
+              71784,
+              242200,
+              281340,
+              292304,
+              279782,
+              282768,
+              281279,
+              283377,
+              280034,
+              282394,
+              276060,
+              278318,
+              276793,
+              284758
+            ],
+            "q25_median_q75_ns": [
+              275199.5,
+              280656.5,
+              282920.25
+            ],
+            "ratio_of_medians": 1.1589129423008762,
+            "mode_slower": 19
+          },
+          "backward_ns": {
+            "delta_ns": [
+              1235,
+              -1097,
+              304,
+              -1499,
+              -15353,
+              -4722,
+              -1684,
+              594,
+              -476,
+              -6008,
+              524,
+              -6106,
+              1977,
+              -6125,
+              711,
+              2709,
+              407,
+              2043,
+              -98,
+              73
+            ],
+            "q25_median_q75_ns": [
+              -2443.5,
+              -12.5,
+              623.25
+            ],
+            "ratio_of_medians": 0.9972452708103376,
+            "mode_slower": 10
+          },
+          "total_ns": {
+            "delta_ns": [
+              273853,
+              282541,
+              288382,
+              241343,
+              -133736,
+              277065,
+              70100,
+              242794,
+              280864,
+              286296,
+              280306,
+              276662,
+              283256,
+              277252,
+              280745,
+              285103,
+              276467,
+              280361,
+              276695,
+              284831
+            ],
+            "q25_median_q75_ns": [
+              275813.5,
+              278779.0,
+              282719.75
+            ],
+            "ratio_of_medians": 1.1495302512530061,
+            "mode_slower": 19
+          }
+        }
+      },
+      {
+        "name": "cora/trained64",
+        "execution": "rcm",
+        "priority": "minimax",
+        "baseline": "sync",
+        "mode": "self_winner",
+        "baseline_bytes": [
+          2154468,
+          3540964
+        ],
+        "mode_bytes": [
+          1684852,
+          3071348
+        ],
+        "paired": {
+          "forward_ns": {
+            "delta_ns": [
+              130889,
+              124256,
+              121537,
+              -64723,
+              281486,
+              120173,
+              263515,
+              26767,
+              98207,
+              122970,
+              126554,
+              125851,
+              133117,
+              131232,
+              123980,
+              120962,
+              122169,
+              123251,
+              130313,
+              130399
+            ],
+            "q25_median_q75_ns": [
+              121393.25,
+              124118.0,
+              130521.5
+            ],
+            "ratio_of_medians": 1.076872563578279,
+            "mode_slower": 19
+          },
+          "backward_ns": {
+            "delta_ns": [
+              -2229,
+              -1308,
+              -1796,
+              -17199,
+              14646,
+              3215,
+              -1886,
+              -8915,
+              -1554,
+              3772,
+              -1651,
+              4295,
+              -1550,
+              -1710,
+              -2720,
+              -2505,
+              -7872,
+              -1662,
+              -1244,
+              -2135
+            ],
+            "q25_median_q75_ns": [
+              -2298.0,
+              -1686.0,
+              -1292.0
+            ],
+            "ratio_of_medians": 0.9870620224571356,
+            "mode_slower": 4
+          },
+          "total_ns": {
+            "delta_ns": [
+              128660,
+              122948,
+              119741,
+              -81922,
+              296132,
+              123388,
+              261629,
+              17852,
+              96653,
+              126742,
+              124903,
+              130146,
+              131567,
+              129522,
+              121260,
+              118457,
+              114297,
+              121589,
+              129069,
+              128264
+            ],
+            "q25_median_q75_ns": [
+              119420.0,
+              124145.5,
+              129182.25
+            ],
+            "ratio_of_medians": 1.0717954047551153,
+            "mode_slower": 19
+          }
+        }
+      },
+      {
+        "name": "cora/trained64",
+        "execution": "rcm",
+        "priority": "minimax",
+        "baseline": "original_only",
+        "mode": "self_winner",
+        "baseline_bytes": [
+          1725812,
+          3112308
+        ],
+        "mode_bytes": [
+          1684852,
+          3071348
+        ],
+        "paired": {
+          "forward_ns": {
+            "delta_ns": [
+              -3935,
+              866,
+              -72039,
+              -341936,
+              415507,
+              -15876,
+              122846,
+              -118927,
+              -78441,
+              -3111,
+              -26819,
+              -36720,
+              15615,
+              13288,
+              16840,
+              -7431,
+              -12311,
+              18726,
+              6839,
+              -41925
+            ],
+            "q25_median_q75_ns": [
+              -38021.25,
+              -5683.0,
+              13869.75
+            ],
+            "ratio_of_medians": 0.9943102633413811,
+            "mode_slower": 8
+          },
+          "backward_ns": {
+            "delta_ns": [
+              -5217,
+              1685,
+              238,
+              -15570,
+              16518,
+              6138,
+              6963,
+              -6701,
+              161,
+              6133,
+              289,
+              5863,
+              339,
+              6110,
+              -916,
+              -638,
+              -6722,
+              696,
+              1410,
+              -586
+            ],
+            "q25_median_q75_ns": [
+              -707.5,
+              314.0,
+              5924.75
+            ],
+            "ratio_of_medians": 1.0074679090813226,
+            "mode_slower": 13
+          },
+          "total_ns": {
+            "delta_ns": [
+              -9152,
+              2551,
+              -71801,
+              -357506,
+              432025,
+              -9738,
+              129809,
+              -125628,
+              -78280,
+              3022,
+              -26530,
+              -30857,
+              15954,
+              19398,
+              15924,
+              -8069,
+              -19033,
+              19422,
+              8249,
+              -42511
+            ],
+            "q25_median_q75_ns": [
+              -33770.5,
+              -8610.5,
+              15931.5
+            ],
+            "ratio_of_medians": 0.9936902898787695,
+            "mode_slower": 9
+          }
+        }
+      },
+      {
+        "name": "cora/trained64",
+        "execution": "rcm",
+        "priority": "minimax",
+        "baseline": "physical",
+        "mode": "self_winner",
+        "baseline_bytes": [
+          1725556,
+          3112052
+        ],
+        "mode_bytes": [
+          1684852,
+          3071348
+        ],
+        "paired": {
+          "forward_ns": {
+            "delta_ns": [
+              -4875,
+              13805,
+              4680,
+              -335354,
+              409136,
+              -8447,
+              153141,
+              -131119,
+              18149,
+              1245,
+              -44046,
+              -47904,
+              16071,
+              -27207,
+              11106,
+              4295,
+              572,
+              7615,
+              -9817,
+              3292
+            ],
+            "q25_median_q75_ns": [
+              -14164.5,
+              2268.5,
+              11780.75
+            ],
+            "ratio_of_medians": 1.000746808216477,
+            "mode_slower": 12
+          },
+          "backward_ns": {
+            "delta_ns": [
+              -270,
+              1397,
+              778,
+              -15150,
+              16520,
+              5893,
+              8323,
+              -11182,
+              1884,
+              7094,
+              190,
+              6882,
+              -4800,
+              5993,
+              640,
+              -193,
+              -1707,
+              -103,
+              1738,
+              110
+            ],
+            "q25_median_q75_ns": [
+              -212.25,
+              709.0,
+              5918.0
+            ],
+            "ratio_of_medians": 1.0109665999692166,
+            "mode_slower": 13
+          },
+          "total_ns": {
+            "delta_ns": [
+              -5145,
+              15202,
+              5458,
+              -350504,
+              425656,
+              -2554,
+              161464,
+              -142301,
+              20033,
+              8339,
+              -43856,
+              -41022,
+              11271,
+              -21214,
+              11746,
+              4102,
+              -1135,
+              7512,
+              -8079,
+              3402
+            ],
+            "q25_median_q75_ns": [
+              -11362.75,
+              3752.0,
+              11389.75
+            ],
+            "ratio_of_medians": 1.0011301365924912,
+            "mode_slower": 11
+          }
+        }
+      },
+      {
+        "name": "cora/trained64",
+        "execution": "rcm",
+        "priority": "minimax",
+        "baseline": "tagged",
+        "mode": "self_winner",
+        "baseline_bytes": [
+          1695684,
+          3082180
+        ],
+        "mode_bytes": [
+          1684852,
+          3071348
+        ],
+        "paired": {
+          "forward_ns": {
+            "delta_ns": [
+              -272618,
+              -283638,
+              -288078,
+              -242842,
+              118383,
+              -281787,
+              -71784,
+              -242200,
+              -281340,
+              -292304,
+              -279782,
+              -282768,
+              -281279,
+              -283377,
+              -280034,
+              -282394,
+              -276060,
+              -278318,
+              -276793,
+              -284758
+            ],
+            "q25_median_q75_ns": [
+              -282920.25,
+              -280656.5,
+              -275199.5
+            ],
+            "ratio_of_medians": 0.862877584242545,
+            "mode_slower": 1
+          },
+          "backward_ns": {
+            "delta_ns": [
+              -1235,
+              1097,
+              -304,
+              1499,
+              15353,
+              4722,
+              1684,
+              -594,
+              476,
+              6008,
+              -524,
+              6106,
+              -1977,
+              6125,
+              -711,
+              -2709,
+              -407,
+              -2043,
+              98,
+              -73
+            ],
+            "q25_median_q75_ns": [
+              -623.25,
+              12.5,
+              2443.5
+            ],
+            "ratio_of_medians": 1.0027623386846687,
+            "mode_slower": 10
+          },
+          "total_ns": {
+            "delta_ns": [
+              -273853,
+              -282541,
+              -288382,
+              -241343,
+              133736,
+              -277065,
+              -70100,
+              -242794,
+              -280864,
+              -286296,
+              -280306,
+              -276662,
+              -283256,
+              -277252,
+              -280745,
+              -285103,
+              -276467,
+              -280361,
+              -276695,
+              -284831
+            ],
+            "q25_median_q75_ns": [
+              -282719.75,
+              -278779.0,
+              -275813.5
+            ],
+            "ratio_of_medians": 0.8699205600809411,
+            "mode_slower": 1
+          }
+        }
+      }
+    ]
+  }
+}

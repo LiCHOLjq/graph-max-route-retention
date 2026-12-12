@@ -5,6 +5,7 @@ import hashlib
 import json
 import math
 from collections import Counter
+from projection_audit import projection_errors
 
 ROOT = Path(__file__).resolve().parent
 
@@ -12,7 +13,10 @@ ROOT = Path(__file__).resolve().parent
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--results", type=Path, default=ROOT / "results")
-    directory = parser.parse_args().results
+    parser.add_argument("--inputs", type=Path, default=ROOT / "inputs",
+                        help="rebuilt joint inputs for the independent gradient audit")
+    args = parser.parse_args()
+    directory = args.results
     def read(name):
         return json.loads((directory / name).read_text(encoding="utf-8"))
     runs = [json.loads(line) for line in (directory / "replays.jsonl").read_text().splitlines()]
@@ -52,7 +56,9 @@ def main():
         timing.append({"case":key,
                        "tagged_to_sync_time":modes["tagged"]["median_total_ns"]/modes["sync"]["median_total_ns"],
                        "tagged_forward_bytes":forward_bytes("tagged"), "sync_forward_bytes":forward_bytes("sync")})
-    for case in read("trained_vjp.json")["runs"]:
+    gradient_records = read("trained_vjp.json")["runs"]
+    projection_errors(gradient_records, args.inputs)
+    for case in gradient_records:
         main_naive = lookup["cora/trained64",case["execution"],case["priority"]]["modes"]["value_safe_naive"]
         for name, prefix in [("physical_naive", ""), ("traced_naive", "traced_")]:
             row = case["modes"][name]

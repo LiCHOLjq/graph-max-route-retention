@@ -55,7 +55,8 @@ def main():
         fig.legend(*axes[0].get_legend_handles_labels(), ncol=3, frameon=False,
                    loc="upper center", bbox_to_anchor=(.54,1.005), handlelength=3.1)
         fig.text(.55, .035, "Training epoch", ha="center")
-        fig.text(.007, .50, "Relative gradient difference\n(base-10 log scale)",
+        fig.text(.007, .50, r"$\|g_{\mathrm{degree}}-g_{\mathrm{ID}}\|_2/\|g_{\mathrm{ID}}\|_2$"
+                 "\n(log scale)",
                  va="center", ha="left", rotation=90, multialignment="center")
         fig.savefig(OUTPUT, metadata={"Title": "Reference-order sensitivity of Cora training gradients"})
         plt.close(fig)

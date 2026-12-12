@@ -2,6 +2,7 @@
 
 Run from the artifact directory:
     python single_channel_check.py --out results/single_channel_check.json
+    python single_channel_check.py --closed --out results/single_channel_closed.json
 """
 
 import argparse
@@ -15,7 +16,7 @@ from pathlib import Path
 CAP = 6
 
 
-def construct(n, edges):
+def construct(n, edges, closed=False):
     """Numeric IDs encode the reference marker, gate, vertex order."""
     vertex_start = n + len(edges)
     source_count = vertex_start + n
@@ -35,22 +36,25 @@ def construct(n, edges):
             add_vertex(0, (endpoint, gate))
             add_vertex(0, (endpoint, gate))
             add_vertex(0, (gate, vertex_start + endpoint))
-        add_vertex(1, (gate,))
+        if not closed:
+            add_vertex(1, (gate,))
 
     for marker in range(n):
         vertex = vertex_start + marker
         add_vertex(0, (marker, vertex))
-        for leaf in range(5):
-            add_vertex(int(leaf == 0), (marker,))
-        add_vertex(1, (vertex,))
+        # A source wins its own cell in the closed construction.
+        for leaf in range(4 if closed else 5):
+            add_vertex(int(not closed and leaf == 0), (marker,))
+        if not closed:
+            add_vertex(1, (vertex,))
 
-    center = add_vertex(0, ())
-    for leaf in range(CAP):
-        add_vertex(int(leaf == 0), (center,))
+    center = add_vertex(int(closed), ())
+    for leaf in range(CAP - int(closed)):
+        add_vertex(int(not closed and leaf == 0), (center,))
     return adjacency, features, source_count, center
 
 
-def extract_ties(adjacency, features):
+def extract_ties(adjacency, features, closed=False):
     """Extract winning sets for every receiver, including the extra vertices."""
     if set(features) != {0, 1}:
         raise ValueError("Expected both binary feature values")
@@ -61,8 +65,9 @@ def extract_ties(adjacency, features):
             raise ValueError("Expected a loop-free, simple graph with positive degrees")
         if any(receiver not in adjacency[v] for v in neighbors):
             raise ValueError("Missing reverse edge")
-        maximum = max(features[v] for v in neighbors)
-        winners = tuple(sorted(v for v in neighbors if features[v] == maximum))
+        candidates = neighbors + [receiver] if closed else neighbors
+        maximum = max(features[v] for v in candidates)
+        winners = tuple(sorted(v for v in candidates if features[v] == maximum))
         if len(winners) == 1:
             forced[winners[0]] += 1
         elif len(winners) == 2:
@@ -116,13 +121,15 @@ def minimum_edits(source_count, pairs, forced):
     return optimum, order
 
 
-def replay(adjacency, features, order):
+def replay(adjacency, features, order, closed=False):
     if sorted(order) != list(range(len(features))):
         raise ValueError("Invalid full source order")
     rank = {v: i for i, v in enumerate(order)}
     loads = Counter()
     edits = 0
-    for neighbors in adjacency:
+    for receiver, neighbors in enumerate(adjacency):
+        if closed:
+            neighbors = [receiver, *neighbors]
         winner = max(neighbors, key=lambda v: (features[v], -rank[v]))
         reference = max(neighbors, key=lambda v: (features[v], -v))
         loads[winner] += 1
@@ -130,15 +137,15 @@ def replay(adjacency, features, order):
     return max(loads.values()), edits
 
 
-def check_case(n, edges):
-    graph, features, active, center = construct(n, edges)
-    pairs, forced = extract_ties(graph, features)
+def check_case(n, edges, closed=False):
+    graph, features, active, center = construct(n, edges, closed)
+    pairs, forced = extract_ties(graph, features, closed)
     assert all(b < active for a, b in pairs)
     assert all(forced[v] == (5 if v < n else 1) for v in range(active))
     assert forced[center] == CAP
     auxiliary = list(range(active, len(graph)))
     optimum, order = minimum_edits(active, pairs, forced)
-    peak, edits = replay(graph, features, order + auxiliary)
+    peak, edits = replay(graph, features, order + auxiliary, closed)
 
     # The cover enumeration reads only the small input graph.
     covers = [mask for mask in range(1 << n)
@@ -162,14 +169,14 @@ def check_case(n, edges):
             witness.extend(after[v])
         witness.extend(range(n))
         witness.extend(vertex_start + v for v in unselected)
-        score = replay(graph, features, witness + auxiliary)
+        score = replay(graph, features, witness + auxiliary, closed)
         assert score == (CAP, 5 * len(edges) + len(selected))
 
     count = 0
     if n == 2:
         feasible_costs = []
         for perm in permutations(range(active)):
-            measured, cost = replay(graph, features, list(perm) + auxiliary)
+            measured, cost = replay(graph, features, list(perm) + auxiliary, closed)
             count += 1
             if measured <= CAP:
                 feasible_costs.append(cost)
@@ -182,7 +189,7 @@ def check_case(n, edges):
     }
 
 
-def run():
+def run(closed=False):
     if not __debug__:
         raise RuntimeError("Run without -O so that all verification assertions are active")
     cases = []
@@ -190,7 +197,7 @@ def run():
         candidates = list(combinations(range(n), 2))
         for mask in range(1 << len(candidates)):
             edges = [edge for i, edge in enumerate(candidates) if mask & (1 << i)]
-            cases.append(check_case(n, edges))
+            cases.append(check_case(n, edges, closed))
     return {
         "status": "pass", "cap": CAP,
         "scope": "All labeled simple graphs on 2, 3 and 4 vertices. One binary feature, all vertices receivers.",
@@ -208,9 +215,12 @@ def run():
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--closed", action="store_true", help="Include the receiver in each reduction.")
     parser.add_argument("--out", type=Path, help="write the full per-instance report")
     args = parser.parse_args()
-    report = run()
+    report = run(args.closed)
+    if args.closed:
+        report["scope"] += " Closed neighborhoods with four private zero leaves per marker."
     if args.out:
         args.out.write_bytes((json.dumps(report, indent=2) + "\n").encode("utf-8"))
     print(json.dumps({k: v for k, v in report.items() if k != "cases"}, indent=2))

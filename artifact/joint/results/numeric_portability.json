@@ -1,0 +1,166 @@
+{
+  "scope": "Fresh builds from the same checksummed publisher inputs and frozen Cora model. The only intentional change between runs is the OpenBLAS dispatch override. These are two CPU dispatch settings on one machine.",
+  "reference": "Float64 closed-neighborhood pooled logits, mean training cross-entropy and head derivative, computed with non-BLAS einsum from inputs whose digests must match. No feature rows or derivative arrays are included in this record.",
+  "tolerances": {
+    "exact_fields": "All frozen arrays except Cora training_loss and upstream in portable mode. Strict mode also checks both archived digests. Panel input digest and the upstream nonzero support are exact.",
+    "loss_absolute": 1e-07,
+    "upstream_absolute_component": 3e-10,
+    "upstream_relative_component": 3e-06,
+    "upstream_relative_l2": 2e-06,
+    "gradient_error_ratio_atol": 1e-12,
+    "gradient_error_ratio_rtol": 2e-06,
+    "tagged_error_ratio": "exactly zero"
+  },
+  "controls": [
+    "one BLAS/OMP/MKL thread",
+    "two fresh directories per dispatch for portable and strict construction",
+    "test_numeric_audit.py run against both the archived and the freshly computed gradient report"
+  ],
+  "perturbations_rejected_in_each_test": [
+    "multiply the largest absolute upstream component by 1.05",
+    "add 0.001 to the loss",
+    "flip the first binary feature",
+    "replace the physical projection-weight error for the first archived order pair by zero"
+  ],
+  "kernel_comparison": {
+    "changed_upstream_components": 63066,
+    "upstream_components": 173312,
+    "upstream_max_abs_difference": 1.4551915228366852e-10,
+    "training_loss_abs_difference": 0.0
+  },
+  "runs": [
+    {
+      "environment": {
+        "os": "Windows",
+        "os_release": "10",
+        "machine": "AMD64",
+        "python": "3.11.14",
+        "numpy": "2.4.0",
+        "scipy": "1.17.1",
+        "blas": [
+          {
+            "internal_api": "openblas",
+            "version": "0.3.30",
+            "architecture": "Haswell",
+            "num_threads": 1
+          }
+        ]
+      },
+      "verified_workloads": 77,
+      "frozen_array_digests": {
+        "total": 104,
+        "differing": []
+      },
+      "cora": {
+        "upstream_shape": [
+          2708,
+          64
+        ],
+        "upstream_nonzero": 86592,
+        "loss": 0.18406683206558228,
+        "reference_loss": 0.18406683766184886,
+        "upstream_array_sha256": "6e5096c20db89bc5e58ec95b1b1989a936ca1a57b57fd0efc85af8708a9ac971",
+        "loss_abs": 5.596266589025234e-09,
+        "upstream_max_abs": 1.9338900511360613e-10,
+        "upstream_relative_l2": 2.898388788247045e-07
+      },
+      "vjp": {
+        "order_pairs": 6,
+        "policies_per_pair": 3,
+        "ratios_per_policy": 3,
+        "max_abs_ratio_difference_vs_archived_report": 4.996003610813204e-16,
+        "max_abs_ratio_difference_vs_regenerated_report": 0.0,
+        "mutated_first_physical_projection_ratio": {
+          "recorded": 0.2190784907776182,
+          "replacement": 0.0,
+          "rejected": true
+        }
+      },
+      "OPENBLAS_CORETYPE": null,
+      "commands": {
+        "portable_build_exit": 0,
+        "portable_verify_exit": 0,
+        "archived_gradient_audit_exit": 0,
+        "strict_build_exit": 0,
+        "strict_verify_exit": 0,
+        "strict_build_installed_inputs": true,
+        "strict_mismatch_field": null,
+        "fresh_vjp_producer_exit": 0,
+        "archived_perturbation_test_exit": 0,
+        "fresh_perturbation_test_exit": 0
+      }
+    },
+    {
+      "environment": {
+        "os": "Windows",
+        "os_release": "10",
+        "machine": "AMD64",
+        "python": "3.11.14",
+        "numpy": "2.4.0",
+        "scipy": "1.17.1",
+        "blas": [
+          {
+            "internal_api": "openblas",
+            "version": "0.3.30",
+            "architecture": "Sandybridge",
+            "num_threads": 1
+          }
+        ]
+      },
+      "verified_workloads": 77,
+      "frozen_array_digests": {
+        "total": 104,
+        "differing": [
+          "cora.npz/upstream"
+        ]
+      },
+      "cora": {
+        "upstream_shape": [
+          2708,
+          64
+        ],
+        "upstream_nonzero": 86592,
+        "loss": 0.18406683206558228,
+        "reference_loss": 0.18406683766184886,
+        "upstream_array_sha256": "479f27f48c11c1ff67cd5d273854800a00c757d9817192334675bb7b323bb1e4",
+        "loss_abs": 5.596266589025234e-09,
+        "upstream_max_abs": 1.8801591967348985e-10,
+        "upstream_relative_l2": 2.85798179085333e-07
+      },
+      "vjp": {
+        "order_pairs": 6,
+        "policies_per_pair": 3,
+        "ratios_per_policy": 3,
+        "max_abs_ratio_difference_vs_archived_report": 1.4013743609986307e-08,
+        "max_abs_ratio_difference_vs_regenerated_report": 0.0,
+        "mutated_first_physical_projection_ratio": {
+          "recorded": 0.2190784907776182,
+          "replacement": 0.0,
+          "rejected": true
+        }
+      },
+      "OPENBLAS_CORETYPE": "Sandybridge",
+      "commands": {
+        "portable_build_exit": 0,
+        "portable_verify_exit": 0,
+        "archived_gradient_audit_exit": 0,
+        "strict_build_exit": 1,
+        "strict_verify_exit": 1,
+        "strict_build_installed_inputs": false,
+        "strict_mismatch_field": "cora.npz/upstream",
+        "fresh_vjp_producer_exit": 0,
+        "archived_perturbation_test_exit": 0,
+        "fresh_perturbation_test_exit": 0
+      }
+    }
+  ],
+  "source_sha256": {
+    "workloads.py": "a6b58b74a45d81e32b83aca8517125ffc8908b49492a41a4ac3074efd19c7a6b",
+    "projection_audit.py": "03efcdf409337f313df4ddeb1654bcfe6560771d58d5400d1baa393f564046d9",
+    "audit_results.py": "420c5b60be5101e2a92928382f088b0364f38eabcfde07bb301ce10b78f7813a",
+    "test_numeric_audit.py": "c13ef3c0717ae23cab65ecbbc307d7a8a92264cfb9e9ab69c4557783025b447b",
+    "trained_vjp.py": "08e2291b3bbc29945c3595519caaa2cb94af3c34260ea968186678245c3ddb76",
+    "expected_inputs.json": "7d25c66ddf37707eecf4b52b3e260555defb662d2523809ca10f3a8c76d5a58c",
+    "results/trained_vjp.json": "e72e3a48abd217c75d83b1e0cc16b41dccff62565e5d28b33d5d292541632ed2"
+  }
+}
